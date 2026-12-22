@@ -130,5 +130,38 @@
   "status": "scheduled",
   "youtube_id": "_h99RUqJAnk",
   "publish_at": "2026-12-24T18:00:00-06:00"
+ },
+ {
+  "id": 13,
+  "when": "Fri Dec 25 · 6:00 AM",
+  "file": "NQ-9-100-Cross-Oct14.mp4",
+  "length": "41s",
+  "title": "One 9/100 EMA Cross Ran +4R on NQ, Explained 📉 #shorts",
+  "description": "(set in YouTube Studio)",
+  "status": "scheduled",
+  "youtube_id": "U94qyi6-YdM",
+  "publish_at": "2026-12-25T06:00:00-06:00"
+ },
+ {
+  "id": 14,
+  "when": "Fri Dec 25 · 12:00 PM",
+  "file": "NQ-OTE-EMA-Tested.mp4",
+  "length": "46s",
+  "title": "Does OTE + an EMA Work? 89,000 Taps Tested 🔬 #shorts",
+  "description": "(set in YouTube Studio)",
+  "status": "scheduled",
+  "youtube_id": "mrDP8abJq1I",
+  "publish_at": "2026-12-25T12:00:00-06:00"
+ },
+ {
+  "id": 15,
+  "when": "Fri Dec 25 · 6:00 PM",
+  "file": "NQ-11-EMA-Crosses.mp4",
+  "length": "41s",
+  "title": "11 EMA Crosses Tested on NQ. Which One Won? 📊 #shorts",
+  "description": "(set in YouTube Studio)",
+  "status": "scheduled",
+  "youtube_id": "mXvsUlW_jUo",
+  "publish_at": "2026-12-25T18:00:00-06:00"
  }
 ]

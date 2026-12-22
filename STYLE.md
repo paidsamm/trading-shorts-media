@@ -40,3 +40,10 @@ trading Shorts.
 - Mix in setups that failed or should be skipped, not only winners.
 - Every description ends with: "Not financial advice. Past results don't guarantee future results."
 - Writing: plain words. No "game-changer", "unlock", "dive in", "supercharge", "level up".
+
+## End card (every new Short from Dec 22 2026 on)
+- Last ~2.5 seconds: a small pop-up card reading "For more on this topic, join the Discord" and "Link in bio".
+- Add "Join the Discord: link in bio" as the last line before the hashtags in the description.
+
+## 15s videos: sound
+- No generated beat and no ticking. Upload them silent, then add real music (YouTube editor on desktop, or a trending song in the phone app).

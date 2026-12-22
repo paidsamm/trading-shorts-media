@@ -103,11 +103,11 @@
   "status": "queued"
  },
  {
-  "when": "Thu Dec 24 · 7:00 PM",
-  "file": "MNQ-Runner-Model-Nov5-voiceover.mp4",
-  "length": "1:44",
-  "title": "This 15m EMA Cross Ran 12.9R on NQ, Explained 📉 #shorts",
-  "description": "The 15m Runner Model on a real MNQ trade (Nov 5).\n1️⃣ A closed 15m candle: the 9 crosses the 100 (or the 12 crosses the 145)\n2️⃣ The close is on your side of VWAP\n3️⃣ Don't chase the outer 15% of the last 60 candles\n4️⃣ Enter on the next open, stop past the swing + 0.1 ATR\n5️⃣ Half off at 3R, stop to breakeven, runner to the opposite cross\n\nNot financial advice. Past results don't guarantee future results.\n#daytrading #futures #nasdaq #NQ #MNQ #emacross #shorts",
+  "when": "Thu Dec 31 · 12:00 PM",
+  "file": "MNQ-Runner-Model-Oct16.mp4",
+  "length": "1:40",
+  "title": "The Truth About EMA Cross Runners (NQ Data) 📉 #shorts",
+  "description": "A 15m EMA cross on MNQ (Oct 16) that made +4.7R in the backtest, and why the same setup loses 6 times out of 10.\n1️⃣ A closed 15m candle: the 12 EMA crosses the 145 (candle starts midnight to 12:45 PM CT)\n2️⃣ The close is on your side of VWAP\n3️⃣ Skip it if the close is in the outer 15% of the last 60 candles\n4️⃣ Enter on the next open, stop past the 15-candle high/low + 0.1 ATR\n5️⃣ Half off at 3R, stop to breakeven, out on a cross back or at 3:45 PM CT\n\nNQ backtest, Jan 2023 to Dec 2026, costs included: 319 trades, 39% winners, profit factor 1.47. It lost in early 2023 and showed no real edge on ES.\n\nBacktest example, not a live trade. Not financial advice. Past results don't guarantee future results.\n#daytrading #futures #nasdaq #NQ #MNQ #emacross #shorts",
   "id": 12,
   "status": "queued"
  }

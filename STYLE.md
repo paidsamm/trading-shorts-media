@@ -51,3 +51,4 @@ trading Shorts.
 ## Matrix series (2D stick figure, approved Dec 22 2026)
 - Flat 2D white stick figure, round head, dark background, teal door with a chart at the end, 60 fps with motion blur. No 3D.
 - Show Samm each new video before scheduling. Upload silent, then add a phonk track in the YouTube editor.
+- review.json holds videos waiting for Samm's OK. Never post or schedule from it until he approves; then move the item to queue.json.

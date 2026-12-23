@@ -165,45 +165,69 @@
     "publish_at": "2026-12-25T18:00:00-06:00"
   },
   {
-    "file": "videos/Escape-The-Matrix.mp4",
+    "file": "Escape-The-Matrix.mp4",
     "title": "Everyone walks the same way. He turned around. #shorts",
     "status": "scheduled",
     "youtube_id": "lGDizJor78Y",
-    "publish_at": "2026-12-26T12:00:00-06:00"
+    "publish_at": "2026-12-26T12:00:00-06:00",
+    "when": "Sat Dec 26 · 12:00 PM",
+    "length": "16s",
+    "description": "Everyone walks the same way. Nobody asks where it goes.\n\nTrading isn't the easy way out. It's a skill, and it takes work.\n\nWant to learn it? Join the Discord, link in bio.\n\nNot financial advice.\n#daytrading #futurestrading #tradingmindset #escapethematrix #shorts",
+    "id": 16
   },
   {
-    "file": "videos/The-Strings.mp4",
+    "file": "The-Strings.mp4",
     "title": "You think you're trading. Your feelings are. #shorts",
     "status": "scheduled",
     "youtube_id": "7wXjI84oN6w",
-    "publish_at": "2026-12-26T18:00:00-06:00"
+    "publish_at": "2026-12-26T18:00:00-06:00",
+    "when": "Sat Dec 26 · 6:00 PM",
+    "length": "17s",
+    "description": "FOMO, greed and revenge will trade your account for you if you let them. Cut the strings.\n\nTrade the plan, not the feeling.\n\nWant to learn it? Join the Discord, link in bio.\n\nNot financial advice.\n#daytrading #futurestrading #tradingmindset #escapethematrix #shorts",
+    "id": 17
   },
   {
-    "file": "videos/The-Wheel.mp4",
+    "file": "The-Wheel.mp4",
     "title": "Always busy. Going nowhere. #shorts",
     "status": "scheduled",
     "youtube_id": "kN4PKyij2zc",
-    "publish_at": "2026-12-27T00:00:00-06:00"
+    "publish_at": "2026-12-27T00:00:00-06:00",
+    "when": "Sun Dec 27 · 12:00 AM",
+    "length": "17s",
+    "description": "27 trades in a day isn't a strategy. It's a hamster wheel.\n\nFewer trades. Better trades.\n\nWant to learn it? Join the Discord, link in bio.\n\nNot financial advice.\n#daytrading #futurestrading #tradingmindset #escapethematrix #shorts",
+    "id": 18
   },
   {
-    "file": "videos/The-Signal.mp4",
+    "file": "The-Signal.mp4",
     "title": "The chat says BUY. So everybody runs. #shorts",
     "status": "scheduled",
     "youtube_id": "YGXyCDlanoo",
-    "publish_at": "2026-12-27T06:00:00-06:00"
+    "publish_at": "2026-12-27T06:00:00-06:00",
+    "when": "Sun Dec 27 · 6:00 AM",
+    "length": "17s",
+    "description": "The chat says buy. Everybody runs. The chat says sell. Everybody runs back.\n\nRead the chart, not the chat.\n\nWant to learn it? Join the Discord, link in bio.\n\nNot financial advice.\n#daytrading #futurestrading #tradingmindset #escapethematrix #shorts",
+    "id": 19
   },
   {
-    "file": "videos/Every-Loss-Is-A-Step.mp4",
+    "file": "Every-Loss-Is-A-Step.mp4",
     "title": "Most traders quit right here. He climbed. #shorts",
     "status": "scheduled",
     "youtube_id": "FO9ZPjbiQ2A",
-    "publish_at": "2026-12-27T12:00:00-06:00"
+    "publish_at": "2026-12-27T12:00:00-06:00",
+    "when": "Sun Dec 27 · 12:00 PM",
+    "length": "18s",
+    "description": "No stop loss. FOMO entry. Revenge trade. Too much size. No plan.\n\nEvery loss is a step, if you write it down and fix it.\n\nWant to learn it? Join the Discord, link in bio.\n\nNot financial advice.\n#daytrading #futurestrading #tradingmindset #escapethematrix #shorts",
+    "id": 20
   },
   {
-    "file": "videos/Two-Doors.mp4",
+    "file": "Two-Doors.mp4",
     "title": "Everybody wants the big door. #shorts",
     "status": "scheduled",
     "youtube_id": "HBOig6p67kU",
-    "publish_at": "2026-12-27T18:00:00-06:00"
+    "publish_at": "2026-12-27T18:00:00-06:00",
+    "when": "Sun Dec 27 · 6:00 PM",
+    "length": "18s",
+    "description": "Everybody lines up for get rich quick. It just sends you back in line.\n\nNo shortcut. Do the work: backtest, journal, manage your risk, repeat.\n\nWant to learn it? Join the Discord, link in bio.\n\nNot financial advice.\n#daytrading #futurestrading #tradingmindset #escapethematrix #shorts",
+    "id": 21
   }
 ]

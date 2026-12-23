@@ -47,3 +47,7 @@ trading Shorts.
 
 ## 15s videos: sound
 - No generated beat and no ticking. Upload them silent, then add real music (YouTube editor on desktop, or a trending song in the phone app).
+
+## Matrix series (2D stick figure, approved Dec 22 2026)
+- Flat 2D white stick figure, round head, dark background, teal door with a chart at the end, 60 fps with motion blur. No 3D.
+- Show Samm each new video before scheduling. Upload silent, then add a phonk track in the YouTube editor.

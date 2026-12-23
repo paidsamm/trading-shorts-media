@@ -170,5 +170,40 @@
     "status": "scheduled",
     "youtube_id": "lGDizJor78Y",
     "publish_at": "2026-12-26T12:00:00-06:00"
+  },
+  {
+    "file": "videos/The-Strings.mp4",
+    "title": "You think you're trading. Your feelings are. #shorts",
+    "status": "scheduled",
+    "youtube_id": "7wXjI84oN6w",
+    "publish_at": "2026-12-26T18:00:00-06:00"
+  },
+  {
+    "file": "videos/The-Wheel.mp4",
+    "title": "Always busy. Going nowhere. #shorts",
+    "status": "scheduled",
+    "youtube_id": "kN4PKyij2zc",
+    "publish_at": "2026-12-27T00:00:00-06:00"
+  },
+  {
+    "file": "videos/The-Signal.mp4",
+    "title": "The chat says BUY. So everybody runs. #shorts",
+    "status": "scheduled",
+    "youtube_id": "YGXyCDlanoo",
+    "publish_at": "2026-12-27T06:00:00-06:00"
+  },
+  {
+    "file": "videos/Every-Loss-Is-A-Step.mp4",
+    "title": "Most traders quit right here. He climbed. #shorts",
+    "status": "scheduled",
+    "youtube_id": "FO9ZPjbiQ2A",
+    "publish_at": "2026-12-27T12:00:00-06:00"
+  },
+  {
+    "file": "videos/Two-Doors.mp4",
+    "title": "Everybody wants the big door. #shorts",
+    "status": "scheduled",
+    "youtube_id": "HBOig6p67kU",
+    "publish_at": "2026-12-27T18:00:00-06:00"
   }
 ]

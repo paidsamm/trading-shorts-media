@@ -54,5 +54,29 @@
   "thumb_offset": 4500,
   "status": "scheduled",
   "time_ct": "2026-12-27 19:00"
+ },
+ {
+  "id": 8,
+  "file": "8-race-RACE.mp4",
+  "caption": "Same loss. Three different years. Which one are you: motivation, revenge or discipline?\n\nComment RACE for the Discord 👇\n\n#daytrading #futurestrading #tradingpsychology #nasdaq #propfirm",
+  "thumb_offset": 3600,
+  "status": "queued",
+  "time_ct": "2026-12-28 12:00"
+ },
+ {
+  "id": 9,
+  "file": "9-dominoes-CHAIN.mp4",
+  "caption": "It's never the last trade. What was your first domino?\n\nComment CHAIN for the Discord 👇\n\n#daytrading #futurestrading #tradingpsychology #nasdaq #propfirm",
+  "thumb_offset": 1300,
+  "status": "queued",
+  "time_ct": "2026-12-28 19:00"
+ },
+ {
+  "id": 10,
+  "file": "10-press-PLAN.mp4",
+  "caption": "What broke you first: no stop, revenge or ego?\n\nComment PLAN for the Discord 👇\n\n#daytrading #futurestrading #tradingpsychology #nasdaq #propfirm",
+  "thumb_offset": 8300,
+  "status": "queued",
+  "time_ct": "2026-12-29 12:00"
  }
 ]

@@ -37,6 +37,53 @@
    "notes": [
     "YouTube read failed: Windsor.ai daily YouTube API quota used up; no tracked video (id 22+) is due before 2026-12-26 06:00 CT"
    ]
+  },
+  {
+   "time": "2026-12-25T09:19:47-06:00",
+   "followers": 9,
+   "instagram": [
+    {
+     "id": 1,
+     "media_id": "18003756572831030",
+     "posted_at": "2026-12-24T23:18:47+0000",
+     "hours_since_post": 16.02,
+     "views": 442,
+     "reach": 386,
+     "likes": 11,
+     "comments": 2,
+     "saves": 2,
+     "shares": 0,
+     "avg_watch_ms": 6053,
+     "skip_rate": 0.325
+    },
+    {
+     "id": 11,
+     "media_id": "18121322978035154",
+     "posted_at": "2026-12-25T02:42:29+0000",
+     "hours_since_post": 12.62,
+     "views": 1163,
+     "reach": 1051,
+     "likes": 10,
+     "comments": 0,
+     "saves": 2,
+     "shares": 0,
+     "avg_watch_ms": 7505,
+     "skip_rate": 0.416
+    }
+   ],
+   "youtube": [
+    {
+     "id": 22,
+     "video_id": "e-JdhT4Qa54",
+     "title": "Traders: don't get stuck here 🪓 #shorts",
+     "publish_at": "2026-12-26T06:00:00-06:00",
+     "hours_since_post": null,
+     "views": 1
+    }
+   ],
+   "notes": [
+    "YouTube id 22 is not public yet; it is scheduled for 2026-12-26 06:00 CT"
+   ]
   }
  ]
 }

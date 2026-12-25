@@ -110,5 +110,37 @@
   "thumb_offset": 6200,
   "status": "queued",
   "time_ct": "2026-12-31 12:00"
+ },
+ {
+  "id": 15,
+  "file": "15-new-year-NEW.mp4",
+  "caption": "What are you dropping before midnight? 🎆\n\nComment NEW for the Discord 👇\n\n#daytrading #futurestrading #tradingpsychology #nasdaq #propfirm",
+  "thumb_offset": 1400,
+  "status": "queued",
+  "time_ct": "2026-12-31 19:00"
+ },
+ {
+  "id": 16,
+  "file": "16-balloon-CUT.mp4",
+  "caption": "\"It'll come back.\" How much did that sentence cost you?\n\nComment CUT for the Discord 👇\n\n#daytrading #futurestrading #tradingpsychology #nasdaq #propfirm",
+  "thumb_offset": 6000,
+  "status": "queued",
+  "time_ct": "2027-01-01 12:00"
+ },
+ {
+  "id": 17,
+  "file": "17-fomo-WAIT.mp4",
+  "caption": "Be honest: how many times did you buy the top last year?\n\nComment WAIT for the Discord 👇\n\n#daytrading #futurestrading #tradingpsychology #nasdaq #propfirm",
+  "thumb_offset": 4100,
+  "status": "queued",
+  "time_ct": "2027-01-01 19:00"
+ },
+ {
+  "id": 18,
+  "file": "18-towers-BORING.mp4",
+  "caption": "Boring or exciting: which tower are you building?\n\nComment BORING for the Discord 👇\n\n#daytrading #futurestrading #tradingpsychology #nasdaq #propfirm",
+  "thumb_offset": 5400,
+  "status": "queued",
+  "time_ct": "2027-01-02 12:00"
  }
 ]

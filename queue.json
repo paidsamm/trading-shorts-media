@@ -294,10 +294,10 @@
   {
     "id": "28",
     "when": "Thu Dec 31 · 12:00 PM",
-    "file": "7-community-PAID.mp4",
-    "length": "17s",
-    "title": "Stop trading alone #shorts",
-    "description": "Stop trading alone.\n\nJoin the free Discord, PAID Trading Community, link in bio.\n\nNot financial advice.\n#daytrading #futurestrading #tradingpsychology #nasdaq #shorts",
+    "file": "15-new-year-NEW.mp4",
+    "length": "14s",
+    "title": "Drop these 3 before 2027, traders 🎆 #shorts",
+    "description": "What are you dropping before midnight? 🎆\n\nJoin the free Discord, PAID Trading Community, link in bio.\n\nNot financial advice.\n#daytrading #futurestrading #tradingpsychology #nasdaq #shorts",
     "status": "queued",
     "publish_at": "2026-12-31T12:00:00-06:00"
   },
@@ -370,5 +370,45 @@
     "description": "How many strategies have you quit this year? Be honest.\n\nJoin the free Discord, PAID Trading Community, link in bio.\n\nNot financial advice.\n#daytrading #futurestrading #tradingpsychology #nasdaq #shorts",
     "status": "queued",
     "publish_at": "2027-01-06T12:00:00-06:00"
+  },
+  {
+    "id": "36",
+    "when": "Thu Jan 7 · 12:00 PM",
+    "file": "16-balloon-CUT.mp4",
+    "length": "14s",
+    "title": "\"It'll come back.\" It did not come back. 🎈 #shorts",
+    "description": "\"It'll come back.\" How much did that sentence cost you?\n\nJoin the free Discord, PAID Trading Community, link in bio.\n\nNot financial advice.\n#daytrading #futurestrading #tradingpsychology #nasdaq #shorts",
+    "status": "queued",
+    "publish_at": "2027-01-07T12:00:00-06:00"
+  },
+  {
+    "id": "37",
+    "when": "Fri Jan 8 · 12:00 PM",
+    "file": "17-fomo-WAIT.mp4",
+    "length": "14s",
+    "title": "He chased the green candle. Then this. #shorts",
+    "description": "Be honest: how many times did you buy the top last year?\n\nJoin the free Discord, PAID Trading Community, link in bio.\n\nNot financial advice.\n#daytrading #futurestrading #tradingpsychology #nasdaq #shorts",
+    "status": "queued",
+    "publish_at": "2027-01-08T12:00:00-06:00"
+  },
+  {
+    "id": "38",
+    "when": "Sat Jan 9 · 12:00 PM",
+    "file": "18-towers-BORING.mp4",
+    "length": "13s",
+    "title": "$50 a day vs one $5,000 swing #shorts",
+    "description": "Boring or exciting: which tower are you building?\n\nJoin the free Discord, PAID Trading Community, link in bio.\n\nNot financial advice.\n#daytrading #futurestrading #tradingpsychology #nasdaq #shorts",
+    "status": "queued",
+    "publish_at": "2027-01-09T12:00:00-06:00"
+  },
+  {
+    "id": "39",
+    "when": "Sun Jan 10 · 12:00 PM",
+    "file": "7-community-PAID.mp4",
+    "length": "17s",
+    "title": "Stop trading alone #shorts",
+    "description": "Stop trading alone.\n\nJoin the free Discord, PAID Trading Community, link in bio.\n\nNot financial advice.\n#daytrading #futurestrading #tradingpsychology #nasdaq #shorts",
+    "status": "queued",
+    "publish_at": "2027-01-10T12:00:00-06:00"
   }
 ]

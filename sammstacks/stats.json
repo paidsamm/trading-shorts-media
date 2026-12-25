@@ -84,6 +84,78 @@
    "notes": [
     "YouTube id 22 is not public yet; it is scheduled for 2026-12-26 06:00 CT"
    ]
+  },
+  {
+   "time": "2026-12-25T13:19:50-06:00",
+   "followers": 9,
+   "instagram_data_as_of": "2026-12-25T09:20:15-06:00",
+   "instagram": [
+    {
+     "id": 1,
+     "media_id": "18003756572831030",
+     "posted_at": "2026-12-24T23:18:47+0000",
+     "hours_since_post": 16.02,
+     "views": 442,
+     "reach": 386,
+     "likes": 11,
+     "comments": 2,
+     "saves": 2,
+     "shares": 0,
+     "avg_watch_ms": 6053,
+     "skip_rate": 0.325
+    },
+    {
+     "id": 11,
+     "media_id": "18121322978035154",
+     "posted_at": "2026-12-25T02:42:29+0000",
+     "hours_since_post": 12.63,
+     "views": 1163,
+     "reach": 1051,
+     "likes": 10,
+     "comments": 0,
+     "saves": 2,
+     "shares": 0,
+     "avg_watch_ms": 7505,
+     "skip_rate": 0.416
+    },
+    {
+     "id": 2,
+     "media_id": null,
+     "posted_at": "2026-12-25T18:01:19+0000",
+     "hours_since_post": 1.31,
+     "views": null,
+     "reach": null,
+     "likes": null,
+     "comments": null,
+     "saves": null,
+     "shares": null,
+     "avg_watch_ms": null,
+     "skip_rate": null
+    }
+   ],
+   "youtube": [
+    {
+     "id": 22,
+     "video_id": "e-JdhT4Qa54",
+     "title": "Traders: don't get stuck here 🪓 #shorts",
+     "publish_at": "2026-12-25T02:46:53+00:00",
+     "hours_since_post": 16.55,
+     "views": 1
+    },
+    {
+     "id": 23,
+     "video_id": "Cj_BteFcfyY",
+     "title": "100 traders start the year. How many are left? #shorts",
+     "publish_at": "2026-12-26T06:00:00-06:00",
+     "hours_since_post": null,
+     "views": 0
+    }
+   ],
+   "notes": [
+    "Instagram numbers and followers are Windsor.ai's cached copy (see instagram_data_as_of), same as the previous snapshot; the plan has no on-demand refresh. hours_since_post for ids 1 and 11 is the age at that time.",
+    "Instagram id 2 was posted (Windsor.ai action log, posted_at is the log time) but is not in the cached data yet, so its numbers are null",
+    "YouTube id 22 reads as public with publish time 2026-12-24 20:46 CT, although queue.json says 2026-12-26 06:00 CT; the previous snapshot's note that it was not public may be wrong. Id 23 is still private."
+   ]
   }
  ]
 }

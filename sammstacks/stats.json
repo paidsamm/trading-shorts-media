@@ -1,0 +1,42 @@
+{
+ "snapshots": [
+  {
+   "time": "2026-12-24T21:19:28-06:00",
+   "followers": 8,
+   "instagram": [
+    {
+     "id": 1,
+     "media_id": "18003756572831030",
+     "posted_at": "2026-12-24T23:18:47+0000",
+     "hours_since_post": 4.01,
+     "views": 294,
+     "reach": 238,
+     "likes": 7,
+     "comments": 2,
+     "saves": 2,
+     "shares": 0,
+     "avg_watch_ms": 6597,
+     "skip_rate": 0.276
+    },
+    {
+     "id": 11,
+     "media_id": "18121322978035154",
+     "posted_at": "2026-12-25T02:42:29+0000",
+     "hours_since_post": 0.62,
+     "views": 86,
+     "reach": 2,
+     "likes": 2,
+     "comments": 0,
+     "saves": 0,
+     "shares": 0,
+     "avg_watch_ms": 11803,
+     "skip_rate": 0.013
+    }
+   ],
+   "youtube": null,
+   "notes": [
+    "YouTube read failed: Windsor.ai daily YouTube API quota used up; no tracked video (id 22+) is due before 2026-12-26 06:00 CT"
+   ]
+  }
+ ]
+}

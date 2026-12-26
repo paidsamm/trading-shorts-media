@@ -1,0 +1,4 @@
+const wash=(a,b,t,sp=.12)=>{o.fillStyle=a;o.fillRect(0,0,W,H);o.save();o.globalAlpha=.16;o.translate(540,820);o.rotate(t*sp);for(let k=0;k<12;k++){o.rotate(PI2/12);if(k%2){o.fillStyle=b;o.beginPath();o.moveTo(0,0);o.lineTo(1600,-220);o.lineTo(1600,220);o.fill()}}o.restore()};
+const rr=(x,y,w,h,r,c)=>{o.fillStyle=c;o.beginPath();o.roundRect(x,y,w,h,r);o.fill()},strk=(s,x,y,sz,c,mw=980)=>{o.font=`400 ${sz}px Anton`;const w=o.measureText(s).width;if(w>mw){sz*=mw/w;o.font=`400 ${sz}px Anton`}o.textAlign='center';o.textBaseline='middle';o.lineJoin='round';o.lineWidth=sz*.18;o.strokeStyle='#0b0910';o.strokeText(s,x,y);o.fillStyle=c;o.fillText(s,x,y)};
+const popT=(t,a,s,y,sz,c,mw=960)=>{if(t<a)return;const k=bk((t-a)/.2);pop(540,y,k,()=>strk(s,0,0,sz,c,mw))};
+const heart=(x,y,s,c)=>{o.save();o.translate(x,y);o.scale(s,s);o.fillStyle=c;o.beginPath();o.moveTo(0,14);o.bezierCurveTo(-30,-8,-16,-28,0,-12);o.bezierCurveTo(16,-28,30,-8,0,14);o.fill();o.restore()};

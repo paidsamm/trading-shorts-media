@@ -1,0 +1,54 @@
+<!doctype html><meta charset=utf8><style>body{margin:0;background:#000}</style><canvas id=o width=1080 height=1920></canvas><script type=module>
+const MODE=new URLSearchParams(location.search).get('s'),J=await(await fetch('t16_'+MODE+'.json')).json(),D=await(await fetch('sim17.json')).json(),SG=J.segs,Q=Object.fromEntries(SG.map(s=>[s.n,s])),W=1080,H=1920,END=J.dur;
+for(const f of['900 60px Montserrat','800 60px Montserrat','700 60px Montserrat','400 60px Anton'])await document.fonts.load(f);
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),lp=(a,b,t)=>a+(b-a)*t,eo=x=>1-(1-cl(x))**3,ei=x=>cl(x)**3,sm=x=>{x=cl(x);return x*x*(3-2*x)},bk=x=>{x=cl(x)-1;return x*x*(2.9*x+1.9)+1};
+const rnd=s=>{let a=s*7919+13;return()=>{a=(a*16807)%2147483647;return a/2147483647}};
+const EV=[],ev=(t,k,a=1,d=0)=>EV.push({t,k,a,d}),at=(n,f=0)=>Q[n].t+Q[n].L*f;window.EV=EV;window.BED={turn:0,fast:1};
+const RED=/^(fucking|cursed|thousand|gone|half|lose|revenge|clicks|B|eight)$/i,GOLD=/^(ninety|three|smaller|size|math|pass|laptop|close|seven|hundred|thirty)$/i;
+const mkc=()=>{const c=document.createElement('canvas');c.width=W;c.height=H;return c.getContext('2d')},o=document.getElementById('o').getContext('2d'),oC=mkc();
+const spr=(col,r,gl)=>{const c=document.createElement('canvas');c.width=c.height=96;const g=c.getContext('2d');if(gl){const q=g.createRadialGradient(48,48,r*.6,48,48,46);q.addColorStop(0,col);q.addColorStop(1,'rgba(0,0,0,0)');g.globalAlpha=gl;g.fillStyle=q;g.fillRect(0,0,96,96);g.globalAlpha=1}const q=g.createRadialGradient(48-r*.35,48-r*.4,r*.1,48,48,r);q.addColorStop(0,'#fff');q.addColorStop(.45,col);q.addColorStop(1,col);g.fillStyle=q;g.beginPath();g.arc(48,48,r,0,7);g.fill();return c};
+const SP={w:spr('#dfe6f5',24,.14),g:spr('#ffc93a',26,.4),r:spr('#ff3352',26,.45),c:spr('#35e08a',24,.25)};
+const dot=(s,x,y,r)=>{const k=r*4;o.drawImage(SP[s],x-k/2,y-k/2,k,k)};
+const tx=(t,x,y,s,c='#fff',f='Anton',w=400,al='center',mw=1000)=>{o.font=`${w} ${s}px ${f}`;const m=o.measureText(t).width;if(m>mw){s*=mw/m;o.font=`${w} ${s}px ${f}`}o.textAlign=al;o.textBaseline='middle';o.fillStyle=c;o.fillText(t,x,y)};
+const pop=(x,y,k,fn)=>{o.save();o.translate(x,y);o.scale(k,k);fn();o.restore()};
+const key=(t,K)=>{if(t<=K[0][0])return K[0][1];for(let i=1;i<K.length;i++)if(t<K[i][0]){const[a,b]=[K[i-1],K[i]];return lp(a[1],b[1],(t-a[0])/(b[0]-a[0]))}return K.at(-1)[1]};
+const inv=(d,K)=>{for(let i=1;i<K.length;i++)if(d<=K[i][1]&&K[i][1]>K[i-1][1])return lp(K[i-1][0],K[i][0],(d-K[i-1][1])/(K[i][1]-K[i-1][1]));return K.at(-1)[0]};
+// backdrop: soft light and slow candles
+const bgc=mkc();{const g=bgc,q=g.createLinearGradient(0,0,0,H);q.addColorStop(0,'#1a1440');q.addColorStop(.5,'#0f1230');q.addColorStop(1,'#080916');g.fillStyle=q;g.fillRect(0,0,W,H);const z=g.createRadialGradient(540,760,60,540,760,900);z.addColorStop(0,'rgba(110,90,255,.28)');z.addColorStop(1,'rgba(0,0,0,0)');g.fillStyle=z;g.fillRect(0,0,W,H)}
+const cr=rnd(12),CN=[...Array(26)].map((_,i)=>({y:cr()*900+500,h:60+cr()*220,u:cr()>.5}));
+const back=t=>{o.drawImage(bgc.canvas,0,0);o.globalAlpha=.07;CN.forEach((c,i)=>{const x=((i*92-t*46)%2392+2392)%2392-120;o.fillStyle=c.u?'#35e08a':'#ff3352';o.fillRect(x,c.y,46,c.h);o.fillRect(x+20,c.y-50,6,c.h+100)});o.globalAlpha=1};
+const cta=(t,w)=>{const a=END-1.75,k=bk((t-a)/.25);if(t<a)return;pop(540,205,k,()=>{o.fillStyle='#ffd21f';o.shadowColor='rgba(0,0,0,.5)';o.shadowBlur=30;o.beginPath();o.roundRect(-440,-78,880,156,48);o.fill();o.shadowBlur=0;tx(`COMMENT "${w}"`,0,-18,76,'#14101f','Anton',400,'center',820);tx('and I’ll send you the free Discord',0,45,34,'#14101f','Montserrat',800)})};
+const ttl=(t,a,b)=>{if(t>END-1.75)return;tx(a,540,165,78,'#fff');tx(b,540,248,54,'#ffd21f')};
+const fine=(s,y=1385)=>tx(s,540,y,25,'rgba(255,255,255,.62)','Montserrat',700);
+const fall=(p,e)=>{const x=p.x+(p.q-.5)*260*e,y=p.y-190*e*(.4+p.q)+1500*e*e,k=sm((e-.25)/.6);return[lp(x,p.rx,k),Math.min(y,p.ry)]};
+const heap=(L,cx,cols,sp)=>L.filter(p=>!p.w).sort((a,b)=>a.T-b.T).forEach((p,i)=>{const r=Math.floor(i/cols);p.rx=cx+(i%cols-(cols-1)/2+(r%2?.25:-.25))*sp;p.ry=1896-r*sp*.86});
+let shake=0,scene;const jolt=(t,x,a=14)=>{const e=t-x;if(e>0&&e<.5)shake=Math.max(shake,a*Math.exp(-e*9))};
+const blips=(T,k,a,min,up)=>{let last=-9,i=0;T.sort((x,y)=>x-y).forEach(x=>{if(x-last>min){ev(x,k,a,up?i++:0);last=x}})};
+
+const PI2=Math.PI*2;
+
+if(MODE=='wrap'){
+const T=[0,2.5,5.2,8.6,11.4,14.2,17.0,20.2],BGc=[['#1b1140','#ff4a63'],['#3b0d1c','#ff5a3a'],['#10203f','#5aa2ff'],['#2a0f3d','#b45aff'],['#0d3328','#2fe08a'],['#3a2606','#ffc42e'],['#16181f','#ff3352'],['#1b1140','#ffc42e']];
+const pt=[...Array(60)].map((_,i)=>{const r=rnd(i+3);r();return[r(),r(),r(),r()]});
+T.forEach((x,i)=>{ev(x+.02,i?'whoosh':'thud',.9,.4);ev(x+.12,'thud',.7)});for(let i=0;i<14;i++)ev(T[1]+.45+i*.085,'tick',.9);[0,1,2].forEach(i=>ev(T[2]+.5+i*.55,'thud',.9));for(let i=0;i<20;i++)ev(T[3]+.4+i*.06,'blip',.4,i%12);for(let i=0;i<12;i++)ev(T[4]+.4+i*.09,'clank',.25);ev(T[5]+1.15,'buzz',1.1);ev(T[5]+1.2,'ooh',.8,1.1);ev(T[6]+.7,'growl',1.1,.8);ev(T[6]+1.0,'thud',1.5);ev(T[7]+.5,'win',1);
+const num=(t,a,d,n)=>Math.round(n*eo((t-a)/d));
+const big=(s,y,sz,c,t,a,mw=960)=>{const k=bk((t-a)/.22);if(t<a)return;pop(540,y,k,()=>tx(s,0,0,sz,c,'Anton',400,'center',mw))},sml=(s,y,c='rgba(255,255,255,.82)',sz=46)=>tx(s,540,y,sz,c,'Montserrat',800,'center',940);
+scene=t=>{let i=0;T.forEach((x,k)=>{if(t>=x)i=k});const u=t-T[i],[c1,c2]=BGc[i];o.fillStyle=c1;o.fillRect(0,0,W,H);const rr=1500*eo(u/.45);if(i&&u<.45){o.fillStyle=BGc[i-1][0];o.fillRect(0,0,W,H);o.fillStyle=c1;o.beginPath();o.arc(540,960,rr,0,7);o.fill()}
+o.save();o.globalAlpha=.22;o.translate(540,900);o.rotate(t*.22);for(let k=0;k<12;k++){o.rotate(PI2/12);o.fillStyle=k%2?c2:'transparent';o.beginPath();o.moveTo(0,0);o.lineTo(1500,-200);o.lineTo(1500,200);o.fill()}o.restore();
+o.globalAlpha=.5;pt.forEach(([a,b,c,d])=>{const y=((b*2100-t*(120+200*c))%2100+2100)%2100-90;o.fillStyle=d>.5?c2:'#fff';o.save();o.translate(a*1080,y);o.rotate(t*2*c+a*6);const s=10+c*16;o.fillRect(-s/2,-s,s,s*2);o.fillRect(-2,-s*1.7,4,s*3.4);o.restore()});o.globalAlpha=1;
+for(let k=0;k<8;k++){o.fillStyle='rgba(255,255,255,.25)';o.beginPath();o.roundRect(60+k*121,120,112,9,5);o.fill();const p=k<i?1:k==i?cl(u/((T[i+1]||END)-T[i])):0;if(p>0){o.fillStyle='#fff';o.beginPath();o.roundRect(60+k*121,120,112*p,9,5);o.fill()}}
+if(i==0){big('YOUR 2026',650,230,'#fff',t,.0);big('TRADING YEAR',880,190,'#ffd21f',t,.25);if(u>.9)sml('Be honest while you watch this.',1060)}
+if(i==1){sml('Evals you bought',430);const n=num(u,.4,1.3,14);for(let k=0;k<n;k++){const e=cl((u-.4-k*.085)/.2),x=540+((k*53)%7-3)*62,y=1120-k*9;o.save();o.translate(x,lp(300,y,eo(e)));o.rotate(((k*29)%9-4)*.06);o.fillStyle=k%2?'#fff':'#ffe3d8';o.shadowColor='rgba(0,0,0,.4)';o.shadowBlur=20;o.beginPath();o.roundRect(-170,-100,340,200,24);o.fill();o.shadowBlur=0;tx('50K EVAL',0,-26,64,'#3b0d1c');tx(k%3==1?'RESET':'“LAST ONE”',0,48,40,'#ff5a3a');o.restore()}big(n,680,360,'#ffd21f',t,T[1]+.35);if(u>1.7)sml('“This one’s different.”',1370,'#fff',52)}
+if(i==2){sml('Your most played setups',400);[['1','REVENGE',1,'#ff4a63'],['2','FOMO LONG',.78,'#ffd21f'],['3','“IT’LL COME BACK”',.6,'#5aa2ff']].forEach((q,k)=>{const e=eo((u-.45-k*.55)/.4);if(e<=0)return;const y=600+k*230;o.fillStyle='rgba(255,255,255,.10)';o.beginPath();o.roundRect(90,y-85,900,170,34);o.fill();o.fillStyle=q[3];o.beginPath();o.roundRect(90,y-85,Math.max(70,900*q[2]*e),170,34);o.fill();tx(q[0],160,y+4,110,'rgba(255,255,255,.95)');tx(q[1],235,y+4,86,'#fff','Anton',400,'left',720)});if(u>2.3)sml('Not on the list: your actual setup.',1330,'#fff',46)}
+if(i==3){sml('What you said the most',430);big('“ONE MORE',680,210,'#fff',t,T[3]+.2);big('TRADE”',900,240,'#ffd21f',t,T[3]+.4);const n=num(u,.4,1.4,412);tx(n+' TIMES',540,1140,110,'#e2b8ff')}
+if(i==4){sml('Stops you moved',430);const n=num(u,.4,1.3,96);big(n,700,360,'#fff',t,T[4]+.3);const y=1000+130*eo((u-.5)/1.6);o.strokeStyle='#ff3352';o.lineWidth=12;o.setLineDash([44,26]);o.beginPath();o.moveTo(110,y);o.lineTo(970,y);o.stroke();o.setLineDash([]);o.fillStyle='#ff3352';o.beginPath();o.roundRect(640,y-46,300,92,20);o.fill();tx('STOP',790,y+4,62,'#fff');if(u>1.6)sml('“Just giving it room.”',1330,'#fff',52)}
+if(i==5){sml('Times you closed the laptop',430,'#fff',50);sml('after two losses',500,'#fff',50);if(u<1.15)tx('...',540,800,260,'#fff');else big('0',860,470,'#ffd21f',t,T[5]+1.15)}
+if(i==6){sml('Your trader type',430);if(u>.7){big('REVENGE',720,300,'#ff3352',t,T[6]+.7);if(u>1.3){sml('Rare skill: turning one bad trade',960,'#fff',46);sml('into six.',1025,'#fff',46)}if(u>1.9)sml('It’s fixable.',1180,'#ffd21f',60)}}
+if(i==7){big('SEND THIS',620,220,'#fff',t,T[7]+.05);big('TO YOUR TRADING GROUP',820,120,'#ffd21f',t,T[7]+.25);if(u>.8)sml('Comment your number of evals.',1010,'#fff',50);if(u>1.3)sml('Mine’s embarrassing too.'.replace('Mine’s embarrassing too.','2027 doesn’t have to look like this.'),1090,'#e6dcff',42)}
+T.forEach(x=>jolt(t,x,10));jolt(t,T[5]+1.15,24);jolt(t,T[6]+.7,20)}}
+const cap=(o,txt,L,t)=>{const raw=txt.split(' '),ex=w=>w.length+1.6+(/[.,?]$/.test(w)?2.2:0),tot=raw.reduce((a,w)=>a+ex(w),0);let acc=0,cur=null,ct=0;raw.forEach(w=>{const a=acc/tot*L;if(t-.03>=a){cur=w.replace(/[.,?]/g,'');ct=t-.03-a}acc+=ex(w)});
+if(cur&&t<L+.4){const c=RED.test(cur)?'#ff2f4d':GOLD.test(cur)?'#ffd21f':'#fff',sz=c=='#fff'?106:132,z=.7+.3*bk(ct/.1);o.save();o.translate(W/2,1515);o.scale(z,z);o.textAlign='center';o.textBaseline='alphabetic';o.lineJoin='round';o.font=`900 ${sz}px Montserrat`;const mw=o.measureText(cur).width;if(mw>940)o.scale(940/mw,940/mw);o.lineWidth=sz*.2;o.strokeStyle='#0b0910';o.strokeText(cur,0,0);o.fillStyle=c;o.fillText(cur,0,0);o.restore()}};
+window.renderAt=(T0,one)=>{let i=0;SG.forEach((s,k)=>{if(T0>=s.t-.05)i=k});const s=SG[i],t=Math.max(0,T0-s.t+.05);shake=0;back(T0);o.save();scene(T0);o.restore();if(shake>.5){const c=mkS();c.drawImage(o.canvas,0,0);o.drawImage(c.canvas,shake*Math.sin(T0*97)-10,shake*Math.cos(T0*113)-18,W+20,H+36)}
+if(!one)oC.drawImage(o.canvas,0,0);cap(o,s.s,s.lu,t);const A=o.canvas.toDataURL('image/jpeg',.93);if(one)return A;cap(oC,s.c,s.lc,t);return A+'|'+oC.canvas.toDataURL('image/jpeg',.93)};
+let sc_=null;const mkS=()=>sc_||(sc_=mkc());scene(0);window.ready=1;
+</script>

@@ -78,7 +78,7 @@ rr=np.random.default_rng(21)
 def vor(p,cell,seed,warp):
     q=np.random.default_rng(seed);n=int(1.04*1.9*.46/cell**3);S=np.stack([q.uniform(-.52,.52,n),q.uniform(-.05,1.92,n),q.uniform(-.22,.26,n)],-1);w=np.stack([noise([p[:,i].astype(F)+o for i in range(3)],2.2,1) for o in(0,3.1,7.7)],-1)*warp+np.stack([noise([p[:,i].astype(F)+o for i in range(3)],7,0) for o in(0,3.1,7.7)],-1)*warp*.55+np.stack([noise([p[:,i].astype(F)+o for i in range(3)],15,0) for o in(1,4.1,8.7)],-1)*warp*.10
     dd,_=cKDTree(S).query(p+w,k=2);return (dd[:,1]-dd[:,0])/2
-v,n,f,A=mesh(D,mlo,h,(.008,.03,.07));c1=vor(v,.17,31,.075);c2=vor(v,.075,32,.045);ds=np.linalg.norm((v-np.array((.03,1.30,.08)))*np.array((1,.72,1)),axis=1);bth=np.clip(ds/1.15*.62+.24*noise([v[:,i].astype(F) for i in range(3)],1.6,1)+.20*noise([v[:,i].astype(F) for i in range(3)],2.6,1),.02,1.0)
+v,n,f,A=mesh(D,mlo,h,(.008,.03,.07));c1=vor(v,.17,31,.075);c2=vor(v,.075,32,.045);ds=np.linalg.norm((v-np.array((.03,1.30,.08)))*np.array((1,.72,1)),axis=1);bth=np.clip(ds/1.15*.62+.24*noise([v[:,i].astype(F) for i in range(3)],1.6,1)+.20*noise([v[:,i].astype(F) for i in range(3)],2.6,1),.02,1.0)+1.4*np.exp(-((v[:,0]/.10)**2+((v[:,1]-.90)/.10)**2+((v[:,2]-.07)/.12)**2))
 vi,f2,uv=boxuv(v,n,f,1.0);wi,ww=weights(v,BN,.014);c=np.repeat(A[:,None],3,1)
 base_emit=emit;emit('stone',v[vi],n[vi],f2,uv,c[vi],wi[vi],ww[vi]);b=np.stack([c1,c2,bth],-1)[vi].astype(F).tobytes();OUT['stone']['ck']=[off,len(vi)*3,'float32'];BIN.append(b);off+=len(b)
 # candles that fill the body

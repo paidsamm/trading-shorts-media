@@ -1,5 +1,4 @@
-# 30 "Thin Ice" style reels (START ONLY AFTER SAMM PICKS THE CHARACTER: 1 Explorer / 2 Trader / 3 Faceless)
-Calm, cinematic, 24 fps, 2-4 word captions, trading revealed halfway, clean language, ending: save line + $29 book + free Discord.
+# 30 "Thin Ice" style reels. Samm picked (Dec 26): Cracked Stone, and Candle Man in a black PAID hoodie (hood up). Approval reel: Thin Ice Candle Man. START ONLY AFTER HE APPROVES IT.
 ## 18 trading-lesson endings
 1 rope bridge, loses a plank per trade | 2 lighthouse ignored | 3 climbing past the turnaround time | 4 lantern oil running out (drawdown) | 5 digging deeper to get out | 6 campfire fed with his own coat (reset fees) | 7 chasing a deer off the trail (FOMO) | 8 avalanche from one shout (size) | 9 frozen compass he won't trust | 10 boat with a small leak (moved stop) | 11 two paths, footprints all go one way | 12 cave with one more turn | 13 storm shelter he walks past (no-trade day) | 14 overloaded sled (contracts) | 15 train he runs after | 16 well with a cut rope | 17 cabin door open all night (overtrading) | 18 planting in snow (patience)
 ## 12 endings: it's your mental game that needs work

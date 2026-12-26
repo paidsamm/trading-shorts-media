@@ -22,10 +22,17 @@ def boxuv(v,n,f,s):
     fn=np.abs(n[f].sum(1));ax=fn.argmax(1);key=f.astype(np.int64)*3+ax[:,None];u,inv=np.unique(key.ravel(),return_inverse=True);vi=u//3;a=u%3;p=v[vi]
     uv=np.where((a==0)[:,None],p[:,[2,1]],np.where((a==1)[:,None],p[:,[0,2]],p[:,[0,1]]))*s;return vi,inv.reshape(-1,3),uv
 OUT={};BIN=[];off=0
-def emit(name,v,n,f,uv,col,wi=None,ww=None):
+def faces(W,lash=False):
+    q=(W-HO)/HS;X=np.abs(q[:,0]);s=np.sign(q[:,0]);Y=q[:,1];Z=q[:,2];g=lambda a,b,c,sg:np.exp(-((X-a)**2+(Y-b)**2+(Z-c)**2)/sg**2);O=[]
+    ex,ey,ez=X-3.05,Y-1.0,Z-6.75;r=np.sqrt(ex*ex+ey*ey+ez*ez);tl=ey-.1*ex;f=np.ones(len(q)) if lash else np.clip((2.0-r)/.3,0,1)*np.clip((1.8-tl)/1.2,0,1)*np.clip((tl-.02)/.25,0,1)*np.clip(ez/.4,0,1);a=.66*f;d=np.zeros_like(q);d[:,1]=ey*np.cos(a)-ez*np.sin(a)-ey;d[:,2]=ez*np.cos(a)+ey*np.sin(a)-ez;O.append(d)
+    b=np.exp(-((Y-3.3)/1.5)**2)*np.clip((Z-2)/2,0,1);d=np.zeros_like(q);d[:,1]=b*(.85*np.exp(-((X-1.2)/1.7)**2)-.30*np.exp(-((X-4.9)/1.5)**2));O.append(d)
+    d=np.zeros_like(q);d[:,1]=-b*.62*np.exp(-((X-1.2)/2.0)**2);d[:,0]=-s*b*.22*np.clip(X/1,0,1);O.append(d)
+    c=g(2.7,-5.4,7.4,1.7);k=g(4.2,-1.5,5.5,2.2);d=np.zeros_like(q);d[:,0]=s*.42*c;d[:,1]=.72*c+.28*k;d[:,2]=-.18*c+.15*k;O.append(d)
+    d=np.zeros_like(q);d[:,1]=-.62*c-.12*k;d[:,0]=s*.08*c;O.append(d);return [o*HS for o in O]
+def emit(name,v,n,f,uv,col,wi=None,ww=None,mo=None):
     global off
     e=dict(nv=len(v),nf=len(f));
-    for k,a in(('p',v.astype(F)),('n',n.astype(F)),('uv',uv.astype(F)),('c',col.astype(F)),('i',f.astype(np.uint32)))+((('si',wi.astype(np.uint16)),('sw',ww.astype(F))) if wi is not None else ()):
+    for k,a in(('p',v.astype(F)),('n',n.astype(F)),('uv',uv.astype(F)),('c',col.astype(F)),('i',f.astype(np.uint32)))+((('si',wi.astype(np.uint16)),('sw',ww.astype(F))) if wi is not None else ())+tuple((f'm{i}',m.astype(F)) for i,m in enumerate(mo or [])):
         b=a.tobytes();b+=b'\0'*(-len(b)%4);e[k]=[off,a.size,a.dtype.name];BIN.append(b);off+=len(b)
     OUT[name]=e;print(name,len(v),len(f),flush=True)
 # ---------- skeleton (metres, arms 28 degrees out)
@@ -53,7 +60,7 @@ def strands(name,root,d0,d1,L,w,segs,col,bone='head',curl=0,seed=1):
     V=np.stack(V,1);Nn=np.stack(Nn,1);C=np.stack(C,1);fc=[]
     for s in range(segs):
         for k in range(3):a=s*3+k;b=s*3+(k+1)%3;fc+=[(a,b,a+3),(b,b+3,a+3)]
-    fc=np.array(fc);f=(fc[None]+(np.arange(N)*V.shape[1])[:,None,None]).reshape(-1,3);V=V.reshape(-1,3);Nn=Nn.reshape(-1,3);Nn/=np.linalg.norm(Nn,axis=1,keepdims=True);wi=np.zeros((len(V),4));wi[:,0]=BN.index(bone);ww=np.zeros((len(V),4));ww[:,0]=1;emit(name,V,Nn,f,V[:,:2]*8,C.reshape(-1,3),wi,ww)
+    fc=np.array(fc);f=(fc[None]+(np.arange(N)*V.shape[1])[:,None,None]).reshape(-1,3);V=V.reshape(-1,3);Nn=Nn.reshape(-1,3);Nn/=np.linalg.norm(Nn,axis=1,keepdims=True);wi=np.zeros((len(V),4));wi[:,0]=BN.index(bone);ww=np.zeros((len(V),4));ww[:,0]=1;emit(name,V,Nn,f,V[:,:2]*8,C.reshape(-1,3),wi,ww,[np.repeat(m,(segs+1)*3,0) for m in faces(root,name=='lash')] if name in('beard','brow','lash') else None)
 # ---------- HEAD (cm, then scaled)
 HS=.0115;HO=ar(0,1.712,.018);h=.17;lo=(-10.5,-17,-13);P=grid(lo,(10.5,13.5,13.5),h);ax=[np.abs(P[0]),P[1],P[2]];EY=(3.05,1.0,6.75)
 d=ell(P,(0,3,-1.5),(7.5,8.7,9.3));d=smin(d,ell(P,(0,-3.2,1.9),(5.9,7.6,6.7)),3);d=smin(d,ell(P,(0,-9.4,5.9),(2.5,1.8,2.0)),2.2);d=smin(d,ell(ax,(4.55,-6.0,.6),(1.55,3.0,2.8)),2.6);d=smin(d,ell(ax,(4.2,-1.0,4.9),(2.2,1.2,1.75)),2.4)
@@ -68,7 +75,7 @@ d=smin(d,cap(P,(0,-5,-2.2),(0,-17.5,-2.8),5.0,5.3),2.2);d=smin(d,cap(ax,(3.9,-7.
 v,n,f,A=mesh(d,lo,h,(.35,1.0,2.2));X,Y,Z=np.abs(v[:,0]),v[:,1],v[:,2];G=lambda a,b,c,s:np.exp(-(((X-a)**2+(Y-b)**2+(Z-c)**2)/s**2))
 skin=ar(.56,.305,.205);col=np.repeat(skin[None],len(v),0);red=.55*G(3.9,-1.8,6.6,2.4)+.62*G(0,-2.2,10.2,1.7)+.5*G(8,0,-1,3);col=col*(1-red[:,None]*ar(.08,.40,.42));lp_=np.clip(1-np.abs(Y+5.5+.02*X)/1.05-np.maximum(0,X-1.6)*.55,0,1)*(Z>6.6);col=col*(1-.75*np.clip(lp_*1.8,0,1)[:,None])+ar(.44,.155,.125)*(.75*np.clip(lp_*1.8,0,1))[:,None];col*=(1-.20*G(3.05,-.5,7.6,1.5))[:,None];stb=np.clip((-Y-2.6)/3,0,1)*(Z>-1.5)*np.clip((Z+1.5)/3,0,1)*(lp_<.12)*np.clip((Y+13)/2.5,0,1)
 nz=noise([v[:,i]*.01 for i in range(3)],22);col*=(1+.07*nz)[:,None];hl0=np.where(Z>0,4.9+.35*np.cos(X*.55),np.where(Z>-3.0,4.9-(-Z)*1.3,-3.4));sc=np.clip((Y-hl0+.25)/.8,0,1)*~((X>6.6)&(np.abs(Z+1.2)<2.2)&(Y<3.0));col=col*(1-.86*sc[:,None]);c0=col*A[:,None]**1.15*(1-.20*stb[:,None]);W=v*HS+HO;hm=(W,n,f,c0,stb)
-vi,f2,uv=boxuv(v*.01,n,f,14);wi=np.zeros((len(v),4));ww=np.zeros((len(v),4));t=np.clip((Y+15)/7,0,1);wi[:,0]=BN.index('head');wi[:,1]=BN.index('neck');wi[:,2]=BN.index('chest');ww[:,0]=t;ww[:,1]=(1-t);emit('head',W[vi],n[vi],f2,uv,c0[vi],wi[vi],ww[vi])
+vi,f2,uv=boxuv(v*.01,n,f,14);wi=np.zeros((len(v),4));ww=np.zeros((len(v),4));t=np.clip((Y+15)/7,0,1);wi[:,0]=BN.index('head');wi[:,1]=BN.index('neck');wi[:,2]=BN.index('chest');ww[:,0]=t;ww[:,1]=(1-t);emit('head',W[vi],n[vi],f2,uv,c0[vi],wi[vi],ww[vi],[m[vi] for m in faces(W)])
 CEN=HO.astype(float);r=np.random.default_rng(3)
 area=lambda f:np.linalg.norm(np.cross(v[f[:,1]]-v[f[:,0]],v[f[:,2]]-v[f[:,0]]),axis=1)
 def scatter(wt,N):
@@ -92,19 +99,20 @@ N=7000;a=r.random(N)*2*np.pi;j=r.normal(size=N)*.42;xx=(rx+.1+j)*np.cos(a);yy=(r
 # ---------- CLOTHES
 def torso(P,g=0):
     x,y,z=P;d=ell(P,(0,1.30,-.012),(.195+g,.24+g,.128+g));d=smin(d,ell(P,(0,1.05,0),(.168+g,.24+g,.122+g)),.09);a=[np.abs(x),y,z];d=smin(d,cap(a,(.05,1.475,-.015),(.165,1.445,-.012),.062+g*.8),.05);return smin(d,cap(P,(0,1.42,-.01),(0,1.54,-.012),.062+g*.6),.04)
-def jacket(name,puff,hem=.80,g=.03,hoodbulk=False):
+def jacket(name,puff,hem=.80,g=.03,hoodbulk=False,up=False):
     h=.0055;lo=(-.56,.74,-.24);P=grid(lo,(.56,1.64,.26),h);x,y,z=P;a=[np.abs(x),y,z];d=torso(P,g);S,E,H=[np.array(J[k]) for k in('shL','elL','haL')];d1,t1=cap(a,S,E,.070+g*.5,.060+g*.5,True);d2,t2=cap(a,E,H,.060+g*.5,.047+g*.45,True);arm=smin(d1,d2,.03);sa=np.where(d1<d2,t1*.285,.285+t2*.26);nn=noise(P,1.4,1);n2=noise(P,3.2,0)
     if puff:B=lambda s,p:np.abs(np.sin(np.pi*s/p))**.55;d=d-.017*(B(y+.004*nn,.082)-.6)*np.clip((1.47-y)/.05,0,1);arm=arm-.012*(B(sa+.012+.003*nn,.078)-.6);d-=.006*nn+.004*n2;arm-=.005*nn+.003*n2
     else:
         fw=np.exp(-((sa-.285)/.07)**2)+.9*np.exp(-((sa-.50)/.05)**2);arm=arm-.0065*fw*np.sin(sa*150+nn*7+z*20)-.006*nn;d=d-.007*nn-.0065*np.exp(-((y-.93)/.09)**2)*np.sin(y*120+nn*9+x*14)-.004*np.sin((y*.7+np.abs(x))*75+nn*8)*np.exp(-((np.abs(x)-.16)/.06)**2)*np.exp(-((y-1.32)/.08)**2)
     d=smin(d,arm,.022 if puff else .03);d=smax(d,-(y-hem),.008);d=smax(d,sa-.545+0*x,.004) if 0 else d;top=ell(P,(0,1.60,.0),(.082,.12,.085));d=smax(d,y-1.60,.012);d=smax(d,-top,.012)
     hb=tor(P,(0,hem+.018,0),1,.020,.168+g,.122+g)
-    base=torso(P,g+ (.008 if puff else .002));zp=np.maximum(np.abs(base)-.009,np.abs(x)-.0065);d=np.where((z>0),smin(d,np.maximum(zp,y-1.57),.003),d)
-    if hoodbulk:hd=smin(ell(P,(0,1.50,-.135),(.125,.075,.060)),tor([x,y-.35*z,z],(0,1.525,-.028),.092,.030,1.08,.95),.04)-.006*nn-.004*np.sin(x*60+nn*8);hd=smax(hd,-ell(P,(0,1.585,-.075),(.07,.06,.055)),.02);d=smin(d,hd,.008);pk=np.maximum(np.maximum(np.abs(torso(P,g+.006))-.011,np.abs(x)-(.135-.45*np.clip(y-.99,0,1))),np.abs(y-.95)-.085);d=np.where(z>0,smin(d,pk,.004),d);[None for _ in(1,)];ds=cap(a,(.040,1.50,.118),(.045,1.30,.158),.0042);d=np.minimum(d,ds)
+    base=torso(P,g+ (.008 if puff else .002));zp=np.maximum(np.abs(base)-.009,np.abs(x)-.0065);d=d if up else np.where((z>0),smin(d,np.maximum(zp,y-1.57),.003),d)
+    if up:pk=np.maximum(np.maximum(np.abs(torso(P,g+.006))-.011,np.abs(x)-(.135-.45*np.clip(y-.99,0,1))),np.abs(y-.95)-.085);d=np.where(z>0,smin(d,pk,.004),d);d=smin(d,tor(P,(0,1.515,.0),.105,.030,1.02,.95),.03);d=np.minimum(d,cap(a,(.036,1.50,.135),(.040,1.375,.166),.0042));d=np.minimum(d,ell(a,(.040,1.368,.166),(.006,.014,.006)))
+    elif hoodbulk:hd=smin(ell(P,(0,1.50,-.135),(.125,.075,.060)),tor([x,y-.35*z,z],(0,1.525,-.028),.092,.030,1.08,.95),.04)-.006*nn-.004*np.sin(x*60+nn*8);hd=smax(hd,-ell(P,(0,1.585,-.075),(.07,.06,.055)),.02);d=smin(d,hd,.008);pk=np.maximum(np.maximum(np.abs(torso(P,g+.006))-.011,np.abs(x)-(.135-.45*np.clip(y-.99,0,1))),np.abs(y-.95)-.085);d=np.where(z>0,smin(d,pk,.004),d);[None for _ in(1,)];ds=cap(a,(.040,1.50,.118),(.045,1.30,.158),.0042);d=np.minimum(d,ds)
     else:pk=np.maximum(np.maximum(np.abs(torso(P,g+.010))-.014,np.abs(a[0]-.105)-.05),np.abs(y-.93)-.055);fl=np.maximum(np.maximum(np.abs(torso(P,g+.016))-.013,np.abs(a[0]-.105)-.054),np.abs(y-.978)-.016);d=np.where(z>0,smin(d,smin(pk,fl,.003),.004),d);d=smin(d,tor(P,(0,1.545,-.005),.098,.026,1,.95),.02)
     cloth(name,d,lo,h,['hip','spine','chest','neck','shL','elL','shR','elR'],3.2,sig=.016)
-jacket('parka',True);jacket('hoodie',False,hem=.86,g=.022,hoodbulk=True)
-h=.0055;lo=(-.27,.03,-.2);P=grid(lo,(.27,1.06,.2),h);x,y,z=P;a=[np.abs(x),y,z];H,K,A_=[np.array(J[k]) for k in('hpL','knL','anL')];nn=noise(P,1.5,1);d=smin(cap(a,H,K,.092,.066),cap(a,K,A_,.066,.060),.03);d=smin(d,ell(P,(0,.96,-.005),(.160,.115,.112)),.05);d=smin(d,ell(a,(.075,.93,-.055),(.085,.09,.085)),.04);d-=.0075*nn+.0062*np.exp(-((y-.50)/.09)**2)*np.sin(y*125+nn*9+z*30)+.0085*np.exp(-((y-.16)/.06)**2)*np.sin(y*150+nn*7)+.005*np.exp(-((y-.83)/.05)**2)*np.sin((y-np.abs(x))*110+nn*7);d+=.0025*np.exp(-((z+.0)/.003)**2)*(np.abs(x)>.12);d=smax(d,.055-y,.006);cloth('pants',d,lo,h,['hip','hpL','knL','hpR','knR','anL','anR'],3.2);cloth('pantsT',smax(d,.262-y,.01),lo,h,['hip','hpL','knL','hpR','knR'],3.2)
+jacket('parka',True);jacket('hoodie',False,hem=.86,g=.022,hoodbulk=True);jacket('hoodup',False,hem=.86,g=.022,up=True)
+h=.0055;lo=(-.27,.03,-.2);P=grid(lo,(.27,1.06,.2),h);x,y,z=P;a=[np.abs(x),y,z];H,K,A_=[np.array(J[k]) for k in('hpL','knL','anL')];nn=noise(P,1.5,1);d=smin(cap(a,H,K,.092,.066),cap(a,K,A_,.066,.060),.03);d=smin(d,ell(P,(0,.96,-.005),(.160,.115,.112)),.05);d=smin(d,ell(a,(.075,.93,-.055),(.085,.09,.085)),.04);d-=.0075*nn+.0046*np.exp(-((y-.50)/.075)**2)*np.sin(y*118+nn*16+z*55+x*30)+.0055*np.exp(-((y-.16)/.06)**2)*np.sin(y*140+nn*14+z*40)+.005*np.exp(-((y-.83)/.05)**2)*np.sin((y-np.abs(x))*110+nn*7);d+=.0025*np.exp(-((z+.0)/.003)**2)*(np.abs(x)>.12);d=smax(d,.055-y,.006);cloth('pants',d,lo,h,['hip','hpL','knL','hpR','knR','anL','anR'],3.2);cloth('pantsT',smax(d,.262-y,.01),lo,h,['hip','hpL','knL','hpR','knR'],3.2)
 def boots(name,boot):
     h=.004;lo=(-.2,-.012,-.13);P=grid(lo,(.2,.34 if boot else .17,.24),h);x,y,z=P;a=[np.abs(x)-.105,y,z];nn=noise(P,2,1);d=smin(ell(a,(0,.052,.115),(.048,.044,.085)),ell(a,(0,.055,-.012),(.041,.052,.06)),.05);d=smin(d,cap(a,(0,.06,.085),(-.003,.13,.0),.040,.047),.035)
     if boot:d=smin(d,cap(a,(-.004,.12,-.01),(-.005,.27,-.01),.055,.066),.03);d=smin(d,tor(a,(-.005,.275,-.01),.062,.017),.008);d-=.004*nn+.003*np.sin(y*170+nn*5)*np.exp(-((y-.16)/.05)**2)

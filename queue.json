@@ -762,5 +762,197 @@
     "publish_at": "2027-01-04T21:00:00-06:00",
     "youtube_id": "6gJw9fdtQoQ",
     "via": "Studio"
+  },
+  {
+    "id": 70,
+    "file": "52-six-resets-BOOK.mp4",
+    "status": "scheduled",
+    "youtube_id": "8zUuU7lqfxw",
+    "publish_at": "2026-12-27T07:00:00-06:00",
+    "via": "Studio"
+  },
+  {
+    "id": 71,
+    "file": "49-youre-comfortable-BOOK.mp4",
+    "status": "scheduled",
+    "youtube_id": "Ypzl7j8RV30",
+    "publish_at": "2026-12-28T07:00:00-06:00",
+    "via": "Studio"
+  },
+  {
+    "id": 72,
+    "file": "53-screen-time-BOOK.mp4",
+    "status": "scheduled",
+    "youtube_id": "Ou_FdsBLs5E",
+    "publish_at": "2026-12-29T07:00:00-06:00",
+    "via": "Studio"
+  },
+  {
+    "id": 73,
+    "file": "61-your-year-in-one-chart-BOOK.mp4",
+    "status": "scheduled",
+    "youtube_id": "g3rnyno1OIg",
+    "publish_at": "2026-12-30T07:00:00-06:00",
+    "via": "Studio"
+  },
+  {
+    "id": 74,
+    "file": "51-copy-and-paste-BOOK.mp4",
+    "status": "scheduled",
+    "youtube_id": "pSmOVqAUXiM",
+    "publish_at": "2026-12-31T07:00:00-06:00",
+    "via": "Studio"
+  },
+  {
+    "id": 75,
+    "file": "68-start-tomorrow-BOOK.mp4",
+    "status": "scheduled",
+    "youtube_id": "jhNHxf-CZ1w",
+    "publish_at": "2027-01-01T07:00:00-06:00",
+    "via": "Studio"
+  },
+  {
+    "id": 76,
+    "file": "50-no-back-BOOK.mp4",
+    "status": "scheduled",
+    "youtube_id": "9VPjhj9eaxg",
+    "publish_at": "2027-01-02T07:00:00-06:00",
+    "via": "Studio"
+  },
+  {
+    "id": 77,
+    "file": "72-dog-on-a-nail-BOOK.mp4",
+    "status": "scheduled",
+    "youtube_id": "DP9mTsHQyCw",
+    "publish_at": "2027-01-03T07:00:00-06:00",
+    "via": "Studio"
+  },
+  {
+    "id": 78,
+    "file": "54-trader-bingo-BOOK.mp4",
+    "status": "scheduled",
+    "youtube_id": "m6aEOSqkFOE",
+    "publish_at": "2027-01-04T07:00:00-06:00",
+    "via": "Studio"
+  },
+  {
+    "id": 79,
+    "file": "56-finger-down-BOOK.mp4",
+    "status": "scheduled",
+    "youtube_id": "Szg5X5vmxjc",
+    "publish_at": "2027-01-05T07:00:00-06:00",
+    "via": "Studio"
+  },
+  {
+    "id": 80,
+    "file": "63-treadmill-BOOK.mp4",
+    "status": "scheduled",
+    "youtube_id": "d9rxz0IG8hs",
+    "publish_at": "2027-01-06T07:00:00-06:00",
+    "via": "Studio"
+  },
+  {
+    "id": 81,
+    "file": "58-rest-in-peace-BOOK.mp4",
+    "status": "scheduled",
+    "youtube_id": "SlMIn1QaUCs",
+    "publish_at": "2027-01-07T07:00:00-06:00",
+    "via": "Studio"
+  },
+  {
+    "id": 82,
+    "file": "59-performance-review-BOOK.mp4",
+    "status": "scheduled",
+    "youtube_id": "n4HCZgYRue4",
+    "publish_at": "2027-01-08T07:00:00-06:00",
+    "via": "Studio"
+  },
+  {
+    "id": 83,
+    "file": "70-two-of-you-BOOK.mp4",
+    "status": "scheduled",
+    "youtube_id": "XkDHqdPI6HM",
+    "publish_at": "2027-01-09T07:00:00-06:00",
+    "via": "Studio"
+  },
+  {
+    "id": 84,
+    "file": "69-fortieth-time-BOOK.mp4",
+    "status": "scheduled",
+    "youtube_id": "xRv9V69MBpE",
+    "publish_at": "2027-01-10T07:00:00-06:00",
+    "via": "Studio"
+  },
+  {
+    "id": 85,
+    "file": "65-meet-the-guy-BOOK.mp4",
+    "status": "scheduled",
+    "youtube_id": "bkVa7-Rwm9U",
+    "publish_at": "2027-01-11T07:00:00-06:00",
+    "via": "Studio"
+  },
+  {
+    "id": 86,
+    "file": "71-tied-to-the-dock-BOOK.mp4",
+    "status": "scheduled",
+    "youtube_id": "BqHdq98Zu1A",
+    "publish_at": "2027-01-12T07:00:00-06:00",
+    "via": "Studio"
+  },
+  {
+    "id": 87,
+    "file": "62-excuse-tier-list-BOOK.mp4",
+    "status": "scheduled",
+    "youtube_id": "dT5U3JzGL6w",
+    "publish_at": "2027-01-13T07:00:00-06:00",
+    "via": "Studio"
+  },
+  {
+    "id": 88,
+    "file": "64-ball-and-chain-BOOK.mp4",
+    "status": "scheduled",
+    "youtube_id": "2dOkmNG4h2Q",
+    "publish_at": "2027-01-14T07:00:00-06:00",
+    "via": "Studio"
+  },
+  {
+    "id": 89,
+    "file": "57-letter-from-your-account-BOOK.mp4",
+    "status": "scheduled",
+    "youtube_id": "J8C6LUA9NMc",
+    "publish_at": "2027-01-15T07:00:00-06:00",
+    "via": "Studio"
+  },
+  {
+    "id": 90,
+    "file": "55-what-you-say-BOOK.mp4",
+    "status": "scheduled",
+    "youtube_id": "n1HeEx5nk_E",
+    "publish_at": "2027-01-16T07:00:00-06:00",
+    "via": "Studio"
+  },
+  {
+    "id": 91,
+    "file": "66-still-digging-BOOK.mp4",
+    "status": "scheduled",
+    "youtube_id": "LX6xpkZCzXI",
+    "publish_at": "2027-01-17T07:00:00-06:00",
+    "via": "Studio"
+  },
+  {
+    "id": 92,
+    "file": "60-search-history-BOOK.mp4",
+    "status": "scheduled",
+    "youtube_id": "OBSky2nI-WY",
+    "publish_at": "2027-01-18T07:00:00-06:00",
+    "via": "Studio"
+  },
+  {
+    "id": 93,
+    "file": "67-the-change-train-BOOK.mp4",
+    "status": "scheduled",
+    "youtube_id": "AiFkCQ0VECw",
+    "publish_at": "2027-01-19T07:00:00-06:00",
+    "via": "Studio"
   }
 ]

@@ -3,9 +3,9 @@ from PIL import Image,ImageDraw,ImageFont,ImageChops,ImageStat
 import io,glob
 R='/home/claude/trading-shorts-media/sammstacks/'
 Q={q['id']:q for q in json.load(open(R+'queue.json'))}
-CH={36:4,4:5,35:5,34:7,27:4,9:5,17:2,28:4,23:5,32:5,25:4,31:4,16:4}
+CH={36:4,4:5,35:5,34:7,27:4,9:5,17:2,28:4,23:5,32:5,25:4,31:4,16:4,43:4}
 SRC={i:R+Q[i]['file'] for i in Q if i not in(1,2,11,21)};SRC[20]=glob.glob(R+'20-*clean-v3.mp4')+glob.glob('final/20-*clean-v3.mp4');SRC[20]=SRC[20][0]
-SRC.update({40:'final/40-one-year-DAYS.mp4',41:'final/41-wrong-door-DOOR.mp4',42:'final/42-your-trading-year-YEAR.mp4'})
+SRC.update({40:'final/40-one-year-DAYS.mp4',41:'final/41-wrong-door-DOOR.mp4',42:'final/42-your-trading-year-YEAR.mp4',43:'final/43-moved-his-stop-TANK.mp4',44:'final/44-dont-press-it-BUTTON.mp4',45:'final/45-same-loss-FIVE.mp4',46:'final/46-your-size-is-your-lives-LIVES.mp4',47:'final/47-patience-test-TEST.mp4',48:'final/48-group-chat-CHAT.mp4'})
 dur=lambda f:float(sp.run(['ffprobe','-v','error','-show_entries','stream=duration','-select_streams','v','-of','csv=p=0',f],capture_output=True,text=True).stdout.strip().strip(','))
 def fr(f,a,n):
     o=sp.run(['ffmpeg','-v','error','-ss',f'{a:.4f}','-i',f,'-frames:v',str(n),'-vf','scale=54:96','-f','rawvideo','-pix_fmt','rgb24','-'],capture_output=True).stdout;return [Image.frombytes('RGB',(54,96),o[i*15552:(i+1)*15552]) for i in range(len(o)//15552)]

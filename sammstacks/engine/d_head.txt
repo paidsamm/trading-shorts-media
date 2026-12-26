@@ -1,0 +1,29 @@
+<!doctype html><meta charset=utf8><style>body{margin:0;background:#000}</style><canvas id=o width=1080 height=1920></canvas><script type=module>
+const MODE=new URLSearchParams(location.search).get('s'),J=await(await fetch('t16_'+MODE+'.json')).json(),D=await(await fetch('sim17.json')).json(),SG=J.segs,Q=Object.fromEntries(SG.map(s=>[s.n,s])),W=1080,H=1920,END=J.dur;
+for(const f of['900 60px Montserrat','800 60px Montserrat','700 60px Montserrat','400 60px Anton'])await document.fonts.load(f);
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),lp=(a,b,t)=>a+(b-a)*t,eo=x=>1-(1-cl(x))**3,ei=x=>cl(x)**3,sm=x=>{x=cl(x);return x*x*(3-2*x)},bk=x=>{x=cl(x)-1;return x*x*(2.9*x+1.9)+1};
+const rnd=s=>{let a=s*7919+13;return()=>{a=(a*16807)%2147483647;return a/2147483647}};
+const EV=[],ev=(t,k,a=1,d=0)=>EV.push({t,k,a,d}),at=(n,f=0)=>Q[n].t+Q[n].L*f;window.EV=EV;window.BED={turn:0,fast:1};
+const RED=/^(fucking|cursed|thousand|gone|half|lose|revenge|clicks|B|eight)$/i,GOLD=/^(ninety|three|smaller|size|math|pass|laptop|close|seven|hundred|thirty)$/i;
+const mkc=()=>{const c=document.createElement('canvas');c.width=W;c.height=H;return c.getContext('2d')},o=document.getElementById('o').getContext('2d'),oC=mkc();
+const spr=(col,r,gl)=>{const c=document.createElement('canvas');c.width=c.height=96;const g=c.getContext('2d');if(gl){const q=g.createRadialGradient(48,48,r*.6,48,48,46);q.addColorStop(0,col);q.addColorStop(1,'rgba(0,0,0,0)');g.globalAlpha=gl;g.fillStyle=q;g.fillRect(0,0,96,96);g.globalAlpha=1}const q=g.createRadialGradient(48-r*.35,48-r*.4,r*.1,48,48,r);q.addColorStop(0,'#fff');q.addColorStop(.45,col);q.addColorStop(1,col);g.fillStyle=q;g.beginPath();g.arc(48,48,r,0,7);g.fill();return c};
+const SP={w:spr('#dfe6f5',24,.14),g:spr('#ffc93a',26,.4),r:spr('#ff3352',26,.45),c:spr('#35e08a',24,.25)};
+const dot=(s,x,y,r)=>{const k=r*4;o.drawImage(SP[s],x-k/2,y-k/2,k,k)};
+const tx=(t,x,y,s,c='#fff',f='Anton',w=400,al='center',mw=1000)=>{o.font=`${w} ${s}px ${f}`;const m=o.measureText(t).width;if(m>mw){s*=mw/m;o.font=`${w} ${s}px ${f}`}o.textAlign=al;o.textBaseline='middle';o.fillStyle=c;o.fillText(t,x,y)};
+const pop=(x,y,k,fn)=>{o.save();o.translate(x,y);o.scale(k,k);fn();o.restore()};
+const key=(t,K)=>{if(t<=K[0][0])return K[0][1];for(let i=1;i<K.length;i++)if(t<K[i][0]){const[a,b]=[K[i-1],K[i]];return lp(a[1],b[1],(t-a[0])/(b[0]-a[0]))}return K.at(-1)[1]};
+const inv=(d,K)=>{for(let i=1;i<K.length;i++)if(d<=K[i][1]&&K[i][1]>K[i-1][1])return lp(K[i-1][0],K[i][0],(d-K[i-1][1])/(K[i][1]-K[i-1][1]));return K.at(-1)[0]};
+// backdrop: soft light and slow candles
+const bgc=mkc();{const g=bgc,q=g.createLinearGradient(0,0,0,H);q.addColorStop(0,'#1a1440');q.addColorStop(.5,'#0f1230');q.addColorStop(1,'#080916');g.fillStyle=q;g.fillRect(0,0,W,H);const z=g.createRadialGradient(540,760,60,540,760,900);z.addColorStop(0,'rgba(110,90,255,.28)');z.addColorStop(1,'rgba(0,0,0,0)');g.fillStyle=z;g.fillRect(0,0,W,H)}
+const cr=rnd(12),CN=[...Array(26)].map((_,i)=>({y:cr()*900+500,h:60+cr()*220,u:cr()>.5}));
+const back=t=>{o.drawImage(bgc.canvas,0,0);o.globalAlpha=.07;CN.forEach((c,i)=>{const x=((i*92-t*46)%2392+2392)%2392-120;o.fillStyle=c.u?'#35e08a':'#ff3352';o.fillRect(x,c.y,46,c.h);o.fillRect(x+20,c.y-50,6,c.h+100)});o.globalAlpha=1};
+const cta=(t,w)=>{const a=END-1.75,k=bk((t-a)/.25);if(t<a)return;pop(540,205,k,()=>{o.fillStyle='#ffd21f';o.shadowColor='rgba(0,0,0,.5)';o.shadowBlur=30;o.beginPath();o.roundRect(-440,-78,880,156,48);o.fill();o.shadowBlur=0;tx(`COMMENT "${w}"`,0,-18,76,'#14101f','Anton',400,'center',820);tx('and I’ll send you the free Discord',0,45,34,'#14101f','Montserrat',800)})};
+const ttl=(t,a,b)=>{if(t>END-1.75)return;tx(a,540,165,78,'#fff');tx(b,540,248,54,'#ffd21f')};
+const fine=(s,y=1385)=>tx(s,540,y,25,'rgba(255,255,255,.62)','Montserrat',700);
+const fall=(p,e)=>{const x=p.x+(p.q-.5)*260*e,y=p.y-190*e*(.4+p.q)+1500*e*e,k=sm((e-.25)/.6);return[lp(x,p.rx,k),Math.min(y,p.ry)]};
+const heap=(L,cx,cols,sp)=>L.filter(p=>!p.w).sort((a,b)=>a.T-b.T).forEach((p,i)=>{const r=Math.floor(i/cols);p.rx=cx+(i%cols-(cols-1)/2+(r%2?.25:-.25))*sp;p.ry=1896-r*sp*.86});
+let shake=0,scene;const jolt=(t,x,a=14)=>{const e=t-x;if(e>0&&e<.5)shake=Math.max(shake,a*Math.exp(-e*9))};
+const blips=(T,k,a,min,up)=>{let last=-9,i=0;T.sort((x,y)=>x-y).forEach(x=>{if(x-last>min){ev(x,k,a,up?i++:0);last=x}})};
+
+const PI2=Math.PI*2;
+

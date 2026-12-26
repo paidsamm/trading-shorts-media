@@ -1,0 +1,6 @@
+const cap=(o,txt,L,t)=>{const raw=txt.split(' '),ex=w=>w.length+1.6+(/[.,?]$/.test(w)?2.2:0),tot=raw.reduce((a,w)=>a+ex(w),0);let acc=0,cur=null,ct=0;raw.forEach(w=>{const a=acc/tot*L;if(t-.03>=a){cur=w.replace(/[.,?]/g,'');ct=t-.03-a}acc+=ex(w)});
+if(cur&&t<L+.4){const c=RED.test(cur)?'#ff2f4d':GOLD.test(cur)?'#ffd21f':'#fff',sz=c=='#fff'?106:132,z=.7+.3*bk(ct/.1);o.save();o.translate(W/2,1515);o.scale(z,z);o.textAlign='center';o.textBaseline='alphabetic';o.lineJoin='round';o.font=`900 ${sz}px Montserrat`;const mw=o.measureText(cur).width;if(mw>940)o.scale(940/mw,940/mw);o.lineWidth=sz*.2;o.strokeStyle='#0b0910';o.strokeText(cur,0,0);o.fillStyle=c;o.fillText(cur,0,0);o.restore()}};
+window.renderAt=(T0,one)=>{let i=0;SG.forEach((s,k)=>{if(T0>=s.t-.05)i=k});const s=SG[i],t=Math.max(0,T0-s.t+.05);shake=0;back(T0);o.save();scene(T0);o.restore();if(shake>.5){const c=mkS();c.drawImage(o.canvas,0,0);o.drawImage(c.canvas,shake*Math.sin(T0*97)-10,shake*Math.cos(T0*113)-18,W+20,H+36)}
+if(!one)oC.drawImage(o.canvas,0,0);cap(o,s.s,s.lu,t);const A=o.canvas.toDataURL('image/jpeg',.93);if(one)return A;cap(oC,s.c,s.lc,t);return A+'|'+oC.canvas.toDataURL('image/jpeg',.93)};
+let sc_=null;const mkS=()=>sc_||(sc_=mkc());scene(0);window.ready=1;
+</script>

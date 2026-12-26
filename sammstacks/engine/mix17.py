@@ -1,5 +1,5 @@
 import json,sys,os,subprocess,numpy as np,soundfile as sf
-C=dict(risk=('33-size-RISK',2),odds=('34-five-in-a-row-ODDS',2),twins=('35-revenge-twins-CLOSE',2),net=('36-safety-net-NET',1),fish=('37-the-300-fish-FISH',1),vault=('38-vault-VAULT',1),five=('39-five-traders-WHO',1))
+C=dict(risk=('33-size-RISK',2),odds=('34-five-in-a-row-ODDS',2),twins=('35-revenge-twins-CLOSE',2),net=('36-safety-net-NET',1),fish=('37-the-300-fish-FISH',1),vault=('38-vault-VAULT',1),five=('39-five-traders-WHO',1),days=('40-one-year-DAYS',1),doors=('41-wrong-door-DOOR',1),wrap=('42-your-trading-year-YEAR',1),tank=('43-moved-his-stop-TANK',1),button=('44-dont-press-it-BUTTON',1),loss=('45-same-loss-FIVE',1),lives=('46-your-size-is-your-lives-LIVES',1),test=('47-patience-test-TEST',1),chat=('48-group-chat-CHAT',1))
 sr=24000;r=np.random.default_rng(3);K=lambda d:np.arange(int(d*sr))/sr
 def noise(d,lo,hi):
     n=r.normal(size=int(d*sr));F=np.fft.rfft(n);f=np.fft.rfftfreq(len(n),1/sr);F[(f<lo)|(f>hi)]=0;y=np.fft.irfft(F,len(n));return y/np.abs(y).max()

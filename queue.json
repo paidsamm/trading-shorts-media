@@ -958,8 +958,15 @@
  {
   "id": 94,
   "file": "73-thin-ice-BOOK.mp4",
-  "status": "scheduled",
+  "status": "private",
   "youtube_id": "d3hs7JaOMEA",
+  "via": "Studio"
+ },
+ {
+  "id": 95,
+  "file": "74-thin-ice-candle-BOOK.mp4",
+  "status": "scheduled",
+  "youtube_id": "Cftud4h_u5g",
   "publish_at": "2026-12-28T19:00:00-06:00",
   "via": "Studio"
  }

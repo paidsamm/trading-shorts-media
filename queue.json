@@ -686,63 +686,81 @@
     "id": 61,
     "file": "48-group-chat-CHAT.mp4",
     "title": "The group chat at market open 📱 Which one are you? #shorts",
-    "status": "uploading",
-    "publish_at": "2026-12-26T21:00:00-06:00"
+    "status": "scheduled",
+    "publish_at": "2026-12-26T21:00:00-06:00",
+    "youtube_id": "EaFflPYbJEs",
+    "via": "Studio"
   },
   {
     "id": 62,
     "file": "44-dont-press-it-BUTTON.mp4",
     "title": "He was up $500. One job: don’t press it 🔴 #shorts",
-    "status": "uploading",
-    "publish_at": "2026-12-28T21:00:00-06:00"
+    "status": "scheduled",
+    "publish_at": "2026-12-28T21:00:00-06:00",
+    "youtube_id": "CuPNK4Y-i4M",
+    "via": "Studio"
   },
   {
     "id": 63,
     "file": "40-one-year-DAYS.mp4",
     "title": "Same $2,000 account. 3 traders. One year later #shorts",
-    "status": "uploading",
-    "publish_at": "2026-12-29T21:00:00-06:00"
+    "status": "scheduled",
+    "publish_at": "2026-12-29T21:00:00-06:00",
+    "youtube_id": "SAo_bcPSqOI",
+    "via": "Studio"
   },
   {
     "id": 64,
     "file": "42-your-trading-year-YEAR.mp4",
     "title": "Your 2026 trading year, wrapped 📊 #shorts",
-    "status": "uploading",
-    "publish_at": "2026-12-30T21:00:00-06:00"
+    "status": "scheduled",
+    "publish_at": "2026-12-30T21:00:00-06:00",
+    "youtube_id": "QMiXgkJr6Pk",
+    "via": "Studio"
   },
   {
     "id": 65,
     "file": "47-patience-test-TEST.mp4",
     "title": "Patience test: only say BUY on yellow 🟡 #shorts",
-    "status": "uploading",
-    "publish_at": "2026-12-31T21:00:00-06:00"
+    "status": "scheduled",
+    "publish_at": "2026-12-31T21:00:00-06:00",
+    "youtube_id": "qwebpSkx7mA",
+    "via": "Studio"
   },
   {
     "id": 66,
     "file": "45-same-loss-FIVE.mp4",
     "title": "5 traders take the same $100 loss #shorts",
-    "status": "uploading",
-    "publish_at": "2027-01-01T21:00:00-06:00"
+    "status": "scheduled",
+    "publish_at": "2027-01-01T21:00:00-06:00",
+    "youtube_id": "SehCEIINzg4",
+    "via": "Studio"
   },
   {
     "id": 67,
     "file": "43-moved-his-stop-TANK.mp4",
     "title": "He kept moving his stop. The water kept rising #shorts",
-    "status": "uploading",
-    "publish_at": "2027-01-02T21:00:00-06:00"
+    "status": "scheduled",
+    "publish_at": "2027-01-02T21:00:00-06:00",
+    "youtube_id": "_CN9XJU9Qyg",
+    "via": "Studio"
   },
   {
     "id": 68,
     "file": "46-your-size-is-your-lives-LIVES.mp4",
     "title": "How many losses until your eval is gone? #shorts",
-    "status": "uploading",
-    "publish_at": "2027-01-03T21:00:00-06:00"
+    "status": "scheduled",
+    "publish_at": "2027-01-03T21:00:00-06:00",
+    "youtube_id": "HLZ7SwnFTpk",
+    "via": "Studio"
   },
   {
     "id": 69,
     "file": "41-wrong-door-DOOR.mp4",
     "title": "5 traders, 4 doors. Which one gets you? #shorts",
-    "status": "uploading",
-    "publish_at": "2027-01-04T21:00:00-06:00"
+    "status": "scheduled",
+    "publish_at": "2027-01-04T21:00:00-06:00",
+    "youtube_id": "6gJw9fdtQoQ",
+    "via": "Studio"
   }
 ]

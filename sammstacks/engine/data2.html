@@ -1,0 +1,69 @@
+<!doctype html><meta charset=utf8><style>body{margin:0;background:#000}</style><canvas id=o width=1080 height=1920></canvas><script type=module>
+const MODE=new URLSearchParams(location.search).get('s'),J=await(await fetch('t16_'+MODE+'.json')).json(),D=await(await fetch('sim17.json')).json(),SG=J.segs,Q=Object.fromEntries(SG.map(s=>[s.n,s])),W=1080,H=1920,END=J.dur;
+for(const f of['900 60px Montserrat','800 60px Montserrat','700 60px Montserrat','400 60px Anton'])await document.fonts.load(f);
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),lp=(a,b,t)=>a+(b-a)*t,eo=x=>1-(1-cl(x))**3,ei=x=>cl(x)**3,sm=x=>{x=cl(x);return x*x*(3-2*x)},bk=x=>{x=cl(x)-1;return x*x*(2.9*x+1.9)+1};
+const rnd=s=>{let a=s*7919+13;return()=>{a=(a*16807)%2147483647;return a/2147483647}};
+const EV=[],ev=(t,k,a=1,d=0)=>EV.push({t,k,a,d}),at=(n,f=0)=>Q[n].t+Q[n].L*f;window.EV=EV;window.BED={turn:END,fast:1};
+const RED=/^(fucking|cursed|thousand|gone|half|lose|revenge|clicks|B|eight)$/i,GOLD=/^(ninety|three|smaller|size|math|pass|laptop|close|seven|hundred|thirty)$/i;
+const mkc=()=>{const c=document.createElement('canvas');c.width=W;c.height=H;return c.getContext('2d')},o=document.getElementById('o').getContext('2d'),oC=mkc();
+const spr=(col,r,gl)=>{const c=document.createElement('canvas');c.width=c.height=96;const g=c.getContext('2d');if(gl){const q=g.createRadialGradient(48,48,r*.6,48,48,46);q.addColorStop(0,col);q.addColorStop(1,'rgba(0,0,0,0)');g.globalAlpha=gl;g.fillStyle=q;g.fillRect(0,0,96,96);g.globalAlpha=1}const q=g.createRadialGradient(48-r*.35,48-r*.4,r*.1,48,48,r);q.addColorStop(0,'#fff');q.addColorStop(.45,col);q.addColorStop(1,col);g.fillStyle=q;g.beginPath();g.arc(48,48,r,0,7);g.fill();return c};
+const SP={w:spr('#dfe6f5',24,.14),g:spr('#ffc93a',26,.4),r:spr('#ff3352',26,.45),c:spr('#35e08a',24,.25)};
+const dot=(s,x,y,r)=>{const k=r*4;o.drawImage(SP[s],x-k/2,y-k/2,k,k)};
+const tx=(t,x,y,s,c='#fff',f='Anton',w=400,al='center',mw=1000)=>{o.font=`${w} ${s}px ${f}`;const m=o.measureText(t).width;if(m>mw){s*=mw/m;o.font=`${w} ${s}px ${f}`}o.textAlign=al;o.textBaseline='middle';o.fillStyle=c;o.fillText(t,x,y)};
+const pop=(x,y,k,fn)=>{o.save();o.translate(x,y);o.scale(k,k);fn();o.restore()};
+const key=(t,K)=>{if(t<=K[0][0])return K[0][1];for(let i=1;i<K.length;i++)if(t<K[i][0]){const[a,b]=[K[i-1],K[i]];return lp(a[1],b[1],(t-a[0])/(b[0]-a[0]))}return K.at(-1)[1]};
+const inv=(d,K)=>{for(let i=1;i<K.length;i++)if(d<=K[i][1]&&K[i][1]>K[i-1][1])return lp(K[i-1][0],K[i][0],(d-K[i-1][1])/(K[i][1]-K[i-1][1]));return K.at(-1)[0]};
+// backdrop: soft light and slow candles
+const bgc=mkc();{const g=bgc,q=g.createLinearGradient(0,0,0,H);q.addColorStop(0,'#1a1440');q.addColorStop(.5,'#0f1230');q.addColorStop(1,'#080916');g.fillStyle=q;g.fillRect(0,0,W,H);const z=g.createRadialGradient(540,760,60,540,760,900);z.addColorStop(0,'rgba(110,90,255,.28)');z.addColorStop(1,'rgba(0,0,0,0)');g.fillStyle=z;g.fillRect(0,0,W,H)}
+const cr=rnd(12),CN=[...Array(26)].map((_,i)=>({y:cr()*900+500,h:60+cr()*220,u:cr()>.5}));
+const back=t=>{o.drawImage(bgc.canvas,0,0);o.globalAlpha=.07;CN.forEach((c,i)=>{const x=((i*92-t*46)%2392+2392)%2392-120;o.fillStyle=c.u?'#35e08a':'#ff3352';o.fillRect(x,c.y,46,c.h);o.fillRect(x+20,c.y-50,6,c.h+100)});o.globalAlpha=1};
+const cta=(t,w)=>{const a=END-1.75,k=bk((t-a)/.25);if(t<a)return;pop(540,205,k,()=>{o.fillStyle='#ffd21f';o.shadowColor='rgba(0,0,0,.5)';o.shadowBlur=30;o.beginPath();o.roundRect(-440,-78,880,156,48);o.fill();o.shadowBlur=0;tx(`COMMENT "${w}"`,0,-18,76,'#14101f','Anton',400,'center',820);tx('and I’ll send you the free Discord',0,45,34,'#14101f','Montserrat',800)})};
+const ttl=(t,a,b)=>{if(t>END-1.75)return;tx(a,540,165,78,'#fff');tx(b,540,248,54,'#ffd21f')};
+const fine=(s,y=1385)=>tx(s,540,y,25,'rgba(255,255,255,.62)','Montserrat',700);
+const fall=(p,e)=>{const x=p.x+(p.q-.5)*260*e,y=p.y-190*e*(.4+p.q)+1500*e*e,k=sm((e-.25)/.6);return[lp(x,p.rx,k),Math.min(y,p.ry)]};
+const heap=(L,cx,cols,sp)=>L.filter(p=>!p.w).sort((a,b)=>a.T-b.T).forEach((p,i)=>{const r=Math.floor(i/cols);p.rx=cx+(i%cols-(cols-1)/2+(r%2?.25:-.25))*sp;p.ry=1896-r*sp*.86});
+let shake=0,scene;const jolt=(t,x,a=14)=>{const e=t-x;if(e>0&&e<.5)shake=Math.max(shake,a*Math.exp(-e*9))};
+const blips=(T,k,a,min,up)=>{let last=-9,i=0;T.sort((x,y)=>x-y).forEach(x=>{if(x-last>min){ev(x,k,a,up?i++:0);last=x}})};
+
+if(MODE=='risk'){
+const K=[[1.0,0],[2.9,1],[at('c'),1.05],[at('c',.8),2],[at('d'),3.2],[at('d',.55),11],[at('e'),60],[at('e',.8),141]],LN=['$1,000','$500','$200','$100'],DS=[3,2,1,0].map(i=>D.lanes[i]),X=[150,410,670,930],r=rnd(3);
+const P=DS.map((L,l)=>L.map(([d,w],i)=>({x:X[l]+(i%5-2)*41,y:470+Math.floor(i/5)*38,T:inv(d-r()*.95,K),w,q:r(),e:r()*.45+Math.floor(i/5)*.012})));
+P.forEach((L,l)=>heap(L,X[l],9,27));blips(P.flat().filter(p=>!p.w).map(p=>p.T),'tick',.55,.045);blips(P.flat().filter(p=>p.w).map(p=>p.T),'coin',.35,.09);
+ev(.05,'whoosh',.9,.6);ev(.55,'thud',.6);const RV=[at('c',.85),at('d',.75),at('e',.35),at('e',.62)];ev(RV[0],'thud',1);ev(RV[1],'thud',1);ev(RV[3],'win',1);ev(at('f',.6),'whoosh',.7);ev(END-1.75,'pop',.8);
+scene=t=>{jolt(t,RV[0]);jolt(t,RV[1]);jolt(t,RV[3],9);const d=key(t,K),foc=t<Q.c.t?-1:t<Q.d.t?0:t<Q.e.t?1:t<Q.f.t?3:-1;
+P.forEach((L,l)=>{const a=foc<0||foc==l?1:.38;o.globalAlpha=a;const fx=foc==l?1:0;o.fillStyle=fx?'rgba(255,255,255,.11)':'rgba(255,255,255,.045)';o.beginPath();o.roundRect(X[l]-122,335,244,1018,30);o.fill();if(fx){o.lineWidth=5;o.strokeStyle=l<2?'#ff3352':'#ffd21f';o.stroke()}
+tx(LN[l],X[l],378,58,'#fff');tx('a trade',X[l],424,26,'#b9bfe0','Montserrat',700);let n=0;L.forEach(p=>{const bl=!p.w&&t>p.T;if(!bl)n++;if(bl)return;const k=eo((t-p.e)/.5);dot(p.w&&t>p.T?'g':'w',p.x,lp(-200,p.y,k),12.5)});
+const done=t>[K[5][0]-.4,K[5][0]+.1,at('e',.2),at('e',.75)][l],s=t>RV[l]?1+.45*Math.exp(-(t-RV[l])*8):1;pop(X[l],1270,s,()=>tx(n,0,0,120,done?(n>60?'#ffd21f':'#ff5a70'):'#fff'));tx(done?'PASSED':'STILL ALIVE',X[l],1334,24,'#d5daf5','Montserrat',800);o.globalAlpha=1});
+P.forEach((L,l)=>{o.globalAlpha=foc<0||foc==l?1:.5;L.forEach(p=>{const e=t-p.T;if(p.w||e<0)return;const[x,y]=fall(p,e);dot('r',x,y,13.5+4*Math.exp(-e*8))})});o.globalAlpha=1;
+if(d>0&&t<END-1.75)tx('DAY '+Math.max(1,Math.ceil(d)),540,303,40,'#9fe8ff','Montserrat',900);fine('Simulated. 40% wins, 2 to 1, $3K target, $2K drawdown, 3 trades a day',1385);ttl(t,'SAME STRATEGY. SAME WIN RATE.','ONLY THE SIZE CHANGES');cta(t,'RISK')}}
+
+if(MODE=='odds'){
+const T0=at('c',.7),T1=at('d',.05),r=rnd(5),K=[[T0,0],[T0+.7,14],[T1-.6,72],[T1,100]];
+const P=D.streak.map((h,i)=>({x:540+(i%40-19.5)*24.6,y:640+Math.floor(i/40)*24.6,h,T:h?inv(h-r()*.9,K):99,q:r(),e:r()*1.5+.02,s:Math.floor(r()*99)}));
+let s='';{const L=rnd(77);while(1){s='';for(let i=0;i<100;i++)s+=L()<.5?'W':'L';const j=s.indexOf('LLLLL');if(j>40&&j<62)break}}const J5=s.indexOf('LLLLL')+5,TJ=inv(J5,K);
+ev(.02,'whoosh',.8,1.4);for(let i=0;i<14;i++)ev(.1+i*.11,'blip',.45,i);blips(P.filter(p=>p.h).map(p=>p.T),'tick',.5,.05);ev(at('b',.6),'pop',.7);ev(T0,'rumble',.5,T1-T0);ev(TJ,'buzz',.6);ev(T1+.02,'thud',1.5);ev(T1+.06,'ooh',.7,1.2);ev(at('f',.45),'whoosh',.6);ev(END-1.75,'pop',.8);
+scene=t=>{jolt(t,T1,20);const n=key(t,K);let c=0,b=0;P.forEach(p=>{const k=eo((t-p.e)/.55);if(k>0)c++;const bad=p.h&&t>p.T;if(bad)b++;const e=t-p.T;let y=lp(-120-300*p.q,p.y,k),x=lp(540+(p.q-.5)*300,p.x,k),rr=9.6;let sp='w';if(bad){sp='r';rr+=8*Math.exp(-e*7)}else if(t>1.9&&t<T0){sp=(Math.floor(t*4)+p.s*7)%2?'c':'w'}else if(t>=T0){sp=t>T1+.15?'g':(Math.floor(n)+p.s*7)%2?'c':'w'}dot(sp,x,y,rr)});
+const run=t>T0,z=t>T1?1+.4*Math.exp(-(t-T1)*7):1;pop(540,440,z,()=>tx((run?b:c).toLocaleString('en-US'),0,0,250,run?'#ff4a63':'#fff'));tx(run?'HIT 5 LOSSES IN A ROW':'TRADERS',540,585,38,'#d5daf5','Montserrat',900);
+// one trader's tape
+const y=1318,fr=run?n:Math.max(0,(t-1.9)*0);tx(run?`TRADE ${Math.max(1,Math.round(n))} OF 100`:'100 TRADES EACH',540,1268,30,'#9fe8ff','Montserrat',900);
+if(run){o.save();o.beginPath();o.rect(40,1290,1000,76);o.clip();const stop=fr>J5+3?J5+3:fr;for(let i=0;i<100;i++){if(i>=stop)break;const x=880-(stop-i)*66;if(x<-60)continue;const L=s[i]=='L',h=i>=J5-5&&i<J5&&fr>=J5;o.fillStyle=L?(h?'#ff2f4d':'#8f2f45'):'#24805a';o.beginPath();o.roundRect(x,y-26+(h?-4*Math.sin(t*20+i):0),58,58,14);o.fill();tx(s[i],x+29,y+4,38,'#fff')}o.restore()}
+fine('Simulated coin flips. 50% win rate, 100 trades each. The exact odds are 81%.',1395);ttl(t,'THEY WIN HALF THEIR TRADES','HOW MANY LOSE 5 IN A ROW?');cta(t,'ODDS')}}
+
+if(MODE=='twins'){
+const K=[[1.7,0],[Q.b.t,2],[Q.c.t,4],[at('c',1),9],[Q.d.t-.3,24],[Q.d.t+.45,58]],r=rnd(9),X=[290,790];
+const P=[D.A,D.B].map((L,l)=>L.map(([d,w],i)=>({x:X[l]+(i%25-12)*18.6,y:455+Math.floor(i/25)*18.6,T:inv(d-r()*.95,K),w,q:r(),e:r()*.5+Math.floor(i/25)*.012})));
+P.forEach((L,l)=>heap(L,X[l],28,17.2));blips(P[1].filter(p=>!p.w).map(p=>p.T),'tick',.55,.045);ev(.05,'whoosh',.9,.6);ev(.6,'thud',.6);const RA=at('d',.35),RB=at('e',.35),DF=at('f',.12);[0,.18].forEach((x,i)=>ev(at('c',.45)+x,'buzz',.9));ev(at('c',.4),'alarm',.8);ev(RA,'win',.8);ev(RB,'thud',1.5);ev(RB+.05,'ooh',.6,1.1);ev(DF,'whoosh',.6);ev(DF+.2,'thud',.9);ev(END-1.75,'pop',.8);
+scene=t=>{jolt(t,RB,20);jolt(t,at('c',.45),12);jolt(t,DF+.2,10);const foc=t<Q.d.t?-1:t<Q.e.t?0:t<Q.f.t?1:-1;
+P.forEach((L,l)=>{o.globalAlpha=foc<0||foc==l?1:.38;const al=l&&t>at('c',.4)&&t<Q.d.t;o.fillStyle=al?`rgba(255,51,82,${.13+.1*Math.sin(t*22)})`:'rgba(255,255,255,.055)';o.beginPath();o.roundRect(X[l]-243,318,486,1040,34);o.fill();if(al||foc==l){o.lineWidth=5;o.strokeStyle=l?'#ff3352':'#ffd21f';o.stroke()}
+tx(l?'GROUP B':'GROUP A',X[l],372,60,l?'#ff8a9a':'#ffe48a');tx(l?(t>at('c',.3)?'+ 2 revenge trades at double size':'3 losses in a day...'):'3 losses, walks away',X[l],422,25,'#dfe3fb','Montserrat',800,'center',460);let n=0;L.forEach(p=>{if(!p.w&&t>p.T)return;n++;dot(p.w&&t>p.T?'g':'w',p.x,lp(-200,p.y,eo((t-p.e)/.5)),7.4)});
+const R=l?RB:RA,s=t>R?1+.4*Math.exp(-(t-R)*8):1;pop(X[l],1262,s,()=>tx(n.toLocaleString('en-US'),0,0,140,t>R?(l?'#ff4a63':'#ffd21f'):'#fff'));tx(t>R?'PASSED':'STILL ALIVE',X[l],1337,26,'#d5daf5','Montserrat',800);o.globalAlpha=1});
+P.forEach((L,l)=>{o.globalAlpha=foc<0||foc==l?1:.5;L.forEach(p=>{const e=t-p.T;if(p.w||e<0)return;const[x,y]=fall(p,e);dot('r',x,y,8.5+4*Math.exp(-e*8))})});o.globalAlpha=1;
+if(t>DF){pop(540,800,bk((t-DF)/.25),()=>{o.rotate(-.05);o.fillStyle='#ff2f4d';o.shadowColor='rgba(0,0,0,.6)';o.shadowBlur=50;o.beginPath();o.roundRect(-330,-130,660,260,40);o.fill();o.shadowBlur=0;tx('252 MORE',0,-38,130,'#fff');tx('BLOWN ACCOUNTS',0,70,62,'#fff')})}
+fine('Simulated. 40% wins, 2 to 1, $200 risk. Revenge trades: double size, 25% wins',1385);ttl(t,'SAME STRATEGY. 1,000 EVALS EACH.','GROUP B DOES ONE THING DIFFERENT');cta(t,'CLOSE')}}
+
+const cap=(o,txt,L,t)=>{const raw=txt.split(' '),ex=w=>w.length+1.6+(/[.,?]$/.test(w)?2.2:0),tot=raw.reduce((a,w)=>a+ex(w),0);let acc=0,cur=null,ct=0;raw.forEach(w=>{const a=acc/tot*L;if(t-.03>=a){cur=w.replace(/[.,?]/g,'');ct=t-.03-a}acc+=ex(w)});
+if(cur&&t<L+.4){const c=RED.test(cur)?'#ff2f4d':GOLD.test(cur)?'#ffd21f':'#fff',sz=c=='#fff'?106:132,z=.7+.3*bk(ct/.1);o.save();o.translate(W/2,1515);o.scale(z,z);o.textAlign='center';o.textBaseline='alphabetic';o.lineJoin='round';o.font=`900 ${sz}px Montserrat`;const mw=o.measureText(cur).width;if(mw>940)o.scale(940/mw,940/mw);o.lineWidth=sz*.2;o.strokeStyle='#0b0910';o.strokeText(cur,0,0);o.fillStyle=c;o.fillText(cur,0,0);o.restore()}};
+window.renderAt=(T0,one)=>{let i=0;SG.forEach((s,k)=>{if(T0>=s.t-.05)i=k});const s=SG[i],t=Math.max(0,T0-s.t+.05);shake=0;back(T0);o.save();scene(T0);o.restore();if(shake>.5){const c=mkS();c.drawImage(o.canvas,0,0);o.drawImage(c.canvas,shake*Math.sin(T0*97)-10,shake*Math.cos(T0*113)-18,W+20,H+36)}
+if(!one)oC.drawImage(o.canvas,0,0);cap(o,s.s,s.lu,t);const A=o.canvas.toDataURL('image/jpeg',.93);if(one)return A;cap(oC,s.c,s.lc,t);return A+'|'+oC.canvas.toDataURL('image/jpeg',.93)};
+let sc_=null;const mkS=()=>sc_||(sc_=mkc());scene(0);window.ready=1;
+</script>

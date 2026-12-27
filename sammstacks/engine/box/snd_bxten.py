@@ -1,0 +1,12 @@
+exec(open('snd_bxpre.py').read())
+T1=E_('a')+.35;Ts=E_('d')+.12;Tm=E_('f')+.12;G2=Tm+1.65;G3=G2+1.65;G4=G3+1.65;To=q('g')-.55;Tl=q('j')-.35
+heart(.1,1.8,.5,.4);boom(.32,.5,60);whoosh(T1-.1,.6,.3);birds(T1,D-1)
+for i in range(4):step(T1+.1+i*.22,'snow',.4)
+groove(T1+.3,q('c')-.1,C);creak(q('c')-.05,.45,260,.08);groove(q('c')+.3,E_('d'),C);wood(E_('c')+.55,.3);wood(Ts,.9);tink(Ts+.02,.12);groove(q('e')-.1,E_('f'),C)
+for i in range(3):t=Tm+.31+i*.52;wood(t,1);boom(t,.35,70);tink(t,.12,900,1200)
+whoosh(G2-.1,.4,.25);fire(G2,G3+.05,.22);whoosh(G3-.1,.4,.25)
+for t in(G3+.02,G3+.82):wood(t,1);boom(t,.6,55);whoosh(t+.1,.35,.15)
+groove(Tm,G4,C,.18,.09);whoosh(G4-.1,.5,.2)
+for i in range(int((To-G4)/.5)):step(G4+.2+i*.5,'wood',.15)
+ding(To,.2);ding(To+.18,.16,2000);creak(To+.05,.45,260,.08)
+groove(q('g')-.05,Tl,C);step(Tl+.1,'snow',.5);step(Tl+.3,'snow',.5);groove(Tl+.1,q('k')-.1,C);boom(q('k'),.8,50);groove(q('k')+.55,D-.2,C,.2,.11)

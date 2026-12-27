@@ -8,3 +8,5 @@
 ## Batch 1 DONE Dec 26: bridge (IG Dec 28), wolf (29), sled (30), gate (31), campfire (Jan 1); YouTube one day later each, 7 PM. world.js + ep_*.js + snd_*.py + ren.py + fin.sh + q5.py. Stone man wears dark trousers.
 
 ## The Box (id 80, IG Dec 28 12:00, YT Jan 3 7 PM): dialogue story with the ORIGINAL blocky page characters (PAID guy, old neighbour, rookie). Samm asked to bring stories back to these people. ep_box.js, voicebox.py, snd_box.py, F=30.
+
+## The Box SERIES (Dec 26-27): eps 81 ten minute box (IG Dec 29 12:00, YT Jan 4), 82 call your mom (Dec 30 9:00, Jan 5), 83 mow the lawn (Dec 31 9:00, Jan 6), 84 flat tire (Jan 2 12:00, Jan 7). New rule in the box each time. Files in engine/box: script in vbx.py, scene in ep_X.js on box_core.js, sound snd_X.py; pbx.sh = preview, rnb.sh X ID name = render + ending, chk.sh, q5.py. About 9 min each to render.

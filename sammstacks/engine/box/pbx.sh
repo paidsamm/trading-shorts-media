@@ -1,0 +1,1 @@
+cd /home/claude/b; M=$1; (cat eng_head.js kit.js sc3h.js; sed -n '/^\/\/ ================= shared cast/,/^const fc=/p' sc5.js; cat box_core.js ep_$M.js tailx.js) > vw_$M.html; [ -n "$2" ] && { rm -f s16_$M.png; PG=vw_$M.html timeout 500 python3 shot17.py sheet $M $((9100+RANDOM%700)) $2; }

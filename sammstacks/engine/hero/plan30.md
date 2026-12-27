@@ -4,3 +4,5 @@
 ## 12 endings: it's your mental game that needs work
 19 wolf following him is his own shadow | 20 mirror lake, reflection walks the other way | 21 changes maps 5 times, same cliff (strategy hopping) | 22 new boots, same wrong path | 23 the voice in the storm is his | 24 fights a snowman of himself | 25 locked gate, key in his own pocket | 26 circles his own footprints | 27 carries a stone from every loss | 28 same bridge: calm man crosses, angry man doesn't | 29 builds a wall, he's on the wrong side | 30 summit reached only after putting the pack down
 ## Approved direction (Dec 26, 4:13 PM): Samm likes that Candle Man progressively gets more red. Keep that in every Candle Man reel: mostly green start, redder with each broken rule, candles drop, green returns with patience. Split: Candle Man (PAID hoodie) = 18 trading ones, Cracked Stone = 12 mental-game ones.
+
+## Batch 1 DONE Dec 26: bridge (IG Dec 28), wolf (29), sled (30), gate (31), campfire (Jan 1); YouTube one day later each, 7 PM. world.js + ep_*.js + snd_*.py + ren.py + fin.sh + q5.py. Stone man wears dark trousers.

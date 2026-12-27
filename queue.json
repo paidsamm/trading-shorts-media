@@ -985,5 +985,29 @@
   "youtube_id": "mQCYMLKo60Y",
   "publish_at": "2026-12-31T19:00:00-06:00",
   "via": "Studio"
+ },
+ {
+  "id": 98,
+  "file": "76-the-wolf-BOOK.mp4",
+  "status": "scheduled",
+  "youtube_id": "ObiUBtgGxK4",
+  "publish_at": "2026-12-30T19:00:00-06:00",
+  "via": "Studio"
+ },
+ {
+  "id": 99,
+  "file": "79-the-campfire-BOOK.mp4",
+  "status": "scheduled",
+  "youtube_id": "Jql4ewGfgIQ",
+  "publish_at": "2027-01-02T19:00:00-06:00",
+  "via": "Studio"
+ },
+ {
+  "id": 100,
+  "file": "78-locked-gate-BOOK.mp4",
+  "status": "scheduled",
+  "youtube_id": "QWM_OAGwNsA",
+  "publish_at": "2027-01-01T19:00:00-06:00",
+  "via": "Studio"
  }
 ]

@@ -6,3 +6,5 @@
 ## Approved direction (Dec 26, 4:13 PM): Samm likes that Candle Man progressively gets more red. Keep that in every Candle Man reel: mostly green start, redder with each broken rule, candles drop, green returns with patience. Split: Candle Man (PAID hoodie) = 18 trading ones, Cracked Stone = 12 mental-game ones.
 
 ## Batch 1 DONE Dec 26: bridge (IG Dec 28), wolf (29), sled (30), gate (31), campfire (Jan 1); YouTube one day later each, 7 PM. world.js + ep_*.js + snd_*.py + ren.py + fin.sh + q5.py. Stone man wears dark trousers.
+
+## The Box (id 80, IG Dec 28 12:00, YT Jan 3 7 PM): dialogue story with the ORIGINAL blocky page characters (PAID guy, old neighbour, rookie). Samm asked to bring stories back to these people. ep_box.js, voicebox.py, snd_box.py, F=30.

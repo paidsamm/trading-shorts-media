@@ -1,6 +1,6 @@
 import sys,base64,subprocess,threading,http.server,os,json
 from playwright.sync_api import sync_playwright
-M=sys.argv[1];port=int(sys.argv[2]);par=int(sys.argv[3]);F=24;C=48;NT=round(json.load(open(f't16_{M}.json'))['dur']*F);only=[int(x) for x in sys.argv[4].split(',')] if len(sys.argv)>4 else None
+M=sys.argv[1];port=int(sys.argv[2]);par=int(sys.argv[3]);F=int(os.environ.get('F','24'));C=48;NT=round(json.load(open(f't16_{M}.json'))['dur']*F);only=[int(x) for x in sys.argv[4].split(',')] if len(sys.argv)>4 else None
 os.makedirs('rn_'+M,exist_ok=True);n=(NT+C-1)//C
 class H(http.server.SimpleHTTPRequestHandler):
     def log_message(s,*a):pass

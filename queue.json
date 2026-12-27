@@ -969,5 +969,21 @@
   "youtube_id": "Cftud4h_u5g",
   "publish_at": "2026-12-28T19:00:00-06:00",
   "via": "Studio"
+ },
+ {
+  "id": 96,
+  "file": "75-rope-bridge-BOOK.mp4",
+  "status": "scheduled",
+  "youtube_id": "gDxg-fOO4Tk",
+  "publish_at": "2026-12-29T19:00:00-06:00",
+  "via": "Studio"
+ },
+ {
+  "id": 97,
+  "file": "77-overloaded-sled-BOOK.mp4",
+  "status": "scheduled",
+  "youtube_id": "mQCYMLKo60Y",
+  "publish_at": "2026-12-31T19:00:00-06:00",
+  "via": "Studio"
  }
 ]

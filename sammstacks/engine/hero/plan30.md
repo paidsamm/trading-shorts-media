@@ -12,3 +12,5 @@
 ## The Box SERIES (Dec 26-27): eps 81 ten minute box (IG Dec 29 12:00, YT Jan 4), 82 call your mom (Dec 30 9:00, Jan 5), 83 mow the lawn (Dec 31 9:00, Jan 6), 84 flat tire (Jan 2 12:00, Jan 7). New rule in the box each time. Files in engine/box: script in vbx.py, scene in ep_X.js on box_core.js, sound snd_X.py; pbx.sh = preview, rnb.sh X ID name = render + ending, chk.sh, q5.py. About 9 min each to render.
 
 ## Check Dec 27 8:20 PM: Thin Ice Candle Man at about 1.4 h: 135 views, 14.8 s average watch (best on the page, next 9.4 s), 33% skip, 1 save, 0 shares. Others at about 1.4 h: 74 (#56), 173 (#36), 119 (#4). Call-out reels are weakest so far (#56 111 views 58% skip, #49 55 / 51%, #60 25 / 90%). Batch 2 waits for The Box (Dec 28 noon) and Rope Bridge (7 PM) so the better style leads it.
+
+## 85 Why I Got Out (Dec 27): Samm's real MNQ short drawn as a chart breakdown with the PAID guy presenting (ep_bxote.js). Template for real-trade breakdowns: fills from his TradeJournal, candles from Yahoo MNQ=F 1m. IG Dec 29 9:00, YT Jan 8 7 PM.

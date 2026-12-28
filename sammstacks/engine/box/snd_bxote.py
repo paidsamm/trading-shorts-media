@@ -1,0 +1,15 @@
+exec(open('snd_bxpre.py').read())
+def wd(n,w):
+    s=[x for x in J['segs'] if x['n']==n][0];a=s['s'].split(' ');i=[x.lower().startswith(w) for x in a].index(True);return s['t']+s['lu']*(len(' '.join(a[:i]))+1)/len(s['s'])
+tLow,tHigh,tR=wd('b','low'),wd('b','high'),wd('b',"that's");tS=wd('c','shorted');tZ=wd('d','pullback');tP=wd('e','one');t6=wd('f','sixty');tM=wd('g','moved');tX=wd('h','stopped');tN=wd('i','first')+.25;tQ=wd('i','hundred')
+boom(.3,.5,55);groove(.1,E_('a')+.2,C);whoosh(q('b')-.4,.7,.3);ding(tLow,.12,1100);ding(tHigh,.12,1700);ding(tR,.12,1400);groove(q('b'),q('f')-.1,C)
+def ticks(a,b,n,f0,f1,g=.045):
+    for i in range(n):put(np.sin(2*np.pi*(f0+(f1-f0)*i/n)*K(.035))*np.exp(-K(.035)*90),a+(b-a)*i/n,g,0,.05)
+ticks(tLow+.15,tHigh+.1,18,500,1100);ticks(q('c'),tS,18,1100,600)
+wood(tS,.8);boom(tS,.4,60);whoosh(tZ-.1,.6,.22)
+ding(tP,.2,1500);ding(tP+.09,.2,2000);ding(tP+.18,.14,2600)
+heart(q('f')-.2,t6+.3,.5,.45);boom(t6+.35,.9,48);tink(t6+.36,.12)
+groove(q('g')-.1,q('h')-.1,C);wood(tM+.25,.5);ding(tM+.35,.12,1300)
+heart(q('h'),tX+.2,.35,.5);wood(tX+.25,.9);boom(tX+.25,.45,60);ding(tX+.5,.14,1700)
+heart(q('i')-.1,tN,.4,.45);ticks(q('i'),tN,10,600,1200);boom(tN,.9,48);wood(tN,.7);boom(tQ-.1,.4,60);groove(q('j')-.1,D-.3,C)
+for w,f in(('take',1300),('protect',1500),('then',1800)):t=wd('j',w);wood(t,.6);ding(t,.12,f)

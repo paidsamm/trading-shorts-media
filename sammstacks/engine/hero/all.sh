@@ -6,10 +6,12 @@ cannon The Cannon
 card The Card Table
 lap The Footprints
 storm The Storm
+gatec The Locked Gate - Candle Man
+wolfc The Wolf - Candle Man
 movie The Movie Theater
 boss The Interview
 car The Windshield
 chair The Chair
-wolfc The Wolf - Candle Man
-gatec The Locked Gate - Candle Man
+glass The Glass Box
+lift The Elevator
 L

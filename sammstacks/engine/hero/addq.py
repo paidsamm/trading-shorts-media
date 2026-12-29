@@ -20,6 +20,8 @@ E={'light':(86,'2026-12-29 12:00','The Green Light','green-light',900,'He saw a 
 'boss':(103,'2027-01-07 12:00','The Interview','the-interview',1000,"He sat down for the job and the boss read him his own record. Then the mask came off.\n\nYou're the boss and the trader.\n\nWould you hire you?\n\nSend this to the one who needs a boss."),
 'car':(104,'2027-01-08 12:00','The Windshield','the-windshield',1000,"He couldn't see the road, so he added an indicator. Then another. Then forty.\n\nThey all agreed. After the turn.\n\nHow many indicators are on your chart right now?\n\nSend this to the one with forty."),
 'chair':(105,'2027-01-08 19:00','The Chair','the-chair',5000,"The hardest thing he ever did was sit down.\n\nEveryone was running. His legs were shaking. So he sat on his hands.\n\nHow long can you wait for your setup?\n\nSend this to the one who can't sit still."),
+'glass':(106,'2027-01-09 12:00','The Glass Box','the-glass-box',900,"One button would've stopped it. It said take the loss. It was $80.\n\nHe waited for the water to go back down.\n\nWhat's the hardest part for you, taking the loss or waiting?\n\nSend this to the one who can't click close."),
+'lift':(107,'2027-01-09 19:00','The Elevator','the-elevator',900,"Everyone else took the stairs. He wanted the top by lunch.\n\nOne day to go up. Four seconds down.\n\nHave you ever tried to pass an eval in one day?\n\nSend this to the one trying it right now."),
 'gatec':(95,'2027-01-05 19:00','The Locked Gate - Candle Man','locked-gate-candle',1500,'Two years at the same gate. Three hammers.\n\nThe key was on him the whole time.\n\nWhat was the last strategy you bought?\n\nSend this to someone still swinging.')}
 q=json.load(open(p))
 for m in sys.argv[1:]:

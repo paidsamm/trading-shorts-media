@@ -14,3 +14,8 @@
 ## Check Dec 27 8:20 PM: Thin Ice Candle Man at about 1.4 h: 135 views, 14.8 s average watch (best on the page, next 9.4 s), 33% skip, 1 save, 0 shares. Others at about 1.4 h: 74 (#56), 173 (#36), 119 (#4). Call-out reels are weakest so far (#56 111 views 58% skip, #49 55 / 51%, #60 25 / 90%). Batch 2 waits for The Box (Dec 28 noon) and Rope Bridge (7 PM) so the better style leads it.
 
 ## 85 Why I Got Out (Dec 27): Samm's real MNQ short drawn as a chart breakdown with the PAID guy presenting (ep_bxote.js). Template for real-trade breakdowns: fills from his TradeJournal, candles from Yahoo MNQ=F 1m. IG Dec 29 9:00, YT Jan 8 7 PM.
+
+## RULE CHANGE Dec 28 2026, 8:41 PM (Samm): CANDLE MAN ONLY from here on. Nothing else gets posted or made. All other Instagram and YouTube items are "held" (not deleted). Endings: "He goes back out tomorrow" + Follow + Free Discord in bio.
+Batch 2, one a day at 7 PM CT on Instagram: Dec 29 sled, Dec 30 Green Light (86, he falls and rubs his butt, Samm's edit), Dec 31 campfire, Jan 1 The Escalator (96, suits with blank faces, his idea from a reel he sent; own story and exits -$50 to -$800), Jan 2 Snowball (88), Jan 3 Hole (87), Jan 4 Ledge (89), Jan 5 Oil (90), Jan 6 Water Line (91), Jan 7 Footprints (92), Jan 8 Storm (93), Jan 9 Wolf redone (94), Jan 10 Gate redone (95).
+Render: bash chainC.sh (resumes; done list in chainA.done). Queue one: bash pushq.sh MODE (captions and dates in addq.py).
+Suit crowd lives in ep_esc.js (instanced, blank heads that can turn). Reuse for more stories.

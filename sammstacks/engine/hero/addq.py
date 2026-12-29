@@ -1,0 +1,18 @@
+import json,shutil,sys
+R='/home/claude/trading-shorts-media/';p=R+'sammstacks/queue.json'
+T="\n\nFollow @sammstacks. He'll probably do it again tomorrow.\n\nFree Discord at the link in my bio.\n\nTrading psychology for futures traders who keep blowing prop firm evals.\n\n#daytrading #futurestrading #tradingpsychology #nasdaq #propfirm"
+E={'light':(86,'2026-12-30 19:00','The Green Light','green-light',900,'He saw a green light and ran after it. It was already gone.\n\nHe never saw the edge. Right on his butt.\n\nWhat was the last candle you chased?\n\nSend this to the friend who chases every candle.'),
+'hole':(87,'2027-01-03 19:00','The Hole','the-hole',9000,'He fell in a small hole. He was only down $100, so he kept digging.\n\nThe rope was right there the whole time.\n\nHave you ever averaged down until it was too late?\n\nSend this to the one who\'s still digging.'),
+'ball':(88,'2027-01-02 19:00','The Snowball','the-snowball',1000,'It started as a $20 loss. He could\'ve stopped it with one foot.\n\nHe said it\'d come back.\n\nWhat\'s the smallest loss you ever let turn into a big one?\n\nSend this to the friend who lets it roll.'),
+'ledge':(89,'2027-01-04 19:00','The Ledge','the-ledge',9000,'He was up $300. He climbed right past every place to clip in.\n\nUp all day. Home with nothing.\n\nDo you take partials, or hold for the top?\n\nSend this to the one who\'s always up and never paid.'),
+'oil':(90,'2027-01-05 19:00','Ten Nights of Oil','ten-nights-of-oil',3500,'He had oil for ten nights. He burned it on every noise in the dark.\n\nThe dark didn\'t take it. He burned it.\n\nHow many trades do you take on a slow day?\n\nSend this to the friend who trades every noise.'),
+'line':(91,'2027-01-06 19:00','The Water Line','the-water-line',1000,'The water hit his line, so he painted a new one.\n\nA line you move is just paint.\n\nHave you moved your stop this week? Be honest.\n\nSend this to the friend who always gives it a little more room.'),
+'lap':(92,'2027-01-07 19:00','The Footprints','the-footprints',900,'He was lost, so he followed the footprints. Then there were more of them.\n\nEvery print was his.\n\nWhat mistake do you keep walking back into?\n\nSend this to the one going in circles.'),
+'storm':(93,'2027-01-08 19:00','The Storm','the-storm',900,'The sign said stay in. He went out anyway.\n\nSome days the best trade is no trade.\n\nWhen was the last day you didn\'t trade at all?\n\nSend this to the one who trades every day.'),
+'wolfc':(94,'2027-01-09 19:00','The Wolf - Candle Man','the-wolf-candle',1500,'He changed the path. He bought a brighter light. It kept following him.\n\nNew strategy. New firm. Same shadow.\n\nHow many strategies have you switched this year?\n\nSend this to the friend who\'s on number five.'),
+'esc':(96,'2027-01-01 19:00','The Escalator','the-escalator',1000,'Everyone told him to hold. Nobody asked where it was going.\n\nThe first exit was only -$50. He waited for break even.\n\nWhich exit do you usually take?\n\nSend this to the one who\'s still holding.'),
+'gatec':(95,'2027-01-10 19:00','The Locked Gate - Candle Man','locked-gate-candle',1500,'Two years at the same gate. Three hammers.\n\nThe key was on him the whole time.\n\nWhat was the last strategy you bought?\n\nSend this to someone still swinging.')}
+q=json.load(open(p))
+for m in sys.argv[1:]:
+  i,d,n,s,th,c=E[m];f=f'{i}-{s}-FOLLOW.mp4';shutil.copy(f'/home/claude/b/{n}.mp4',R+'sammstacks/'+f);q=[x for x in q if x['id']!=i]+[{'id':i,'file':f,'thumb_offset':th,'status':'queued','kind':'reach','time_ct':d,'caption':c+T}];print(i,d,f)
+json.dump(q,open(p,'w'),indent=1,ensure_ascii=False)

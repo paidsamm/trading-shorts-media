@@ -1,0 +1,1 @@
+cd /home/claude/trading-shorts-media; git pull -q --rebase --autostash; python3 /home/claude/b/addq.py "$@"; git add -A sammstacks; git -c user.name=sammstacks-bot -c user.email=noreply@example.com commit -qm "Queue Candle Man: $*"; git -c push.negotiate=true push -q origin main; git status -sb | head -2

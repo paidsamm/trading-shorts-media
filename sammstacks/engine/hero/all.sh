@@ -1,5 +1,5 @@
 cd /home/claude/b
-while read m t; do bash one.sh $m "$t"; done <<'L'
+while read m t; do bash one.sh $m "$t" </dev/null; done <<'L'
 oil Ten Nights of Oil
 line The Water Line
 cannon The Cannon

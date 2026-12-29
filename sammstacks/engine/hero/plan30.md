@@ -19,3 +19,7 @@
 Batch 2, one a day at 7 PM CT on Instagram: Dec 29 sled, Dec 30 Green Light (86, he falls and rubs his butt, Samm's edit), Dec 31 campfire, Jan 1 The Escalator (96, suits with blank faces, his idea from a reel he sent; own story and exits -$50 to -$800), Jan 2 Snowball (88), Jan 3 Hole (87), Jan 4 Ledge (89), Jan 5 Oil (90), Jan 6 Water Line (91), Jan 7 Footprints (92), Jan 8 Storm (93), Jan 9 Wolf redone (94), Jan 10 Gate redone (95).
 Render: bash chainC.sh (resumes; done list in chainA.done). Queue one: bash pushq.sh MODE (captions and dates in addq.py).
 Suit crowd lives in ep_esc.js (instanced, blank heads that can turn). Reuse for more stories.
+
+## Dec 28-29 night: Samm wants 30 different videos. Scripts doc: https://claude.ai/artifact/1b6ph3yxHMxs4j3jLn53ER (30 numbered scripts with scores). Built: 1 Opening Bell (97, Jan 5), 11 Tightrope (98, Jan 7), 2 Reset Line (99, Jan 9). Next to build: Cannon, Windshield, Card Table, Movie Theater, Interview.
+SOUND TEST: he does not love the audio ("if the audiences like it, keep it"). Old sound = piano/pads. New sound B (NEW=1 python3 epsnd.py MODE; swapB.sh) = beat, bass, plucks. Every other reel: B on Green Light (Dec 30), Escalator (Jan 1), Hole (Jan 3), Bell (5), Tightrope (7), Reset (9); old on Sled (29), Campfire (31), Snowball (2), Ledge (4), Oil (6), Water Line (8). Compare average watch and skip after about a week, then pick.
+Suit crowd: suits.js (put // @suits on line 1 of the ep). crowd(n,poses), RUN = 8 running poses.

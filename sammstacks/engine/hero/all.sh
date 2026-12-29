@@ -9,6 +9,7 @@ storm The Storm
 movie The Movie Theater
 boss The Interview
 car The Windshield
+chair The Chair
 wolfc The Wolf - Candle Man
 gatec The Locked Gate - Candle Man
 L

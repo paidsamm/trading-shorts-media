@@ -28,4 +28,4 @@ Suit crowd: suits.js (put // @suits on line 1 of the ep). crowd(n,poses), RUN = 
 
 ## Dec 29 noon: Samm noticed no morning post. Now 2 a day on Instagram: 12:00 and 19:00 (dates in addq.py). Gaps to fill with new builds: Jan 6 19:00, Jan 7 12:00, Jan 8 on.
 
-## Dec 29 afternoon: built 21 The Movie Theater (102, IG Jan 6 19:00, sound B), 22 The Interview (103, Jan 7 12:00, old sound), 13 The Windshield (104, Jan 8 12:00, sound B). Render with bash all.sh. ik() in suits.js puts a hand on a point. Next to build: 30 The Chair, Elevator, Glass Box, Vault, Puppet, Sleepwalker. Gaps from Jan 8 19:00.
+## Dec 29 afternoon: built 21 The Movie Theater (102, IG Jan 6 19:00, sound B), 22 The Interview (103, Jan 7 12:00, old sound), 13 The Windshield (104, Jan 8 12:00, sound B). Render with bash all.sh. ik() in suits.js puts a hand on a point. Also built 30 The Chair (105, Jan 8 19:00, old sound). Next to build: Elevator, Glass Box, Vault, Puppet, Sleepwalker. Gaps from Jan 9.

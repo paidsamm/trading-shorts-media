@@ -43,7 +43,7 @@ smk.forEach((m,i)=>{const r=(i*.618)%1,q=(i*.383)%1;if(!boomed||u>5){m.material.
 {const TI=B2+(WX-MZ)/42,v=t-TI;BR_.forEach((b,i)=>{const d=Math.hypot(b.z*.95,(b.y-1.35)*.92),in_=d2&&v>=0&&d<1.62+.35*b.q[2];let X=WX,Y=b.y,Z=b.z;O3.rotation.set(0,0,0);if(in_){const sx=4+7*b.q[0],vy=1+4*b.q[1]+(b.y-1),vz=(b.z)*1.6+(b.q[2]-.5)*2,tl=(vy+Math.sqrt(vy*vy+19.6*Math.max(0,b.y-.18)))/9.8,w=Math.min(v,tl);X=WX+(b.q[2]>.72?-.35:1)*sx*w*.62;Y=Math.max(.18,b.y+vy*w-4.9*w*w);Z=b.z+vz*w;if(Math.abs(Z)<.62&&w>=tl)Z=(Z<0?-1:1)*(.62+.5*b.q[0]);O3.rotation.set(w*6*b.q[0],w*5*b.q[1],w*7*b.q[2])}O3.position.set(X,Y,Z);O3.scale.setScalar(1);O3.updateMatrix();bm.setMatrixAt(i,O3.matrix)});bm.instanceMatrix.needsUpdate=true;const op=d2&&v>0?sm(v/.8):0;ggl.material.opacity=.30*op;grl.intensity=46*op}
 jolt(t,B1,1.1,5);jolt(t,B1+1.12,.5,6);jolt(t,B2,.9,5);jolt(t,B2+.42,.3,6);drop(t);if(d2){fk.visible=true;flakes(t,x,0,0,.5)}
 key.position.set(x+5,14,9);key.target.position.set(x,0,0);key.intensity=lp(1.5,2.2,dn);hemi.intensity=lp(.5,.85,dn);
-if(t<2.35)look([MZ-1.1+.12*t,2.35,1.15],[x+.2,1.35,-.05],52);
+if(t<2.35)look([CNX-1.5+.25*t,2.75-.05*t,1.5-.12*t],[x-.35,1.62,-.05],50);
 else if(t<4.45)look([-.4,1.2,6.6],[-.9,2.9,-3],60);
 else if(t<6.55)look([-4.2+.2*e(4.45),2.4,5.4],[-7.6,1.35,-.6],52);
 else if(t<8.65)look([-3.0,1.35,8.6],[-3.45,1.75,0],56);

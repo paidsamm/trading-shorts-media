@@ -25,3 +25,5 @@ SOUND TEST: he does not love the audio ("if the audiences like it, keep it"). Ol
 Suit crowd: suits.js (put // @suits on line 1 of the ep). crowd(n,poses), RUN = 8 running poses.
 
 ## Dec 29 morning: built 12 The Cannon (100, IG Jan 7) and 3 The Card Table (101, IG Jan 12). Tightrope moved to Jan 11. Render everything left: bash all.sh (resumes). YouTube: Windsor allows 1 upload a day, so the daily "Sammstacks YouTube uploader" task takes the next to_upload item in the root queue.json. Next to build: Windshield, Movie Theater, Interview, then the 8.5s.
+
+## Dec 29 noon: Samm noticed no morning post. Now 2 a day on Instagram: 12:00 and 19:00 (dates in addq.py). Gaps to fill with new builds: Jan 6 19:00, Jan 7 12:00, Jan 8 on.

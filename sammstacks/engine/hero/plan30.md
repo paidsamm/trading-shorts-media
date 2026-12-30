@@ -44,3 +44,8 @@ Preview: MB=1 bash pwm.sh easy t1,t2  Render: renmb.py easy PORT 0/2 a b PX 3 OU
 ## Dec 30, fast pipeline: Samm's PC (RTX 2080 Super) renders. bld.sh MODE, then mkpc.py MODE "Title" FROM TO JOBID writes pc/index.html; publish that file to artifact bb3990fe-95f1-4b34-be15-52c6c059f484. The page open in his Chrome reloads, renders by itself (new JOBID = one render) and uploads the mp4 as an asset; read_asset in 4 MB parts, cat, check sha256. 26 s at 60 fps took 73 s. Quick checks here: dbg2.py MODE t1,t2 out.png PORT.
 Easy Money now: 16.4 to 42.6 built (belt, drop, sprint, EXIT door, sunrise steps with his rules, desk, DONE FOR TODAY). Still to build: 0 to 16.4 and the loop.
 References he sent Dec 30: emberanimatedhq (crowd chained to vices, one frees himself then others) and grindpraxis (blindfolded crowd walking off a ledge). Copy the acting quality, not the story, characters or shots.
+
+## Dec 30, Easy Money (story style, no captions)
+- Full 42.6 s, 60 fps, rendered on his PC via the render room page (two parts, about 2.5 min). He likes it.
+- Posted by hand by him so he can add the song in the app. Post file has sound effects only.
+- Next in this style: The Signal, then the chained crowd idea with our own story.

@@ -18,7 +18,7 @@ const ch=nx?1:t<15?1:t<24.1?0:.0,busy=t<15.05||nx;
 // chaos
 FL.forEach((f,i)=>{const g=f.g;g.visible=busy&&!(nx&&f.z>0)&&!(f.z>2&&f.y<2.4);if(!g.visible)return;const x=f.d*(((t*f.v+f.ph)%40)-20);g.position.set(x,f.y+.5*Math.sin(t*2+i),f.z);g.rotation.set(f.r[0]+t*f.r[2],f.r[1]+t*2,1.2*f.d+t*f.r[2]*.5)});
 const pass=(g,t0,sd)=>{const u=(t-t0)/1.0;g.visible=u>0&&u<1;g.position.set(sd*lp(-13,13,u),1.75+.25*Math.sin(u*3),-.95);g.rotation.set(u*2,u*3,sd*(1.35+u*1.2))};pass(BG,4.45,1);pass(BR,6.55,-1);{const u=e(.05)/.85;HK.visible=u<1;HK.position.set(lp(-3.2,1.6,u),lp(1.7,1.9,u),lp(-9,5.2,u));HK.rotation.set(1.5+u*2,u*4,u*2)}
-RN.forEach((q,i)=>{const run=busy||t>24.1&&t<26.6;if(!run){cr.hide(i);return}const x=q.d*((((q.d*q.x+t*q.v)+22)%44+44)%44-22),zz=t>24&&t<26.6?q.z-(q.z>0?0:4):q.z>0&&i%4==2?-q.z-1:q.z;if(zz>0&&busy&&!(t>8.35&&t<10.55&&zz<4.8)){cr.hide(i);return}const p=Math.floor(t*11*(q.v/7)+q.ph)%8;cr.set(i,{x,y:hf(x,zz)+.05*Math.abs(Math.sin((t*11*(q.v/7)+q.ph)/8*PI2)),z:zz,ry:q.d*PIx/2,s:q.s,p,rx:.12})});cr.done();
+RN.forEach((q,i)=>{const run=busy||t>24.1&&t<26.6;if(!run){cr.hide(i);return}const x=q.d*((((q.d*q.x+t*q.v)+22)%44+44)%44-22),zz=t>24&&t<26.6?-Math.abs(q.z)-(i%2?4:1):q.z>0&&i%4==2?-q.z-1:q.z;if(zz>0&&busy&&!(t>8.35&&t<10.55&&zz<4.8)){cr.hide(i);return}const p=Math.floor(t*11*(q.v/7)+q.ph)%8;cr.set(i,{x,y:hf(x,zz)+.05*Math.abs(Math.sin((t*11*(q.v/7)+q.ph)/8*PI2)),z:zz,ry:q.d*PIx/2,s:q.s,p,rx:.12})});cr.done();
 // him
 const hurt=t<2?.35:t<13?lp(.3,.75,cl(e(2)/9)):t<15?.75:lp(.75,.06,sm(e(15)/7));let x=0,y=0,z=.02,ry=0,sit=1,o={lift:.35,liftR:.35,bend:.85,bendR:.85,nod:0};
 if(t<2.1){sit=0;const u=cl(t/2.1);x=0;z=lp(2.6,.62,u);ry=lp(PIx,PIx*.96,u);o={ph:t*7,am:.55,lean:.22+.08*Math.sin(t*9),lift:.9+.5*Math.sin(t*8)*.3,bend:1.4}}

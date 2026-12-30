@@ -68,3 +68,5 @@ References he sent Dec 30: emberanimatedhq (crowd chained to vices, one frees hi
 - Shirt options: window.SHIRT='tee' for the short sleeve shirt.
 
 - Clock Out built Dec 30 (ep_clock.js from mkclock.py): giant boss, OVERTIME, jumps the desk, coworkers grab, punches out, boss chases down a bridge, leaps to green platform, boss walks back to work.
+
+- The Fight built Dec 30 (ep_fight.js from mkfight.py): Candle Man in PAID shorts vs a bigger all-red GREED; bad-habit words on hits, knocked down, remembers MY RULES, counters tick the board, KO, turns green, DISCIPLINE belt. Render room needs char/char.* with the pants part. Publish with a new JOBID and do not refresh the tab.

@@ -31,3 +31,6 @@ Suit crowd: suits.js (put // @suits on line 1 of the ep). crowd(n,poses), RUN = 
 ## Dec 29 afternoon: built 21 The Movie Theater (102, IG Jan 6 19:00, sound B), 22 The Interview (103, Jan 7 12:00, old sound), 13 The Windshield (104, Jan 8 12:00, sound B). Render with bash all.sh. ik() in suits.js puts a hand on a point. Also built 30 The Chair (105, Jan 8 19:00, old sound). Next to build: Elevator, Glass Box, Vault, Puppet, Sleepwalker. Gaps from Jan 9.
 
 Built 15 The Glass Box (106, Jan 9 noon, sound B) and 4 The Elevator (107, Jan 9 7 PM, old sound). Next: Vault, Puppet, Sleepwalker. Gaps from Jan 10.
+
+## Dec 29 9:45 PM numbers: Rope Bridge 1,225 views / 17.2 s watch / 28% skip, Thin Ice 1,161 / 19.1 s / 32%. Green Light (noon, new sound) 154 / 9.0 s / 39%. Sled (7 PM, old sound) 126 in 2h45 / 8.9 s / 46%.
+So neither the time of day nor the sound explains the gap. The two winners are one continuous crossing where the floor might give out. Test: Ledge and Tightrope moved up to Dec 30 noon and 7 PM. If they win, build new ones as one long crossing, not a set of cut scenes. All videos through Jan 9 are rendered.

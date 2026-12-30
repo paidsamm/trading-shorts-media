@@ -58,10 +58,10 @@ if(t<c1){const k=sm(W_(t,0,c1));p=[lp(-.55,-.35,k),lp(1.50,1.55,k),lp(.55,.12,k)
 else if(t<c2){const k=W_(t,c1,c2);p=[lp(-5.7,-5.6,k),lp(1.9,2.1,k),lp(-.95,-.5,k)];q=[-2.6,1.35,.2];f=66}
 else if(t<c3){const k=W_(t,c2,c3);p=[lp(-.6,-.9,k),lp(.75,.9,k),lp(-1.7,-1.1,k)];q=[-3.2,lp(1.5,1.6,k),.1];f=62}
 else if(t<b2){const k=sm(W_(t,c3,XC)),g=sm(e(XC+.05)/.7);p=[lp(.6,-.1,k),lp(1.8,1.55,k),lp(.5,.14,k)];q=[lp(-3.3,-4.3,g),lp(1.55,.70,g),0];f=lp(lp(64,60,k),54,g)}
-else if(t<b3){const k=sm(W_(t,b2,b3));p=[lp(.1,.9,k),lp(1.45,1.35,k),lp(1.6,1.25,k)];q=[3.95,1.08,lp(.35,.25,k)];f=lp(50,46,k)}
+else if(t<b3){const k=sm(W_(t,b2,b3));p=[lp(-2.85,-3.15,k),lp(1.75,1.45,k),lp(1.05,.75,k)];q=[-5.1,lp(.72,.90,k),0];f=lp(66,60,k)}
 else if(t<b4){const k=sm(W_(t,b3,b4));p=[lp(-3.45,-3.75,k),lp(1.35,1.32,k),lp(-.45,-.30,k)];q=[-5.1,lp(1.08,1.10,k),-.02];f=lp(50,46,k)}
 else if(t<b5){const k=sm(W_(t,b4,b5));p=[lp(-3.90,-4.02,k),lp(1.30,1.27,k),lp(-.06,.0,k)];q=[-4.72,1.11,lp(.01,.03,k)];f=lp(48,45,k)}
-else if(t<DROP){const k=sm(W_(t,b5,DROP));p=[lp(-4.1,-3.35,k),lp(1.55,1.45,k),lp(1.35,1.02,k)];q=[lp(-3.4,-2.72,k),lp(1.3,1.24,k),.05];f=lp(62,48,k)}
+else if(t<DROP){const k=sm(W_(t,b5,DROP));p=[lp(-4.1,-3.35,k),lp(1.55,1.45,k),lp(1.35,1.02,k)];q=[lp(-4.70,-2.72,sm((t-b5)/1.05)),lp(1.25,1.24,k),.05];f=lp(62,48,k)}
 else if(t<d1){const k=W_(t,DROP,d1);p=[lp(1.3,.7,k),lp(1.1,1.3,k)+bob,z+lp(3.0,4.2,k)];q=[x*.8,1.35,z-.4];f=60}
 else if(t<d2){const k=W_(t,d1,d2);p=[lp(1.95,1.75,k),lp(1.0,.85,k)+bob,z+lp(1.9,1.5,k)];q=[lp(-.1,0,k),lp(1.05,.95,k),z+.05];f=76}
 else if(t<d3){const k=W_(t,d2,d3);p=[lp(-1.2,-.7,k),lp(.55,.75,k)+bob,z+4.0];q=[0,1.15,z-.8];f=62}

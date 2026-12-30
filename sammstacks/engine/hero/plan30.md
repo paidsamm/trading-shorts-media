@@ -49,3 +49,9 @@ References he sent Dec 30: emberanimatedhq (crowd chained to vices, one frees hi
 - Full 42.6 s, 60 fps, rendered on his PC via the render room page (two parts, about 2.5 min). He likes it.
 - Posted by hand by him so he can add the song in the app. Post file has sound effects only.
 - Next in this style: The Signal, then the chained crowd idea with our own story.
+
+## What the big story pages do (vidIQ, Dec 30; 5 credits spent)
+- grindpraxis: friend helps friend over walls 12.1M; "final boss" boulder with a counter 12M; money vs hard work race 4.5M; boxer 3M; blindfold crowd 1.9M. 16K followers.
+- emberanimatedhq: climbs out on the insult blocks thrown at him 4.9M; light bulb head vs the machine 719K. 3K followers.
+- Shared: the goal or danger is in the first frame; the obstacle is an object with one word on it; one location, one direction; setbacks before the win; he helps or wakes somebody else; ends where it began; caption asks a question.
+- Next in our own world: Clock Out (office belt, boss, badge), then The Way Up (loss blocks become stairs is THEIRS, do not copy; use our own object).

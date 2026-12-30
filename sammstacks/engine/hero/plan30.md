@@ -75,3 +75,8 @@ References he sent Dec 30: emberanimatedhq (crowd chained to vices, one frees hi
 
 ## Dec 30: full-song story set (42.6 s each)
 The Fight, The Anchor, The Puppet, The Chase, The Boulder, The Key. All built on the same beat map, turning point in the quiet part. Samm posts them himself with the song in the file. Next ideas: The Treadmill, The Ticket Line, The Storm Door.
+
+## Dec 30, new rule from Samm for every video: story first, trading last
+- 0 to 32 s: a story anyone can follow. No trading words, no charts, no pop-up words.
+- Last 10 s: quick flashback with two short lines that name the habit, then the fix.
+- `mkrev.py` turns the v1 scenes into this format (REV flag, reveal() clips and captions).

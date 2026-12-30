@@ -40,3 +40,7 @@ No captions, one place, looping story, 30 fps with motion blur, springs on every
 Song map (reel version, 42.6 s): beat every 0.5545 s; beat in from 1.43; quiet 8.9 to 20.0 (softest 18 to 19.5); DROP 20.02; gaps 28.3 to 28.9 and 37.1 to 37.7.
 Easy Money test = 16.4 to 25.0 s. Waiting for his OK before building all 42.6 s. Then The Signal.
 Preview: MB=1 bash pwm.sh easy t1,t2  Render: renmb.py easy PORT 0/2 a b PX 3 OUTDIR (about 4 s a frame).
+
+## Dec 30, fast pipeline: Samm's PC (RTX 2080 Super) renders. bld.sh MODE, then mkpc.py MODE "Title" FROM TO JOBID writes pc/index.html; publish that file to artifact bb3990fe-95f1-4b34-be15-52c6c059f484. The page open in his Chrome reloads, renders by itself (new JOBID = one render) and uploads the mp4 as an asset; read_asset in 4 MB parts, cat, check sha256. 26 s at 60 fps took 73 s. Quick checks here: dbg2.py MODE t1,t2 out.png PORT.
+Easy Money now: 16.4 to 42.6 built (belt, drop, sprint, EXIT door, sunrise steps with his rules, desk, DONE FOR TODAY). Still to build: 0 to 16.4 and the loop.
+References he sent Dec 30: emberanimatedhq (crowd chained to vices, one frees himself then others) and grindpraxis (blindfolded crowd walking off a ledge). Copy the acting quality, not the story, characters or shots.

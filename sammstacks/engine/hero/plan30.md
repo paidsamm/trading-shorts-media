@@ -70,3 +70,5 @@ References he sent Dec 30: emberanimatedhq (crowd chained to vices, one frees hi
 - Clock Out built Dec 30 (ep_clock.js from mkclock.py): giant boss, OVERTIME, jumps the desk, coworkers grab, punches out, boss chases down a bridge, leaps to green platform, boss walks back to work.
 
 - The Fight built Dec 30 (ep_fight.js from mkfight.py): Candle Man in PAID shorts vs a bigger all-red GREED; bad-habit words on hits, knocked down, remembers MY RULES, counters tick the board, KO, turns green, DISCIPLINE belt. Render room needs char/char.* with the pants part. Publish with a new JOBID and do not refresh the tab.
+
+- The Fight, full song (42.6 s, ep_fightl.js from mkfightl.py): song from 0. Knockout on the music cut at 8.93, notebook writing 11.4-17.8, up for the drop at 20.02. Samm prefers full song length.

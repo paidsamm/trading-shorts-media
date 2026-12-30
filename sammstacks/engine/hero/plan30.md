@@ -55,3 +55,8 @@ References he sent Dec 30: emberanimatedhq (crowd chained to vices, one frees hi
 - emberanimatedhq: climbs out on the insult blocks thrown at him 4.9M; light bulb head vs the machine 719K. 3K followers.
 - Shared: the goal or danger is in the first frame; the obstacle is an object with one word on it; one location, one direction; setbacks before the win; he helps or wakes somebody else; ends where it began; caption asks a question.
 - Next in our own world: Clock Out (office belt, boss, badge), then The Way Up (loss blocks become stairs is THEIRS, do not copy; use our own object).
+
+## Dec 30, 2:10 PM: new direction
+- Samm: only the smooth Candle Man story videos from now on. 21 old style reels set to held. #108 The Signal (black tee test, our own track1.py music) queued for tonight 7 PM. Different shirt colors allowed: TEE(color).
+- Waiting on his yes to delete 15 old posts from the page (12 without Candle Man under 1,000 views, plus Green Light, Sled, Ledge).
+- Next: Clock Out (office belt, boss, badge) for Dec 31 noon.

@@ -66,4 +66,20 @@ else if(t<cF){const k=sm(W_(t,cG,cF));p=[lp(-3.46,-3.36,k),lp(.98,.90,k),lp(.30,
 '''+s[j:]
 R("mem?9:0") if 0 else None
 R("lampL.intensity=mem?5:0","lampL.intensity=mem?(t>=m2&&t<m3||t>=m4&&t<m5?2.6:5):0",1)
+# ---- the get up: one continuous move, back to feet in six tenths of a second
+R("LA=K_(-18.5)","LA=K_(-18.5),G0=19.10,G1=19.70",1)
+R("const kn=t<DROP&&t>=cF?1-sm(e(cF+.42)/.62):0,ws=","const kn=0,ws=",1)
+R("if(t<X1+.02||t>=cF){const kn=t<DROP&&t>=cF?1-sm(e(cF+.42)/.62):0;if(t>=KO+.3","if(t<X1+.02||t>=G1){const kn=0;if(t>=KO+.3",1)
+R("else if(t<X1+.02||t>=cF)","else if(t<X1+.02||t>=G1)",1)
+R("hip:lp(lp(.915-.135*duck+bnc,1.0,calm*(1-0)),.50,kn)-.05*rM.b","hip:lp(lp(.915-.135*duck+bnc,1.0,calm*(1-0)),.50,kn)-.05*rM.b-(t>=G1&&t<21?.30*Math.exp(-(t-G1)*9)*Math.cos((t-G1)*9):0)",1)
+R("lean:.16*(1-calm)","lean:(t>=G1&&t<21?.45*Math.exp(-(t-G1)*7):0)+.16*(1-calm)",1)
+R("man.g.updateMatrixWorld(true)}\n// ---- his greed","man.g.updateMatrixWorld(true);if(t>=G0)kip(t)}\n// ---- his greed",1)
+R("ik(man,q,a.lerp(g2,sm(k*1.4-.4)).lerp(","if(t>=G0){const u=t-G0,hd_=B.head.getWorldPosition(V3(0,0,0)),a1=V3(hd_.x-.02,Math.max(.12,hd_.y-.16),hd_.z-s*.30),b1=V3(cp.x+.52,cp.y+.10,cp.z-s*.34),gd=V3(hd_.x+.36-(i?.12:0),hd_.y-.04,hd_.z-s*.15),z0=V3(cp.x+.42,.30,cp.z-s*.42),g3=z0.lerp(a1,sm(u/.16)).lerp(b1,sm((u-.24)/.16)).lerp(gd,sm((u-.42)/.18));ik(man,q,g3,V3(-.5,-.5,-s*.8),1);return}ik(man,q,a.lerp(g2,sm(k*1.4-.4)).lerp(",1)
+R("// put a fighter in a pose",r"""const KP=spl([[G0-.01,-1.86,.150,-1.571,-.72,1.18,-.05,.10,.12],[G0+.10,-1.92,.20,-1.86,-1.75,1.95,-1.55,1.85,.42],[G0+.20,-1.93,.27,-2.02,-2.05,1.70,-1.95,1.6,.50],[G0+.31,-1.80,.55,-1.60,-.85,.30,-.75,.28,.0],[G0+.43,-1.62,.86,-.85,-.10,.95,.10,1.05,-.42],[G0+.54,-1.47,.82,-.25,-.75,1.15,-.35,1.10,-.05],[G1,-1.39,.675,.0,-1.0,1.35,-.55,1.25,.58]]);
+const kip=t=>{const B=man.B,[hx_,hy_,p,hl,kl,hr,kr,ln]=KP(Math.min(t,G1)),L=man.B.hip.rp.y*MS*.985;body(man,MS,{t,x:hx_-L*Math.sin(p),y:hy_-L*Math.cos(p),z:mZ(G1)*sm((t-G0)/.5),ry:PIx/2,pitch:p,hip:.985,lean:ln,hn:.35*Math.sin(PIx*cl((t-G0)/.6)),yaw:-.48*sm((t-G0-.35)/.25)});B.hpL.rotation.set(hl,0,.10);B.knL.rotation.set(kl,0,0);B.anL.rotation.set(-.15,0,0);B.hpR.rotation.set(hr,0,-.12);B.knR.rotation.set(kr,0,0);B.anR.rotation.set(-.15,0,0);man.g.updateMatrixWorld(true);const w=sm((t-G1+.17)/.16);if(w>0)['L','R'].forEach((q,i)=>{const f=foot(G1+.01,q,mXX,mZ,mFace,MS,a=>1);f.y=.102*MS;ik3(B['hp'+q],B['kn'+q],B['an'+q],f,V3(1,.15,i?-.8:-.1),w);const pq=B['kn'+q].getWorldQuaternion(new T.Quaternion()).invert();B['an'+q].quaternion.slerp(pq.multiply(QE(0,PIx/2+(i?-.85:-.15),0)),w);B['an'+q].updateMatrixWorld(true)})};
+// put a fighter in a pose""",1)
+R("jolt(t,LA,.16,8);","jolt(t,LA,.16,8);jolt(t,G0+.02,.05,12);jolt(t,G1-.03,.16,9);",1)
+R("else if(t<DROP){const k=sm(W_(t,cF,DROP));p=[x+lp(1.35,1.30,k),lp(.60,.95,k),lp(2.35,2.45,k)];q=[x+.10,lp(.82,1.40,k),0];f=lp(46,52,k)}","else if(t<DROP){const k=sm(W_(t,G0,G1+.12));p=[lp(-1.85,-.95,k),lp(.48,.80,k),lp(3.3,2.95,k)];q=[lp(-2.0,-1.30,k),lp(.55,1.25,k),0];f=52}",1)
+R("[[LA,-1.5,-.1,0,16,0]]","[[LA,-1.5,-.1,0,16,0],[G1-.03,-1.4,.0,0,14,0]]")
+R("t<cG+.55?6:t<cF?7:t<cF+.55?8:9","t<cG+.55?6:t<cF?7:t<G0?8:9",1)
 open('ep_fightl.js','w').write(s)

@@ -66,3 +66,5 @@ References he sent Dec 30: emberanimatedhq (crowd chained to vices, one frees hi
 - The Signal (final): hoodie, green until he chases the signal then red, stops at the edge, shoves back through the crowd, lands on his own green platform, crowd still running off the cliff behind him. 31.45 s. Samm posts it by hand with his song.
 - Render tip: four parts of 7 to 9 s, blur 6, only one render tab open. One long job with blur 8 crashed the tab.
 - Shirt options: window.SHIRT='tee' for the short sleeve shirt.
+
+- Clock Out built Dec 30 (ep_clock.js from mkclock.py): giant boss, OVERTIME, jumps the desk, coworkers grab, punches out, boss chases down a bridge, leaps to green platform, boss walks back to work.

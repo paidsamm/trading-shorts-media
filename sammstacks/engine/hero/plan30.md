@@ -34,3 +34,9 @@ Built 15 The Glass Box (106, Jan 9 noon, sound B) and 4 The Elevator (107, Jan 9
 
 ## Dec 29 9:45 PM numbers: Rope Bridge 1,225 views / 17.2 s watch / 28% skip, Thin Ice 1,161 / 19.1 s / 32%. Green Light (noon, new sound) 154 / 9.0 s / 39%. Sled (7 PM, old sound) 126 in 2h45 / 8.9 s / 46%.
 So neither the time of day nor the sound explains the gap. The two winners are one continuous crossing where the floor might give out. Test: Ledge and Tightrope moved up to Dec 30 noon and 7 PM. If they win, build new ones as one long crossing, not a set of cut scenes. All videos through Jan 9 are rendered.
+
+## Dec 30: new smooth style (Samm's request after the threednimation reel; own idea, no copied characters)
+No captions, one place, looping story, 30 fps with motion blur, springs on every joint (smooth.js trk), glow (tailmb.js). Posted by hand by Samm with the song ELECTROSOULS (Best Part Slowed) added in the Instagram app; our file carries sound effects only.
+Song map (reel version, 42.6 s): beat every 0.5545 s; beat in from 1.43; quiet 8.9 to 20.0 (softest 18 to 19.5); DROP 20.02; gaps 28.3 to 28.9 and 37.1 to 37.7.
+Easy Money test = 16.4 to 25.0 s. Waiting for his OK before building all 42.6 s. Then The Signal.
+Preview: MB=1 bash pwm.sh easy t1,t2  Render: renmb.py easy PORT 0/2 a b PX 3 OUTDIR (about 4 s a frame).

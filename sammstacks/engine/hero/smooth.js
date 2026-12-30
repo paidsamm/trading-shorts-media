@@ -1,0 +1,4 @@
+// springs: every joint chases its target, so it winds up, overshoots and settles
+const trk=(K,f=2.6,z=.62,t1=46)=>{const h=1/120,n=Math.ceil((t1+1)/h),A=new Float32Array(n+1);let x=K[0][1],v=0,i=0;const w=2*Math.PI*f;for(let k=0;k<=n;k++){const t=-1+k*h;while(i<K.length-1&&t>=K[i+1][0])i++;const g=K[i][1];v+=(w*w*(g-x)-2*z*w*v)*h;x+=v*h;A[k]=x}return t=>{const u=Math.max(0,Math.min(n-1,(t+1)/h)),j=Math.floor(u);return A[j]+(A[j+1]-A[j])*(u-j)}};
+// smooth curve through points for the camera (no corners)
+const spl=K=>t=>{let i=0;while(i<K.length-2&&t>=K[i+1][0])i++;const a=K[Math.max(0,i-1)],b=K[i],c=K[i+1],d=K[Math.min(K.length-1,i+2)],u=cl((t-b[0])/(c[0]-b[0])),L=c[0]-b[0];return b.slice(1).map((v,j)=>{const m0=(c[j+1]-a[j+1])/(c[0]-a[0]||1)*L*(i?1:0),m1=(d[j+1]-b[j+1])/(d[0]-b[0]||1)*L*(i<K.length-2?1:0),u2=u*u,u3=u2*u;return(2*u3-3*u2+1)*v+(u3-2*u2+u)*m0+(-2*u3+3*u2)*c[j+1]+(u3-u2)*m1})};

@@ -80,3 +80,6 @@ The Fight, The Anchor, The Puppet, The Chase, The Boulder, The Key. All built on
 - 0 to 32 s: a story anyone can follow. No trading words, no charts, no pop-up words.
 - Last 10 s: quick flashback with two short lines that name the habit, then the fix.
 - `mkrev.py` turns the v1 scenes into this format (REV flag, reveal() clips and captions).
+
+## Dec 30 night: Samm's favorites are The Anchor and The Key (trapped, then frees himself)
+New ones on that idea, built on lib6 (shared ending, reveal, bursts): The Quicksand (revenge trading), The Hole (adding to a loser), The Storm Door (choppy market). The Treadmill was dropped: too close to the reel he sent as a reference.

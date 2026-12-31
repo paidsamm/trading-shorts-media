@@ -89,3 +89,8 @@ New ones on that idea, built on lib6 (shared ending, reveal, bursts): The Quicks
 - Rope Bridge 1,229 / 17.1 s / 28% / 7 saves / 1 share. Thin Ice 1,162 / 19.1 s / 32% / 6 saves / 1 share.
 - Story style has the lowest skip of the three. Ledge was deleted, Tightrope is held, so the old crossing test is dead.
 - The Quicksand, The Hole, The Storm Door rendered and sent. None of the story set after Easy Money is posted yet; posting is the bottleneck, not building.
+
+## Dec 31 morning: second-character / twist stories (Samm picked these by voice)
+The Follower (running from his own rules), The Waiting Room ("I'll follow my rules tomorrow"), The Shadow (acting on impulse). Quicksand, Hole and Storm Door were too alike: alone, stuck, out. New rule for stories: a second character or a twist, and the first second must raise a question.
+Tricks: hero(LK.C) makes a second full Candle Man; planar matrix on his parent group makes a live shadow that can stand up (ep_shadow.js flat_()).
+Pitched and not built: The Pet, The Passenger.

@@ -90,7 +90,7 @@ else if(t<DROP){const k=sm(W_(t,q6,DROP));p=[lp(-1.05,-.75,k),lp(1.75,1.55,k),DZ
 else if(t<d1){const k=W_(t,DROP,d1);p=[lp(1.5,.8,k),lp(.8,1.25,k),Math.max(DZ+3.4,z+3.8)+.2*k];q=[0,1.12+.3*P.y,z-.3];f=60}
 else if(t<d15){const k=W_(t,d1,d15);p=[lp(.35,.15,k),lp(1.35,1.3,k),lp(10.9,10.3,k)];q=[-.1,.95,4];f=lp(66,64,k)}
 else if(t<d2){const k=sm(W_(t,d15,d2));p=[lp(.15,.3,k),lp(1.3,1.24,k),lp(9.35,9.55,k)];q=[CX-.25,1.08,10.35];f=lp(56,52,k)}
-else if(t<d3){const k=W_(t,d2,d3);p=[lp(1.2,.7,k),lp(.7,.95,k),z+lp(3.7,4.1,k)];q=[0,1.15+.3*P.y,z-.6];f=62}
+else if(t<d3){const k=W_(t,d2,d3);p=[lp(1.3,.9,k),lp(2.15,2.3,k),z+lp(3.6,3.9,k)];q=[0,1.0+.45*P.y,z-.5];f=58}
 else if(t<GAP){const k=W_(t,d3,GAP);p=[lp(.9,.5,k),lp(2.0,2.2,k),z-lp(4.6,5.2,k)];q=[0,1.2,z+2];f=62}
 else if(t<OT){const k=W_(t,GAP,OT);p=[lp(-3.4,-3.0,k),lp(.9,1.2,k),ZG+lp(2.0,2.8,k)];q=[0,P.y+.9,z];f=60}
 else return FIN_.shot(t,P);look(p,q,f)};

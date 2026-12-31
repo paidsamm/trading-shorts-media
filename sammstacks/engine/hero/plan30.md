@@ -94,3 +94,7 @@ New ones on that idea, built on lib6 (shared ending, reveal, bursts): The Quicks
 The Follower (running from his own rules), The Waiting Room ("I'll follow my rules tomorrow"), The Shadow (acting on impulse). Quicksand, Hole and Storm Door were too alike: alone, stuck, out. New rule for stories: a second character or a twist, and the first second must raise a question.
 Tricks: hero(LK.C) makes a second full Candle Man; planar matrix on his parent group makes a live shadow that can stand up (ep_shadow.js flat_()).
 Pitched and not built: The Pet, The Passenger.
+
+## Dec 31: Candle Man Studio (live review before rendering)
+Samm wants to see work in progress and fix it before a full render. New stories go into the studio page FIRST as a rough version; render only after his notes are handled.
+Build: bl6.sh MODE, add to studio/stories.json, python3 mkstudio.py, republish index.html + story-MODE.js. Notes are in the page's db collection "notes" (story, t, spot, text, status, reply); status line is doc status/now. Set status done + reply when a note is fixed. No song in the page.

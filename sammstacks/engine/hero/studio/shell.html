@@ -1,0 +1,58 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Candle Man Studio</title>
+<meta name="claude:search" content="Samm's private studio for Candle Man cartoon stories. Watch each story live in 3D before it is rendered, scrub to any moment, tap the picture and leave a note for Claude to fix.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@400;700;800;900&display=block">
+<script type="importmap">{"imports":{"three":"./lib/three.js"}}</script>
+<style>
+:root{color-scheme:dark;--bg:#0c0e18;--pan:#161a2b;--line:#2c3350;--ink:#f1f2fa;--mut:#a9b0cc;--amb:#ffb347;--grn:#3ddc97;--red:#ff5c72}
+*{box-sizing:border-box}html,body{margin:0}body{background:var(--bg);color:var(--ink);font:500 16px/1.45 Montserrat,system-ui,sans-serif;-webkit-text-size-adjust:100%}
+.app{max-width:1080px;margin:0 auto;padding:14px 14px 40px;display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:860px){.app .stage{height:max(360px,calc(100vh - 330px))}.app{grid-template-columns:auto minmax(320px,1fr);gap:28px;align-items:start;padding-top:22px}.left{position:sticky;top:18px}}
+h1{font:400 30px/1.05 Anton,sans-serif;margin:0;letter-spacing:.3px}h2{font:800 16px Montserrat,sans-serif;margin:0 0 8px}
+.now{grid-column:1/-1;background:var(--pan);border-radius:12px;padding:12px 14px;display:grid;gap:2px}.now b{color:var(--amb)}.now small{color:var(--mut)}
+.pick{display:flex;gap:8px;flex-wrap:wrap;grid-column:1/-1}.pick button{min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--ink);font:700 15px Montserrat,sans-serif}.pick button[aria-pressed=true]{background:var(--amb);border-color:var(--amb);color:#1c1204}
+.stage{position:relative;aspect-ratio:9/16;height:min(66vh,820px);max-width:100%;margin:0 auto;background:#000;border-radius:12px;overflow:hidden;touch-action:manipulation}
+.stage canvas{width:100%;height:100%;display:block}#load{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:24px;background:#000c;color:var(--mut)}
+#pin{position:absolute;width:34px;height:34px;margin:-17px 0 0 -17px;border:3px solid var(--amb);border-radius:50%;box-shadow:0 0 0 2px #000a;pointer-events:none}
+.tl{position:relative;padding-top:12px;max-width:min(100%,520px);margin:0 auto;width:100%}.ticks{position:absolute;left:8px;right:8px;top:0;height:10px}.ticks i{position:absolute;width:2px;height:7px;top:3px;background:#59628a}.ticks i.m{background:var(--grn);height:10px;top:0;width:3px}.ticks i.n{background:var(--amb);width:9px;height:9px;top:0;margin-left:-4px;border-radius:50%}
+input[type=range]{width:100%;height:32px;margin:0;accent-color:var(--amb);display:block}
+.ctl{display:flex;gap:8px;justify-content:center;align-items:center;flex-wrap:wrap}.ctl button,.send{min-height:48px;min-width:48px;border:0;border-radius:10px;background:#28304e;color:var(--ink);font:800 15px Montserrat,sans-serif;padding:0 14px;cursor:pointer}.ctl #play{background:var(--amb);color:#1c1204;min-width:104px}#clk{font-variant-numeric:tabular-nums;color:var(--mut);min-width:104px;text-align:center;font-weight:700}
+.send{background:var(--amb);color:#1c1204;width:100%}button:disabled{opacity:.45}button:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px solid #fff;outline-offset:2px}
+textarea{width:100%;min-height:92px;border-radius:10px;border:1px solid var(--line);background:#0f1322;color:var(--ink);font:500 16px/1.4 Montserrat,sans-serif;padding:12px;resize:vertical}
+.right{display:grid;gap:22px}.row{display:flex;justify-content:space-between;gap:10px;align-items:baseline;color:var(--mut);margin:0 0 8px;font-size:15px}.row b{color:var(--ink)}
+ul{list-style:none;margin:0;padding:0;display:grid;gap:2px}li{border-top:1px solid var(--line);padding:12px 0;display:grid;grid-template-columns:62px 1fr;gap:10px}li button.t{align-self:start;min-height:44px;border:0;border-radius:8px;background:#28304e;color:var(--amb);font:800 15px Montserrat,sans-serif;cursor:pointer}li p{margin:0;overflow-wrap:anywhere}li .r{color:var(--grn);margin-top:5px}li small{color:var(--mut)}li.done p:first-child{color:var(--mut)}.x{background:none;border:0;color:var(--mut);text-decoration:underline;font:500 14px Montserrat,sans-serif;padding:8px 0;min-height:36px;cursor:pointer}
+#msg{min-height:22px;color:var(--mut);margin:8px 0 0}.hint{color:var(--mut);font-size:15px;margin:0}
+</style></head><body><div class="app">
+<div class="now"><h1>Candle Man Studio</h1><div id="now"><b>Now:</b> loading…</div><small id="nowt"></small></div>
+<div class="pick" id="pick" role="group" aria-label="Story"></div>
+<section class="left"><div class="stage" id="stage"><canvas id="o" width="1080" height="1920"></canvas><div id="pin" hidden></div><div id="load" role="status">Loading the 3D scene.<br>First time takes up to a minute.</div></div>
+<div class="tl"><div class="ticks" id="ticks" aria-hidden="true"></div><input id="tm" type="range" min="0" max="42.55" step=".0333" value="0" aria-label="Time in the story" disabled></div>
+<div class="ctl"><button id="prev" aria-label="Previous shot" disabled>◀ Shot</button><button id="play" disabled>Play</button><button id="next" aria-label="Next shot" disabled>Shot ▶</button><button id="slow" aria-pressed="false" disabled>Slow</button><span id="clk">0.0 / 42.6 s</span></div></section>
+<section class="right"><div><h2>Leave a note</h2><div class="row"><span>At <b id="nt">0.0 s</b></span><span id="spot">Tap the picture to point at something</span></div><textarea id="tx" placeholder="Make him turn around faster" aria-label="Your note"></textarea><button class="send" id="send" style="margin-top:8px">Send note</button><p id="msg" role="status"></p></div>
+<div><h2>Notes on <span id="ns"></span></h2><ul id="list"></ul><p class="hint" id="none">No notes yet.</p></div></section></div>
+<script type="module">
+const ST=/*STORIES*/[],$=i=>document.getElementById(i),D=42.6,LS={g(k){try{return localStorage.getItem(k)}catch(e){return null}},s(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+const cur=ST.find(s=>s.id==LS.g('story'))||ST[0];$('ns').textContent=cur.title;
+ST.forEach(s=>{const b=document.createElement('button');b.textContent=s.title;b.setAttribute('aria-pressed',s==cur);b.onclick=()=>{if(s!=cur){LS.s('story',s.id);location.reload()}};$('pick').append(b)});
+let t=0,playing=false,spot=null,notes=[],raf=0;const coarse=matchMedia('(pointer:coarse)').matches;window.PX=coarse?.5:1;
+const clk=()=>{$('clk').textContent=t.toFixed(1)+' / '+D+' s';$('nt').textContent=t.toFixed(1)+' s'};
+const draw=()=>{if(window.renderMB&&window.STORY_READY)renderMB(Math.min(t,42.55),30,1,0);clk()};
+const seek=v=>{t=Math.max(0,Math.min(42.55,v));$('tm').value=t;setSpot(null);draw()};
+const setSpot=p=>{spot=p;$('pin').hidden=!p;if(p){$('pin').style.left=p[0]*100+'%';$('pin').style.top=p[1]*100+'%'}$('spot').textContent=p?'Pointing at a spot':'Tap the picture to point at something'};
+const stop=()=>{playing=false;$('play').textContent='Play';cancelAnimationFrame(raf)};
+$('tm').oninput=()=>{stop();seek(+$('tm').value)};
+$('play').onclick=()=>{if(playing)return stop();if(t>42.4)t=0;playing=true;setSpot(null);$('play').textContent='Pause';let L=performance.now();const f=n=>{if(!playing)return;t+=Math.min(.12,(n-L)/1000)*($('slow').getAttribute('aria-pressed')=='true'?.25:1);L=n;if(t>=42.55){t=42.55;stop()}$('tm').value=t;draw();raf=requestAnimationFrame(f)};raf=requestAnimationFrame(f)};
+$('slow').onclick=()=>$('slow').setAttribute('aria-pressed',$('slow').getAttribute('aria-pressed')!='true'),$('slow').style.cssText='';
+new MutationObserver(()=>{const on=$('slow').getAttribute('aria-pressed')=='true';$('slow').style.background=on?'#3ddc97':'';$('slow').style.color=on?'#06251a':''}).observe($('slow'),{attributes:true,attributeFilter:['aria-pressed']});
+const cuts=()=>[0,...(window.CUTS||[])].sort((a,b)=>a-b);
+$('next').onclick=()=>{stop();seek((cuts().find(c=>c>t+.06)??0)+.03)};$('prev').onclick=()=>{stop();seek((cuts().filter(c=>c<t-.12).pop()??0)+.03)};
+$('stage').onclick=e=>{if($('load').hidden===false)return;stop();const r=$('stage').getBoundingClientRect();setSpot([+((e.clientX-r.left)/r.width).toFixed(3),+((e.clientY-r.top)/r.height).toFixed(3)])};
+const ticks=()=>{$('ticks').replaceChildren();const add=(x,c)=>{const i=document.createElement('i');i.className=c;i.style.left=x/D*100+'%';$('ticks').append(i)};cuts().forEach(c=>add(c,''));[8.93,20.02].forEach(c=>add(c,'m'));notes.filter(n=>n.status!='done').forEach(n=>add(n.t,'n'))};
+const paint=()=>{ticks();$('none').hidden=notes.length>0;const L=$('list');L.replaceChildren();notes.forEach(n=>{const li=document.createElement('li'),b=document.createElement('button'),d=document.createElement('div'),p=document.createElement('p');li.className=n.status=='done'?'done':'';b.className='t';b.textContent=(+n.t).toFixed(1)+' s';b.onclick=()=>{stop();seek(+n.t);if(n.spot)setSpot(n.spot);scrollTo({top:0,behavior:'smooth'})};p.textContent=n.text;d.append(p);if(n.reply){const r=document.createElement('p');r.className='r';r.textContent=n.reply;d.append(r)}else{const s=document.createElement('small');s.textContent=n.local?'Not sent':'Waiting for Claude';d.append(s)}if(n.status!='done'&&!n.local){const x=document.createElement('button');x.className='x';x.textContent='Remove';x.onclick=async()=>{x.disabled=true;try{await db.doc('notes/'+n.id).delete()}catch(e){x.disabled=false;$('msg').textContent='Could not remove it. Try again.'}};d.append(document.createElement('br'),x)}li.append(b,d);L.append(li)})};
+let db=null;const ready=(async()=>{try{db=await claude.use('db')}catch(e){}if(!db){$('now').textContent='Notes are off in this view. Open this page signed in to Claude.';return}
+db.collection('notes').onSnapshot(s=>{notes=s.docs.map(d=>({id:d.id,...d.data()})).filter(n=>n.story==cur.id).sort((a,b)=>a.t-b.t);paint()},()=>{$('msg').textContent='Notes could not load.'});
+db.doc('status/now').onSnapshot(s=>{const d=s.exists?s.data():null;$('now').replaceChildren();const b=document.createElement('b');b.textContent='Now: ';$('now').append(b,d?d.text:'nothing in progress.');$('nowt').textContent=d&&d.at?'Updated '+new Date(d.at).toLocaleString([],{weekday:'short',hour:'numeric',minute:'2-digit'}):''},()=>{})})();
+$('send').onclick=async()=>{const text=$('tx').value.trim();if(!text){$('msg').textContent='Type what you want changed first.';$('tx').focus();return}$('send').disabled=true;$('msg').textContent='Sending…';await ready;if(!db){$('msg').textContent='Not sent. Open this page signed in to Claude.';$('send').disabled=false;return}try{const id='n'+Date.now().toString(36)+Math.random().toString(36).slice(2,6);await db.doc('notes/'+id).set({story:cur.id,t:+t.toFixed(2),text,spot:spot||null,status:'open',at:Date.now()});$('tx').value='';setSpot(null);$('msg').textContent='Saved. Tell Claude “check my notes” in the chat when you are done.'}catch(e){$('msg').textContent='Not sent. Your note is still here, try again.'}$('send').disabled=false};
+paint();clk();
+try{await import('./story-'+cur.id+'.js');$('load').innerHTML='Getting the first picture ready.';await new Promise(r=>setTimeout(r,60));draw();$('load').hidden=true;$('load').style.display='none';['tm','play','prev','next','slow'].forEach(i=>$(i).disabled=false);ticks()}catch(e){$('load').textContent='The 3D scene did not load on this device ('+(e.message||e)+'). Try it on your computer.'}
+</script></body></html>

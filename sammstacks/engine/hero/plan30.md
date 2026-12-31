@@ -83,3 +83,9 @@ The Fight, The Anchor, The Puppet, The Chase, The Boulder, The Key. All built on
 
 ## Dec 30 night: Samm's favorites are The Anchor and The Key (trapped, then frees himself)
 New ones on that idea, built on lib6 (shared ending, reveal, bursts): The Quicksand (revenge trading), The Hole (adding to a loser), The Storm Door (choppy market). The Treadmill was dropped: too close to the reel he sent as a reference.
+
+## Dec 30, 9:30 PM numbers (4 reels on the page, 12 followers)
+- Easy Money (story style, posted 2:02 PM): 728 views in 7.5 h / 18.9 s avg watch of 42.6 / 24% skip / 7 saves / 3 shares.
+- Rope Bridge 1,229 / 17.1 s / 28% / 7 saves / 1 share. Thin Ice 1,162 / 19.1 s / 32% / 6 saves / 1 share.
+- Story style has the lowest skip of the three. Ledge was deleted, Tightrope is held, so the old crossing test is dead.
+- The Quicksand, The Hole, The Storm Door rendered and sent. None of the story set after Easy Money is posted yet; posting is the bottleneck, not building.

@@ -1147,7 +1147,7 @@
   "id": 109,
   "file": "88-the-snowball-FOLLOW.mp4",
   "folder": "sammstacks",
-  "status": "to_upload",
+  "status": "scheduled",
   "publish_at": "2027-01-03T19:00:00-06:00",
   "title": "It started as a $20 loss #shorts",
   "description": "He could've stopped it with one foot. Send this to the friend who lets it roll.\n\nFree Discord, PAID Trading Community: link on the channel page.\n\nExample numbers. Not financial advice.\n#daytrading #futurestrading #tradingpsychology #nasdaq #shorts",
@@ -1156,7 +1156,9 @@
    "futures trading",
    "trading psychology",
    "prop firm"
-  ]
+  ],
+  "youtube_id": "LUrDWm94ClQ",
+  "via": "Windsor"
  },
  {
   "id": 110,

@@ -32,7 +32,7 @@ let HI=TE;
 const shake=(t,a,m)=>{const u=t-a;return u<0||u>.5?[0,0]:[m*Math.exp(-u*9)*Math.sin(u*70),m*.7*Math.exp(-u*9)*Math.cos(u*61)]};
 const brand=(t,a)=>A(a,()=>{T('BECOMING PAID',100,212,34,MU,{w:700,ls:5})});
 const bio=(x,y,u,t)=>{if(u<=0)return;at(x,y,lp(.7,1,bk(u))*(1+.018*Math.sin(t*5)),()=>A(u*2,()=>{RR(-300,-62,600,124,62,TE);T('LINK IN BIO',-28,20,56,'#0b1418',{a:'center',ls:0});const k=6*Math.sin(t*5);g.strokeStyle='#0b1418';g.lineWidth=11;g.lineCap=g.lineJoin='round';g.beginPath();g.moveTo(205,22-k);g.lineTo(205,-24-k);g.moveTo(183,-4-k);g.lineTo(205,-26-k);g.lineTo(227,-4-k);g.stroke()}))};
-const fine=a=>A(a,()=>T('Education only. No profit promised.',540,1610,30,MU,{w:500,a:'center',ls:0}));
+const fine=a=>A(a,()=>T('Education only. No profit promised.',540,1665,30,MU,{w:500,a:'center',ls:0}));
 const AD={};
 // ============ 1. Ever done this? ============
 {const fa=path([[0,820],[.25,760],[.5,520],[.62,470],[.8,760],[1,900]],3,46),fb=path([[0,520],[.25,640],[.45,700],[.6,820],[.8,960],[1,1120]],9,44);

@@ -1,4 +1,4 @@
-import json,numpy as np,soundfile as sf
+import sys,re,json,numpy as np,soundfile as sf
 from kokoro_onnx import Kokoro
 from kokoro_onnx.tokenizer import Tokenizer
 D={
@@ -33,9 +33,12 @@ D={
 ('i',"Twenty nine dollars. Bring a notebook. Link in bio.",1.06,1.3)]}
 k=Kokoro('../m/kokoro-v1.0.int8.onnx','../m/voices-v1.0.bin');tk=Tokenizer();sr=24000
 for N,L_ in D.items():
+    if len(sys.argv)>1 and N not in sys.argv[1:]:continue
     t=.10;R=[np.zeros(int(t*sr))];segs=[]
     for n,s,sp,gp in L_:
-        p=tk.phonemize(s,'en-us');a,_=k.create(p,voice='am_michael',speed=sp,is_phonemes=True)
+        p=tk.phonemize(s,'en-us');q=p;p=re.sub(r'\S*v\S*lz',' ˈiːvˌælz',p) if 'evals' in s else p
+        if q!=p:print(q,'|',p)
+        a,_=k.create(p,voice='am_michael',speed=sp,is_phonemes=True)
         w=np.where(np.abs(a)>.012)[0];a=a[max(0,w[0]-480):w[-1]+1400];L=len(a)/sr
         W=s.split();c=[len(x.strip('.,?'))+1.5+(3.5 if x[-1] in '.,?' else 0) for x in W];cs=np.cumsum([0]+c)/sum(c)
         segs.append(dict(n=n,s=s,t=round(t,3),L=round(L,3),w=[[x,round(t+cs[i]*L*.97,3)] for i,x in enumerate(W)]))

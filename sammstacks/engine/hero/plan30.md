@@ -98,3 +98,8 @@ Pitched and not built: The Pet, The Passenger.
 ## Dec 31: Candle Man Studio (live review before rendering)
 Samm wants to see work in progress and fix it before a full render. New stories go into the studio page FIRST as a rough version; render only after his notes are handled.
 Build: bl6.sh MODE, add to studio/stories.json, python3 mkstudio.py, republish index.html + story-MODE.js. Notes are in the page's db collection "notes" (story, t, spot, text, status, reply); status line is doc status/now. Set status done + reply when a note is fixed. No song in the page.
+
+## Dec 31 evening
+- Reference reel DhM0PpITGuQ (aivictormoses): 1.5M likes, 199K shares, 42.8 s. Works because: bad habits are named characters, seen in the first frame; he beats them one at a time; each one lights up at the top.
+- Made "The Three" (ep_three.js): IMPATIENCE, GREED, ANGER. Sent to Samm, not posted.
+- OpenCut (opencut.app) in his Chrome is the live editor. Project "The Shadow". Shots cut with occut.py, words added there as text.

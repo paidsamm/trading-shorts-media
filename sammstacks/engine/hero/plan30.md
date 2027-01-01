@@ -111,3 +111,6 @@ Build: bl6.sh MODE, add to studio/stories.json, python3 mkstudio.py, republish i
 
 ## Jan 1: The Key posted 10:50 AM through Windsor (media 18024646181957880), song inside the file, no song tag
 The Anchor goes up Jan 2. Samm picks the file in Windsor's upload box (shell can't reach it). Samm's ranking: Key and Anchor are the best two, so they go before The Three.
+
+## Jan 1: ads for the two books
+Three ads built (ever, same, two). Each posts once, about Jan 3, 6, 9. Prices checked on Whop: 29, 29, 49 both.

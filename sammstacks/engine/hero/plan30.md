@@ -108,3 +108,6 @@ Build: bl6.sh MODE, add to studio/stories.json, python3 mkstudio.py, republish i
 - Easy Money at ~31 h: 1,444 views / 1,202 reach / 18.9 s / 26% skip / 54 likes / 9 saves / 7 shares. Best reel on the page on every count except watch time (Thin Ice 19.0 s).
 - Rope Bridge 1,234 / 17.1 s / 28% / 7 saves / 1 share. Thin Ice 1,165 / 19.0 s / 32% / 6 / 1. 100 traders 1,177 / 7.5 s / 42% / 2 / 0.
 - Finished but not seen on the page: Key, Anchor, Quicksand, Hole, Storm Door, Follower, Waiting Room, Shadow, Three. Hold new builds. Suggested order: Three, Follower, Waiting Room, Shadow, Key, Anchor.
+
+## Jan 1: The Key posted 10:50 AM through Windsor (media 18024646181957880), song inside the file, no song tag
+The Anchor goes up Jan 2. Samm picks the file in Windsor's upload box (shell can't reach it). Samm's ranking: Key and Anchor are the best two, so they go before The Three.

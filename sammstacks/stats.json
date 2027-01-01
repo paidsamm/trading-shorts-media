@@ -19544,6 +19544,781 @@
     "YouTube: public ids are 22, 23, 24, 25, 26, 27, 28, 30, 33, 37, 41, 51, 53, 54, 55, 56, 60, 61, 70, 71, 95, 96, 107; the other tracked ids are still private, publish_at is their planned time from queue.json (null if none is planned). Many of those are marked held there, so they will not go out at that time",
     "YouTube views are identical to the previous snapshot for every video, so they may be a cached copy"
    ]
+  },
+  {
+   "time": "2026-12-31T21:20:16-06:00",
+   "followers": 13,
+   "instagram_data_as_of": "2026-12-31T16:19:25-06:00",
+   "notes": [
+    "Instagram numbers are Windsor.ai's cached copy, about 5 hours old (see instagram_data_as_of), identical to the previous snapshot; the plan has no on-demand refresh. hours_since_post for Instagram is the age at that time",
+    "Instagram: the account still reports 4 posts, the same 4 as the previous snapshot",
+    "Instagram media 17956957344355278 was posted outside the queue (caption starts 'Everyone rides the belt. Nobody asks where it goes.'); it is not in sammstacks/queue.json, so its id is null",
+    "YouTube: public ids are 22, 23, 24, 25, 26, 27, 28, 30, 33, 37, 41, 51, 53, 54, 55, 56, 60, 61, 70, 71, 95, 96, 97, 107; the other tracked ids are still private, publish_at is their planned time from queue.json (null if none is planned). Many of those are marked held there, so they will not go out at that time"
+   ],
+   "instagram": [
+    {
+     "id": 11,
+     "media_id": "18121322978035154",
+     "posted_at": "2026-12-25T02:42:29+0000",
+     "hours_since_post": 163.62,
+     "views": 1177,
+     "reach": 1062,
+     "likes": 13,
+     "comments": 0,
+     "saves": 2,
+     "shares": 0,
+     "avg_watch_ms": 7510,
+     "skip_rate": 0.418
+    },
+    {
+     "id": 74,
+     "media_id": "18006532649814164",
+     "posted_at": "2026-12-28T00:53:50+0000",
+     "hours_since_post": 93.43,
+     "views": 1163,
+     "reach": 998,
+     "likes": 35,
+     "comments": 3,
+     "saves": 6,
+     "shares": 1,
+     "avg_watch_ms": 19056,
+     "skip_rate": 0.322
+    },
+    {
+     "id": 75,
+     "media_id": "18133389931868891",
+     "posted_at": "2026-12-29T00:53:44+0000",
+     "hours_since_post": 69.43,
+     "views": 1233,
+     "reach": 1093,
+     "likes": 30,
+     "comments": 3,
+     "saves": 7,
+     "shares": 1,
+     "avg_watch_ms": 17111,
+     "skip_rate": 0.277
+    },
+    {
+     "id": null,
+     "media_id": "17956957344355278",
+     "posted_at": "2026-12-30T20:02:29+0000",
+     "hours_since_post": 26.28,
+     "views": 1443,
+     "reach": 1198,
+     "likes": 54,
+     "comments": 0,
+     "saves": 9,
+     "shares": 7,
+     "avg_watch_ms": 18916,
+     "skip_rate": 0.261
+    }
+   ],
+   "youtube": [
+    {
+     "id": 22,
+     "video_id": "e-JdhT4Qa54",
+     "title": "Traders: don't get stuck here 🪓 #shorts",
+     "publish_at": "2026-12-25T02:46:53Z",
+     "hours_since_post": 168.56,
+     "views": 5
+    },
+    {
+     "id": 23,
+     "video_id": "Cj_BteFcfyY",
+     "title": "100 traders start the year. How many are left? #shorts",
+     "publish_at": "2026-12-26T12:00:25Z",
+     "hours_since_post": 135.33,
+     "views": 227
+    },
+    {
+     "id": 24,
+     "video_id": "aOkgYn8EVPU",
+     "title": "Your 2026 trading receipt. Look at the last line. #shorts",
+     "publish_at": "2026-12-26T15:00:35Z",
+     "hours_since_post": 132.33,
+     "views": 1
+    },
+    {
+     "id": 25,
+     "video_id": "_uQmp4KR5tU",
+     "title": "You said 2026 was your year, trader #shorts",
+     "publish_at": "2026-12-26T18:30:11Z",
+     "hours_since_post": 128.83,
+     "views": 10
+    },
+    {
+     "id": 26,
+     "video_id": "3fzTHxeiwCw",
+     "title": "\"It's just a pullback.\" 🐻 #shorts",
+     "publish_at": "2026-12-26T21:30:12Z",
+     "hours_since_post": 125.83,
+     "views": 146
+    },
+    {
+     "id": 27,
+     "video_id": "31mfcLeNKgM",
+     "title": "Why do you keep blowing evals? #shorts",
+     "publish_at": "2026-12-28T18:30:45Z",
+     "hours_since_post": 80.83,
+     "views": 0
+    },
+    {
+     "id": 28,
+     "video_id": "ZlUpFJwWYEw",
+     "title": "One takes the stairs. One takes a rocket. 🚀 #shorts",
+     "publish_at": "2026-12-27T21:30:42Z",
+     "hours_since_post": 101.83,
+     "views": 214
+    },
+    {
+     "id": 29,
+     "video_id": "EQxpmDLzQDU",
+     "title": "Drop these 3 before 2027, traders 🎆 #shorts",
+     "publish_at": "2026-12-31T19:30:00-06:00",
+     "hours_since_post": null,
+     "views": null
+    },
+    {
+     "id": 30,
+     "video_id": "NjE4HoBJ1Gs",
+     "title": "This started as a $50 loss ❄️ #shorts",
+     "publish_at": "2026-12-28T21:30:34Z",
+     "hours_since_post": 77.83,
+     "views": 0
+    },
+    {
+     "id": 31,
+     "video_id": "WSQ7MKs7Sfs",
+     "title": "The one mistake to leave in 2026 #shorts",
+     "publish_at": "2026-12-29T12:30:00-06:00",
+     "hours_since_post": null,
+     "views": null
+    },
+    {
+     "id": 32,
+     "video_id": "Tp2Me9vKklI",
+     "title": "2 traders hit the same wall. One had a stop. 💥 #shorts",
+     "publish_at": "2026-12-29T15:30:00-06:00",
+     "hours_since_post": null,
+     "views": null
+    },
+    {
+     "id": 33,
+     "video_id": "iiReWQrO3BU",
+     "title": "Why you keep making the same mistakes #shorts",
+     "publish_at": "2026-12-27T18:30:23Z",
+     "hours_since_post": 104.83,
+     "views": 10
+    },
+    {
+     "id": 34,
+     "video_id": "fukFZ2vSDZs",
+     "title": "Why is there a lock on his mouse? 🔒 #shorts",
+     "publish_at": "2026-12-30T15:30:00-06:00",
+     "hours_since_post": null,
+     "views": null
+    },
+    {
+     "id": 35,
+     "video_id": "tSeJnk54C6w",
+     "title": "3 traders, same −$300 loss. Who makes it to day 365? #shorts",
+     "publish_at": "2027-01-02T19:30:00-06:00",
+     "hours_since_post": null,
+     "views": null
+    },
+    {
+     "id": 36,
+     "video_id": "1VEbsZF7x5M",
+     "title": "17 green days. Gone in one morning. #shorts",
+     "publish_at": "2026-12-31T15:30:00-06:00",
+     "hours_since_post": null,
+     "views": null
+    },
+    {
+     "id": 37,
+     "video_id": "k6ld6FDPkzw",
+     "title": "How a $100 loss blows a whole account #shorts",
+     "publish_at": "2026-12-29T01:30:15Z",
+     "hours_since_post": 73.83,
+     "views": 0
+    },
+    {
+     "id": 38,
+     "video_id": "J6p9ik21hiw",
+     "title": "How to blow a funded account in 10 seconds ⏱️ #shorts",
+     "publish_at": "2027-01-01T15:30:00-06:00",
+     "hours_since_post": null,
+     "views": null
+    },
+    {
+     "id": 39,
+     "video_id": "MNx3fK-5uos",
+     "title": "Revenge vs ego vs the plan: what breaks first? #shorts",
+     "publish_at": "2027-01-03T12:30:00-06:00",
+     "hours_since_post": null,
+     "views": null
+    },
+    {
+     "id": 40,
+     "video_id": "aNfmhqbT3io",
+     "title": "He fed this machine $500. Then it grabbed him. #shorts",
+     "publish_at": "2027-01-02T15:30:00-06:00",
+     "hours_since_post": null,
+     "views": null
+    },
+    {
+     "id": 41,
+     "video_id": "AYF5OVrZuY0",
+     "title": "Stop trading alone #shorts",
+     "publish_at": "2026-12-28T01:30:32Z",
+     "hours_since_post": 97.83,
+     "views": 0
+    },
+    {
+     "id": 42,
+     "video_id": "lmudyK83lIA",
+     "title": "He jumped without a parachute 🪂 #shorts",
+     "publish_at": "2027-01-03T15:30:00-06:00",
+     "hours_since_post": null,
+     "views": null
+    },
+    {
+     "id": 43,
+     "video_id": "HnFzSnq8jNs",
+     "title": "One moved stop sank the whole account 🚤 #shorts",
+     "publish_at": "2026-12-30T12:30:00-06:00",
+     "hours_since_post": null,
+     "views": null
+    },
+    {
+     "id": 44,
+     "video_id": "0lfVTyu4wsI",
+     "title": "Every time he hits one, two more pop up 🔨 #shorts",
+     "publish_at": "2027-01-04T15:30:00-06:00",
+     "hours_since_post": null,
+     "views": null
+    },
+    {
+     "id": 45,
+     "video_id": "jrj3ccyJxIM",
+     "title": "Every rule you skip is a plank you pull #shorts",
+     "publish_at": "2027-01-03T19:30:00-06:00",
+     "hours_since_post": null,
+     "views": null
+    },
+    {
+     "id": 46,
+     "video_id": "TXjaM2VN7GE",
+     "title": "He switched strategies 3 inches from gold ⛏️ #shorts",
+     "publish_at": "2026-12-31T12:30:00-06:00",
+     "hours_since_post": null,
+     "views": null
+    },
+    {
+     "id": 47,
+     "video_id": "6Xux8QuDwoo",
+     "title": "\"It'll come back.\" It did not come back. 🎈 #shorts",
+     "publish_at": "2027-01-01T12:30:00-06:00",
+     "hours_since_post": null,
+     "views": null
+    },
+    {
+     "id": 48,
+     "video_id": "DnLCPgPUMUA",
+     "title": "He chased the green candle. Then this. #shorts",
+     "publish_at": "2027-01-01T19:30:00-06:00",
+     "hours_since_post": null,
+     "views": null
+    },
+    {
+     "id": 49,
+     "video_id": "j8zkQH7cCAE",
+     "title": "$50 a day vs one $5,000 swing #shorts",
+     "publish_at": "2026-12-29T19:30:00-06:00",
+     "hours_since_post": null,
+     "views": null
+    },
+    {
+     "id": 50,
+     "video_id": "nC3sf6RDRCs",
+     "title": "4 rules keep a funded account alive. Unplug one... #shorts",
+     "publish_at": "2027-01-02T12:30:00-06:00",
+     "hours_since_post": null,
+     "views": null
+    },
+    {
+     "id": 51,
+     "video_id": "suKw07wM8FY",
+     "title": "His stop got hit. Then the monitor did. 🖥️ #shorts",
+     "publish_at": "2026-12-27T15:00:10Z",
+     "hours_since_post": 108.34,
+     "views": 13
+    },
+    {
+     "id": 52,
+     "video_id": "Ij4p-6bdSZY",
+     "title": "It was only $100. Then he revenge traded. 📉 #shorts",
+     "publish_at": "2026-12-30T19:30:00-06:00",
+     "hours_since_post": null,
+     "views": null
+    },
+    {
+     "id": 53,
+     "video_id": "hhU7cwZzaaY",
+     "title": "The road to profitable, step by step #shorts",
+     "publish_at": "2026-12-27T01:30:15Z",
+     "hours_since_post": 121.83,
+     "views": 156
+    },
+    {
+     "id": 54,
+     "video_id": "coJzEf9AsUU",
+     "title": "He cut his own safety net #shorts",
+     "publish_at": "2026-12-26T23:00:03Z",
+     "hours_since_post": 124.34,
+     "views": 1356
+    },
+    {
+     "id": 55,
+     "video_id": "s6J2Yitj6a8",
+     "title": "400 evals, same strategy, only the size changes #shorts",
+     "publish_at": "2026-12-27T23:00:19Z",
+     "hours_since_post": 100.33,
+     "views": 0
+    },
+    {
+     "id": 56,
+     "video_id": "V0YLNGKHpBo",
+     "title": "He threw back a $300 fish #shorts",
+     "publish_at": "2026-12-28T23:00:32Z",
+     "hours_since_post": 76.33,
+     "views": 473
+    },
+    {
+     "id": 57,
+     "video_id": "qCeeJzvk8LA",
+     "title": "2 revenge trades cost 252 accounts #shorts",
+     "publish_at": "2026-12-29T17:00:00-06:00",
+     "hours_since_post": null,
+     "views": null
+    },
+    {
+     "id": 58,
+     "video_id": "3FhiIJZDmvE",
+     "title": "He went back for one more bag #shorts",
+     "publish_at": "2026-12-30T17:00:00-06:00",
+     "hours_since_post": null,
+     "views": null
+    },
+    {
+     "id": 59,
+     "video_id": "q_bIVV378sI",
+     "title": "How many traders lose 5 in a row? #shorts",
+     "publish_at": "2026-12-31T17:00:00-06:00",
+     "hours_since_post": null,
+     "views": null
+    },
+    {
+     "id": 60,
+     "video_id": "CawUOON7L2c",
+     "title": "5 traders, 1 payout. Who is the quiet one? #shorts",
+     "publish_at": "2026-12-28T03:00:30Z",
+     "hours_since_post": 96.33,
+     "views": 27
+    },
+    {
+     "id": 61,
+     "video_id": "EaFflPYbJEs",
+     "title": "The group chat at market open 📱 Which one are you? #shorts",
+     "publish_at": "2026-12-27T03:00:18Z",
+     "hours_since_post": 120.33,
+     "views": 19
+    },
+    {
+     "id": 62,
+     "video_id": "CuPNK4Y-i4M",
+     "title": "He was up $500. One job: don’t press it 🔴 #shorts",
+     "publish_at": "2026-12-28T21:00:00-06:00",
+     "hours_since_post": null,
+     "views": null
+    },
+    {
+     "id": 63,
+     "video_id": "SAo_bcPSqOI",
+     "title": "Same $2,000 account. 3 traders. One year later #shorts",
+     "publish_at": "2026-12-29T21:00:00-06:00",
+     "hours_since_post": null,
+     "views": null
+    },
+    {
+     "id": 64,
+     "video_id": "QMiXgkJr6Pk",
+     "title": "Your 2026 trading year, wrapped 📊 #shorts",
+     "publish_at": "2026-12-30T21:00:00-06:00",
+     "hours_since_post": null,
+     "views": null
+    },
+    {
+     "id": 65,
+     "video_id": "qwebpSkx7mA",
+     "title": "Patience test: only say BUY on yellow 🟡 #shorts",
+     "publish_at": "2026-12-31T21:00:00-06:00",
+     "hours_since_post": null,
+     "views": null
+    },
+    {
+     "id": 66,
+     "video_id": "SehCEIINzg4",
+     "title": "5 traders take the same $100 loss #shorts",
+     "publish_at": "2027-01-01T21:00:00-06:00",
+     "hours_since_post": null,
+     "views": null
+    },
+    {
+     "id": 67,
+     "video_id": "_CN9XJU9Qyg",
+     "title": "He kept moving his stop. The water kept rising #shorts",
+     "publish_at": "2027-01-02T21:00:00-06:00",
+     "hours_since_post": null,
+     "views": null
+    },
+    {
+     "id": 68,
+     "video_id": "HLZ7SwnFTpk",
+     "title": "How many losses until your eval is gone? #shorts",
+     "publish_at": "2027-01-03T21:00:00-06:00",
+     "hours_since_post": null,
+     "views": null
+    },
+    {
+     "id": 69,
+     "video_id": "6gJw9fdtQoQ",
+     "title": "5 traders, 4 doors. Which one gets you? #shorts",
+     "publish_at": "2027-01-04T21:00:00-06:00",
+     "hours_since_post": null,
+     "views": null
+    },
+    {
+     "id": 70,
+     "video_id": "8zUuU7lqfxw",
+     "title": "He bought 6 resets for the same mistake #shorts",
+     "publish_at": "2026-12-27T13:00:35Z",
+     "hours_since_post": 110.33,
+     "views": 0
+    },
+    {
+     "id": 71,
+     "video_id": "Ypzl7j8RV30",
+     "title": "You’re not stuck. You’re comfortable. #shorts",
+     "publish_at": "2026-12-28T13:00:40Z",
+     "hours_since_post": 86.33,
+     "views": 3
+    },
+    {
+     "id": 72,
+     "video_id": "Ou_FdsBLs5E",
+     "title": "200 hours of videos. 0 hours on your own losers #shorts",
+     "publish_at": "2026-12-29T07:00:00-06:00",
+     "hours_since_post": null,
+     "views": null
+    },
+    {
+     "id": 73,
+     "video_id": "g3rnyno1OIg",
+     "title": "Your 2027, if you don’t change anything #shorts",
+     "publish_at": "2026-12-30T07:00:00-06:00",
+     "hours_since_post": null,
+     "views": null
+    },
+    {
+     "id": 74,
+     "video_id": "pSmOVqAUXiM",
+     "title": "You wrote the same trading goals last year #shorts",
+     "publish_at": "2026-12-31T07:00:00-06:00",
+     "hours_since_post": null,
+     "views": null
+    },
+    {
+     "id": 75,
+     "video_id": "jhNHxf-CZ1w",
+     "title": "“I’ll start tomorrow” turned him to stone #shorts",
+     "publish_at": "2027-01-01T07:00:00-06:00",
+     "hours_since_post": null,
+     "views": null
+    },
+    {
+     "id": 76,
+     "video_id": "9VPjhj9eaxg",
+     "title": "He swears he’s trapped. Look at the back #shorts",
+     "publish_at": "2027-01-02T07:00:00-06:00",
+     "hours_since_post": null,
+     "views": null
+    },
+    {
+     "id": 77,
+     "video_id": "DP9mTsHQyCw",
+     "title": "The dog won’t get off the nail 🐶 #shorts",
+     "publish_at": "2027-01-03T07:00:00-06:00",
+     "hours_since_post": null,
+     "views": null
+    },
+    {
+     "id": 78,
+     "video_id": "m6aEOSqkFOE",
+     "title": "Complacent trader bingo. How many did you get? #shorts",
+     "publish_at": "2027-01-04T07:00:00-06:00",
+     "hours_since_post": null,
+     "views": null
+    },
+    {
+     "id": 79,
+     "video_id": "Szg5X5vmxjc",
+     "title": "Put a finger down: trader edition 🖐️ #shorts",
+     "publish_at": "2027-01-05T07:00:00-06:00",
+     "hours_since_post": null,
+     "views": null
+    },
+    {
+     "id": 80,
+     "video_id": "d9rxz0IG8hs",
+     "title": "He ran all year and went nowhere #shorts",
+     "publish_at": "2027-01-06T07:00:00-06:00",
+     "hours_since_post": null,
+     "views": null
+    },
+    {
+     "id": 81,
+     "video_id": "SlMIn1QaUCs",
+     "title": "Rest in peace to your last 3 evals 🪦 #shorts",
+     "publish_at": "2027-01-07T07:00:00-06:00",
+     "hours_since_post": null,
+     "views": null
+    },
+    {
+     "id": 82,
+     "video_id": "n4HCZgYRue4",
+     "title": "If trading was a job, you’d be fired #shorts",
+     "publish_at": "2027-01-08T07:00:00-06:00",
+     "hours_since_post": null,
+     "views": null
+    },
+    {
+     "id": 83,
+     "video_id": "XkDHqdPI6HM",
+     "title": "One year from now there’s two of you #shorts",
+     "publish_at": "2027-01-09T07:00:00-06:00",
+     "hours_since_post": null,
+     "views": null
+    },
+    {
+     "id": 84,
+     "video_id": "xRv9V69MBpE",
+     "title": "He hit the same wall 40 times. The door was right there #shorts",
+     "publish_at": "2027-01-10T07:00:00-06:00",
+     "hours_since_post": null,
+     "views": null
+    },
+    {
+     "id": 85,
+     "video_id": "bkVa7-Rwm9U",
+     "title": "Meet the guy who keeps blowing your accounts #shorts",
+     "publish_at": "2027-01-11T07:00:00-06:00",
+     "hours_since_post": null,
+     "views": null
+    },
+    {
+     "id": 86,
+     "video_id": "BqHdq98Zu1A",
+     "title": "He’s rowing hard but he’s still tied to the dock #shorts",
+     "publish_at": "2027-01-12T07:00:00-06:00",
+     "hours_since_post": null,
+     "views": null
+    },
+    {
+     "id": 87,
+     "video_id": "dT5U3JzGL6w",
+     "title": "Trader excuses, ranked #shorts",
+     "publish_at": "2027-01-13T07:00:00-06:00",
+     "hours_since_post": null,
+     "views": null
+    },
+    {
+     "id": 88,
+     "video_id": "2dOkmNG4h2Q",
+     "title": "New eval, same ball and chain #shorts",
+     "publish_at": "2027-01-14T07:00:00-06:00",
+     "hours_since_post": null,
+     "views": null
+    },
+    {
+     "id": 89,
+     "video_id": "J8C6LUA9NMc",
+     "title": "A letter from your trading account 💌 #shorts",
+     "publish_at": "2027-01-15T07:00:00-06:00",
+     "hours_since_post": null,
+     "views": null
+    },
+    {
+     "id": 90,
+     "video_id": "n1HeEx5nk_E",
+     "title": "What traders say vs what it means #shorts",
+     "publish_at": "2027-01-16T07:00:00-06:00",
+     "hours_since_post": null,
+     "views": null
+    },
+    {
+     "id": 91,
+     "video_id": "LX6xpkZCzXI",
+     "title": "He’s in a hole and still digging #shorts",
+     "publish_at": "2027-01-17T07:00:00-06:00",
+     "hours_since_post": null,
+     "views": null
+    },
+    {
+     "id": 92,
+     "video_id": "OBSky2nI-WY",
+     "title": "The one thing traders never search #shorts",
+     "publish_at": "2027-01-18T07:00:00-06:00",
+     "hours_since_post": null,
+     "views": null
+    },
+    {
+     "id": 93,
+     "video_id": "AiFkCQ0VECw",
+     "title": "The change train keeps stopping. He keeps sitting 🚂 #shorts",
+     "publish_at": "2027-01-19T07:00:00-06:00",
+     "hours_since_post": null,
+     "views": null
+    },
+    {
+     "id": 94,
+     "video_id": "d3hs7JaOMEA",
+     "title": "He said \"one more\" and the ice cracked #shorts",
+     "publish_at": null,
+     "hours_since_post": null,
+     "views": null
+    },
+    {
+     "id": 95,
+     "video_id": "Cftud4h_u5g",
+     "title": "Every \"one more\" turned him red #shorts",
+     "publish_at": "2026-12-29T01:00:04Z",
+     "hours_since_post": 74.34,
+     "views": 6
+    },
+    {
+     "id": 96,
+     "video_id": "gDxg-fOO4Tk",
+     "title": "He lost one plank. So he ran. #shorts",
+     "publish_at": "2026-12-30T01:00:38Z",
+     "hours_since_post": 50.33,
+     "views": 9
+    },
+    {
+     "id": 97,
+     "video_id": "mQCYMLKo60Y",
+     "title": "Same bump. This time it threw him. #shorts",
+     "publish_at": "2027-01-01T01:00:12Z",
+     "hours_since_post": 2.33,
+     "views": 3
+    },
+    {
+     "id": 98,
+     "video_id": "ObiUBtgGxK4",
+     "title": "Something was following him #shorts",
+     "publish_at": "2026-12-30T19:00:00-06:00",
+     "hours_since_post": null,
+     "views": null
+    },
+    {
+     "id": 99,
+     "video_id": "Jql4ewGfgIQ",
+     "title": "He burned his coat to keep the fire going #shorts",
+     "publish_at": "2027-01-02T19:00:00-06:00",
+     "hours_since_post": null,
+     "views": null
+    },
+    {
+     "id": 100,
+     "video_id": "QWM_OAGwNsA",
+     "title": "Two years at the same gate. Three hammers. #shorts",
+     "publish_at": "2027-01-01T19:00:00-06:00",
+     "hours_since_post": null,
+     "views": null
+    },
+    {
+     "id": 101,
+     "video_id": "IyM_2l6MOp0",
+     "title": "He blew his third account. Then he got the box #shorts",
+     "publish_at": "2027-01-03T19:00:00-06:00",
+     "hours_since_post": null,
+     "views": null
+    },
+    {
+     "id": 102,
+     "video_id": "wNwrWy6-8-M",
+     "title": "He wanted his money back. The box said wait #shorts",
+     "publish_at": "2027-01-04T19:00:00-06:00",
+     "hours_since_post": null,
+     "views": null
+    },
+    {
+     "id": 103,
+     "video_id": "EsVnyRIOCBE",
+     "title": "He went all in. Then his mom picked up #shorts",
+     "publish_at": "2027-01-05T19:00:00-06:00",
+     "hours_since_post": null,
+     "views": null
+    },
+    {
+     "id": 104,
+     "video_id": "3kMd7c-JHVg",
+     "title": "He was up $400 at 9:35. Then he kept trading #shorts",
+     "publish_at": "2027-01-06T19:00:00-06:00",
+     "hours_since_post": null,
+     "views": null
+    },
+    {
+     "id": 105,
+     "video_id": "MvfBUZle6-k",
+     "title": "He quit his strategy after 2 losses #shorts",
+     "publish_at": "2027-01-07T19:00:00-06:00",
+     "hours_since_post": null,
+     "views": null
+    },
+    {
+     "id": 106,
+     "video_id": "dDEjXtZ5XRU",
+     "title": "I moved my stop. Minutes later it saved me #shorts",
+     "publish_at": "2027-01-08T19:00:00-06:00",
+     "hours_since_post": null,
+     "views": null
+    },
+    {
+     "id": 107,
+     "video_id": "NGybYrIurpo",
+     "title": "He chased a green candle off a cliff #shorts",
+     "publish_at": "2026-12-31T01:00:32Z",
+     "hours_since_post": 26.33,
+     "views": 1
+    },
+    {
+     "id": 108,
+     "video_id": "FZVvQo7uI0E",
+     "title": "Everyone told him to hold. Nobody asked where it was going #shorts",
+     "publish_at": "2027-01-01T19:00:00-06:00",
+     "hours_since_post": null,
+     "views": null
+    },
+    {
+     "id": 109,
+     "video_id": "LUrDWm94ClQ",
+     "title": "It started as a $20 loss #shorts",
+     "publish_at": "2027-01-03T19:00:00-06:00",
+     "hours_since_post": null,
+     "views": null
+    }
+   ]
   }
  ]
 }

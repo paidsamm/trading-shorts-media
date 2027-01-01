@@ -103,3 +103,8 @@ Build: bl6.sh MODE, add to studio/stories.json, python3 mkstudio.py, republish i
 - Reference reel DhM0PpITGuQ (aivictormoses): 1.5M likes, 199K shares, 42.8 s. Works because: bad habits are named characters, seen in the first frame; he beats them one at a time; each one lights up at the top.
 - Made "The Three" (ep_three.js): IMPATIENCE, GREED, ANGER. Sent to Samm, not posted.
 - OpenCut (opencut.app) in his Chrome is the live editor. Project "The Shadow". Shots cut with occut.py, words added there as text.
+
+## Dec 31, 9:30 PM numbers (nothing new posted since Easy Money, 13 followers)
+- Easy Money at ~31 h: 1,444 views / 1,202 reach / 18.9 s / 26% skip / 54 likes / 9 saves / 7 shares. Best reel on the page on every count except watch time (Thin Ice 19.0 s).
+- Rope Bridge 1,234 / 17.1 s / 28% / 7 saves / 1 share. Thin Ice 1,165 / 19.0 s / 32% / 6 / 1. 100 traders 1,177 / 7.5 s / 42% / 2 / 0.
+- Finished but not seen on the page: Key, Anchor, Quicksand, Hole, Storm Door, Follower, Waiting Room, Shadow, Three. Hold new builds. Suggested order: Three, Follower, Waiting Room, Shadow, Key, Anchor.

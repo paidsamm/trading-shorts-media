@@ -1181,7 +1181,7 @@
   "id": 111,
   "file": "98-the-tightrope-FOLLOW.mp4",
   "folder": "sammstacks",
-  "status": "to_upload",
+  "status": "scheduled",
   "publish_at": "2027-01-05T19:00:00-06:00",
   "title": "He took the net down to save $50 a day #shorts",
   "description": "For nine days he was a genius. Send this to the friend who trades without a stop.\n\nFree Discord, PAID Trading Community: link on the channel page.\n\nExample numbers. Not financial advice.\n#daytrading #futurestrading #tradingpsychology #nasdaq #shorts",
@@ -1190,7 +1190,9 @@
    "futures trading",
    "trading psychology",
    "prop firm"
-  ]
+  ],
+  "youtube_id": "7uXZZBJY8T0",
+  "via": "Windsor"
  },
  {
   "id": 112,

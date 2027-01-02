@@ -20,4 +20,4 @@ with sync_playwright() as p:
         f=subprocess.Popen(['ffmpeg','-y','-v','error','-f','image2pipe','-c:v','mjpeg','-framerate','60','-i','-','-c:v','libx264','-preset','veryfast','-crf','17','-pix_fmt','yuv420p','-vf','scale=out_range=tv:out_color_matrix=bt709,format=yuv420p','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709',o+'.tmp.mp4'],stdin=subprocess.PIPE)
         for k in range(a,z):f.stdin.write(base64.b64decode(g.evaluate(J,k/60)))
         f.stdin.close();f.wait();os.rename(o+'.tmp.mp4',o)
-    print(N,'errors:',er[:3], g.evaluate('window.SIMS'))
+    print(N,'errors:',er[:3], g.evaluate('window.QZ'))

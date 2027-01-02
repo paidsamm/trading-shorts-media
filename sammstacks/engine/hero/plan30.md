@@ -114,3 +114,6 @@ The Anchor goes up Jan 2. Samm picks the file in Windsor's upload box (shell can
 
 ## Jan 1: ads for the two books
 Three ads built (ever, same, two). Each posts once, about Jan 3, 6, 9. Prices checked on Whop: 29, 29, 49 both.
+
+## Jan 1 night: six more book ads
+Order and dates: Which Trader Jan 12, Account Gone 15, Seventy Seconds 18, Excuses 21, Frozen 24, The Big Win 27. Each posts once.
